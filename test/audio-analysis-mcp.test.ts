@@ -54,11 +54,13 @@ it('analysis-only mode exposes no amp tools even with all hardware gates enabled
 });
 
 it.each(['gen1', 'gen3'])('optionally adds archive retrieval to %s without changing existing tool names', backend => {
+  const baseline: string[] = [];
+  registerBackend({ registerTool: (name: string) => baseline.push(name) } as unknown as McpServer,
+    { KATANA_BACKEND: backend });
   const tools: string[] = [];
   const server = { registerTool: (name: string) => tools.push(name) } as unknown as McpServer;
   registerBackend(server, { KATANA_BACKEND: backend, KATANA_ENABLE_AUDIO_ANALYSIS: '1' });
-  expect(tools.slice(0, 4)).toEqual(names);
-  expect(tools).toHaveLength(backend === 'gen1' ? 13 : 10);
+  expect(tools).toEqual([...names, ...baseline]);
   expect(tools).toContain(backend === 'gen1' ? 'katana_gen1_apply_tone' : 'katana_set');
 });
 

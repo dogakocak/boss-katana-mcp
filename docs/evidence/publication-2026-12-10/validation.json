@@ -1,0 +1,381 @@
+{
+  "date": "2026-12-10",
+  "dateSource": "client-provided Europe/Istanbul date",
+  "branch": "feat/katana-gen1-support",
+  "intendedFork": "ac0z/boss-katana-mcp",
+  "intendedBase": "dogakocak/boss-katana-mcp:main",
+  "upstreamBaseSha": "dcef2671020bf8a9bbf904cb5a6173a471b8de00",
+  "hardwareIO": false,
+  "checks": {
+    "build": "PASS",
+    "npmTest": {
+      "passed": 274,
+      "skipped": 79,
+      "failed": 0
+    },
+    "gen1": {
+      "passed": 150,
+      "failed": 0
+    },
+    "audioAnalysis": {
+      "passed": 39,
+      "failed": 0
+    },
+    "channel2OfflineMock": {
+      "status": "PASS",
+      "offline": true,
+      "hardwareIO": false,
+      "passed": 7,
+      "cases": [
+        "approval",
+        "preflight-drift",
+        "backup-failure",
+        "CH2-only-once",
+        "fresh-drift",
+        "uncertain-no-retry",
+        "approved-reapply-muted"
+      ]
+    },
+    "productionAudit": {
+      "info": 0,
+      "low": 0,
+      "moderate": 0,
+      "high": 0,
+      "critical": 0,
+      "total": 0
+    }
+  },
+  "dependencyUpdates": {
+    "@hono/node-server": {
+      "version": "2.1.11",
+      "license": "MIT"
+    },
+    "body-parser": {
+      "version": "2.4.0",
+      "license": "MIT"
+    },
+    "cross-spawn": {
+      "version": "7.1.2",
+      "license": "MIT"
+    },
+    "hono": {
+      "version": "4.13.24",
+      "license": "MIT"
+    }
+  },
+  "sourceVerification": {
+    "status": "PASS",
+    "authority": "installed BTS 4.0.0 static definitions; not a hardware range sweep",
+    "swfSha256": "28674f980ae8c854b6888138d86d22c65bfbcc8007d80ae85b89f065b2350480",
+    "addressMapSha256": "57714a40077d200f2cf55e4869b7c0475dcb24a996c77bb54655a2d2131bd7e4",
+    "facts": [
+      {
+        "key": "TemporaryGain",
+        "addressMapName": "PREAMP A: GAIN",
+        "address": "60,00,00,52",
+        "abcId": "preamp_a_gain",
+        "idOpcodeFwsOffset": "0x911477",
+        "rangeStartFwsOffset": "0x91148c",
+        "min": 0,
+        "max": 120,
+        "step": 1
+      },
+      {
+        "key": "TemporaryLevel",
+        "addressMapName": "PREAMP A: LEVEL",
+        "address": "60,00,00,58",
+        "abcId": "preamp_a_level",
+        "idOpcodeFwsOffset": "0x911534",
+        "rangeStartFwsOffset": "0x911549",
+        "min": 0,
+        "max": 100,
+        "step": 1
+      },
+      {
+        "key": "TemporaryBass",
+        "addressMapName": "PREAMP A: BASS",
+        "address": "60,00,00,54",
+        "abcId": "preamp_a_bass",
+        "idOpcodeFwsOffset": "0x9115b2",
+        "rangeStartFwsOffset": "0x9115c7",
+        "min": 0,
+        "max": 100,
+        "step": 1
+      },
+      {
+        "key": "TemporaryMiddle",
+        "addressMapName": "PREAMP A: MIDDLE",
+        "address": "60,00,00,55",
+        "abcId": "preamp_a_middle",
+        "idOpcodeFwsOffset": "0x9115f1",
+        "rangeStartFwsOffset": "0x911606",
+        "min": 0,
+        "max": 100,
+        "step": 1
+      },
+      {
+        "key": "TemporaryTreble",
+        "addressMapName": "PREAMP A: TREBLE",
+        "address": "60,00,00,56",
+        "abcId": "preamp_a_treble",
+        "idOpcodeFwsOffset": "0x911630",
+        "rangeStartFwsOffset": "0x911645",
+        "min": 0,
+        "max": 100,
+        "step": 1
+      },
+      {
+        "key": "TemporaryPresence",
+        "addressMapName": "PREAMP A: PRESENCE",
+        "address": "60,00,00,57",
+        "abcId": "preamp_a_presence",
+        "idOpcodeFwsOffset": "0x91166f",
+        "rangeStartFwsOffset": "0x911684",
+        "min": 0,
+        "max": 100,
+        "step": 1
+      },
+      {
+        "key": "NoiseSuppressorThreshold",
+        "addressMapName": "NS1: THRESHOLD",
+        "address": "60,00,06,64",
+        "abcId": "ns1_threshold",
+        "idOpcodeFwsOffset": "0x91a25d",
+        "rangeStartFwsOffset": "0x91a272",
+        "min": 0,
+        "max": 100,
+        "step": 1
+      },
+      {
+        "key": "ReverbLevel",
+        "addressMapName": "REVERB: EFFECT LEVEL",
+        "address": "60,00,06,18",
+        "abcId": "reverb_effect_level",
+        "idOpcodeFwsOffset": "0x919a16",
+        "rangeStartFwsOffset": "0x919a2b",
+        "min": 0,
+        "max": 100,
+        "step": 1
+      },
+      {
+        "key": "DelayLevel",
+        "addressMapName": "DELAY: EFFECT LEVEL",
+        "address": "60,00,05,66",
+        "abcId": "delay_effect_level",
+        "idOpcodeFwsOffset": "0x9185a2",
+        "rangeStartFwsOffset": "0x9185b7",
+        "min": 0,
+        "max": 120,
+        "step": 1
+      },
+      {
+        "key": "BoosterDrive",
+        "addressMapName": "OD/DS: DRIVE",
+        "address": "60,00,00,32",
+        "abcId": "od_ds_drive",
+        "idOpcodeFwsOffset": "0x910f57",
+        "rangeStartFwsOffset": "0x910f6c",
+        "min": 0,
+        "max": 120,
+        "step": 1
+      },
+      {
+        "key": "BoosterLevel",
+        "addressMapName": "OD/DS: EFFECT LEVEL",
+        "address": "60,00,00,37",
+        "abcId": "od_ds_effect_level",
+        "idOpcodeFwsOffset": "0x910fd5",
+        "rangeStartFwsOffset": "0x910fea",
+        "min": 0,
+        "max": 100,
+        "step": 1
+      },
+      {
+        "key": "BoosterSoloOn",
+        "addressMapName": "OD/DS: SOLO SW",
+        "address": "60,00,00,35",
+        "abcId": "od_ds_solo_sw",
+        "idOpcodeFwsOffset": "0x910fff",
+        "rangeStartFwsOffset": "0x911014",
+        "min": 0,
+        "max": 1,
+        "step": 1
+      },
+      {
+        "key": "BoosterDirectMix",
+        "addressMapName": "OD/DS: DIRECT MIX",
+        "address": "60,00,00,38",
+        "abcId": "od_ds_direct_mix",
+        "idOpcodeFwsOffset": "0x911053",
+        "rangeStartFwsOffset": "0x911068",
+        "min": 0,
+        "max": 100,
+        "step": 1
+      }
+    ],
+    "pedalTypes": [
+      {
+        "key": "BoosterType",
+        "addressMapName": "OD/DS: TYPE",
+        "address": "60,00,00,31",
+        "rawCode": 12,
+        "label": "T-SCREAM",
+        "valueOpcodeFwsOffset": "0x910e1d",
+        "nameOpcodeFwsOffset": "0x910e22"
+      },
+      {
+        "key": "ReverbType",
+        "addressMapName": "REVERB: TYPE",
+        "address": "60,00,06,11",
+        "rawCode": 1,
+        "label": "ROOM",
+        "valueOpcodeFwsOffset": "0x919978",
+        "nameOpcodeFwsOffset": "0x91997d"
+      }
+    ],
+    "limitations": "Does not establish raw/panel conversion, firmware-wide support, acoustic volume safety or persistence."
+  },
+  "gitBlobReplay": {
+    "filesMaterialized": 217,
+    "passed": 18,
+    "failed": 0,
+    "skipped": 1,
+    "results": [
+      {
+        "file": "docs/evidence/gen1-break-stuff-metallic-20261107-155210/verify-evidence.py",
+        "status": "PASS"
+      },
+      {
+        "file": "docs/evidence/gen1-break-stuff-pedals-20261107-155958/verify-evidence.py",
+        "status": "PASS"
+      },
+      {
+        "file": "docs/evidence/gen1-break-stuff-saved-20261107-123837/verify-evidence.py",
+        "status": "PASS"
+      },
+      {
+        "file": "docs/evidence/gen1-break-stuff-saved-20261107-152201/verify-evidence.py",
+        "status": "PASS"
+      },
+      {
+        "file": "docs/evidence/gen1-dirty-rotten-bizkit-20261029-194046/verify-evidence.py",
+        "status": "PASS"
+      },
+      {
+        "file": "docs/evidence/gen1-douche-bag-20261028-154922/verify-evidence.py",
+        "status": "PASS"
+      },
+      {
+        "file": "docs/evidence/gen1-gold-cobra-20261029-193617/verify-evidence.py",
+        "status": "PASS"
+      },
+      {
+        "file": "docs/evidence/gen1-hot-dog-20261028-160056/verify-evidence.py",
+        "status": "PASS"
+      },
+      {
+        "file": "docs/evidence/gen1-livin-it-up-intro-20261028-162317/verify-evidence.py",
+        "status": "PASS"
+      },
+      {
+        "file": "docs/evidence/gen1-megadeth-holy-wars-20261107-122230/verify-evidence.py",
+        "status": "PASS"
+      },
+      {
+        "file": "docs/evidence/gen1-meshuggah-bleed-20261107-121943/verify-evidence.py",
+        "status": "PASS"
+      },
+      {
+        "file": "docs/evidence/gen1-my-generation-20261028-163056/verify-evidence.py",
+        "status": "PASS"
+      },
+      {
+        "file": "docs/evidence/gen1-my-generation-clean-20261107-163913/verify-connected-evidence.py",
+        "status": "PASS"
+      },
+      {
+        "file": "docs/evidence/gen1-my-generation-clean-20261107-163913/verify-evidence.py",
+        "status": "SKIPPED",
+        "reason": "Blocked zero-I/O attempt has separate blocked verification"
+      },
+      {
+        "file": "docs/evidence/gen1-my-generation-delay-up-20261107-164714/verify-evidence.py",
+        "status": "PASS"
+      },
+      {
+        "file": "docs/evidence/gen1-my-generation-level70-20261107-164959/verify-evidence.py",
+        "status": "PASS"
+      },
+      {
+        "file": "docs/evidence/gen1-re-arranged-20261107-122945/verify-evidence.py",
+        "status": "PASS"
+      },
+      {
+        "file": "docs/evidence/gen1-readonly-2026-10-23/verify_read_only.py",
+        "status": "PASS"
+      },
+      {
+        "file": "docs/evidence/gen1-save-ch2-20261107-165641/verify-offline.py",
+        "status": "PASS"
+      }
+    ]
+  },
+  "runtimeAndTestSha256": {
+    "src/audio-analysis/archive.ts": "c5cfc6194ab8ce3d7703d1fe08d2a1163a2eb83323becb70902835498b269b57",
+    "src/audio-analysis/measure.ts": "bdd04ebea0f7e7189fd14adfa755862d6b2a8bdde13aaf7ff403885709aef2e0",
+    "src/audio-analysis/source.ts": "8423009ebad13760d432dcf8a3ace7146a1b952c7ba1131c9c296b06160ddb1a",
+    "src/audio-analysis/tools.ts": "b41ee55c4b6a3bf39f52f5e9b0b3672d30de629ab9de547f203037c5d36ddc7e",
+    "src/audio-analysis/wav.ts": "0082a003f7ad9f3edafb79f03dad1124cf008650b80426541578c28342b404e1",
+    "src/backend.ts": "507b6ecc8098b20ec93a4988bc2c5e7b57d5df10a65372552d42ed1978e4af07",
+    "src/bts.ts": "e1c7aba259bb24b6089f6634c02ba24cc8976c5648acb23f0556ed54884696c0",
+    "src/catalog.ts": "fa8449fa3d787729f02c401fcbe090f0bf444f6102c54648446df9fd4c810435",
+    "src/cdp.ts": "254cc2c84f5e3165594dcf6a5ed6958cc2fc71a5860615130cb031217de340c7",
+    "src/connect.ts": "8619a8e626d10d6309f6819041b6fae029d38ec416b3d3ebc2da1fbe9c91c6dd",
+    "src/controls.ts": "280ce26bd357759737c40f78c1e95d4b8bd24cfdcc967b132df6a548fecad0f3",
+    "src/gen1/adapter.ts": "7bc76b1bc68d8bc0086082b60f5ad9d99d80b19731551348a39ac45c742fa0e1",
+    "src/gen1/native-midi.ts": "ca7e3eee414606269af4d60cc400ab92529d87102991b9f20d7e6dc167f39316",
+    "src/gen1/parameters.ts": "e33bfb602152081372da2bd1b3de50f6bd95fd38dd6f073621f82ad9135c47ad",
+    "src/gen1/protocol.ts": "babc0c3f0e37791333470f8d7a611aecce4eca50c81817de3a494a42704ace98",
+    "src/gen1/save-channel1.ts": "e1ce7f81453d6c89330f90120c4563b9f69c149b529b4279640ce0d774b5445f",
+    "src/gen1/tones.ts": "c1dcedf606948ab185499d48a1c2d55d927a6d701558f410e2196bc9c9ad244c",
+    "src/gen1/tools.ts": "430a53acca7f13f853b8efd01f32957d4aebffc503a3970e88766724b1b04fda",
+    "src/index.ts": "8b95933efff1afdc75024b19a0012d2f1e3095a0113c3444ab1b440b0582dffa",
+    "src/launcher.ts": "3398c56a61998c26440695837b55cce936f2180b2a82f71673b0d01151d67551",
+    "src/library-agent.ts": "efdc79a2301a5b57eee0f5f0b58007435494971eec8b61557e51a5a2c0c17d13",
+    "src/library-refs.ts": "bf955d740a1ac0e41ca528314839638798244b65f81de63435c33035261bc938",
+    "src/library-tools.ts": "bcefe47fc7930c026c180f54ae890ae9ac4076be2f246b46e9736763c72dfebc",
+    "src/library.ts": "324a8edbb4ee68bdb731cbfea2ddb914a92e7e191341ab85b2913a919fe7135e",
+    "src/page-agent.ts": "fabc92a635bfcba53b2421e8f1b19b9f40bdc98ba74b1b7236fa9b63ff99caa6",
+    "src/slots.ts": "e9c41c7a994443c67a02b2b8b8f23a9dd16fef8a47e568ceb3021becac7b8197",
+    "src/tools.ts": "f15cf64ef9dfc056a529750c389c8366e7f1022e2a76256f8f59c158693021d8",
+    "src/tsl-file.ts": "f87b2d837c3b8c4f54983807085b906aeadce1cd07a5d42f20f2c570a5964a1e",
+    "test/audio-analysis-fixtures.ts": "e7e4c30f403cc371b420f384e392bcff85c7f04cd2a65d064f0dc359bcc9f4c5",
+    "test/audio-analysis-mcp.test.ts": "4cd9e020b591969016175aa0235fd3a392711d2cd4b8a1474a1ec132039d07cb",
+    "test/audio-analysis.test.ts": "ee9f07f9e19b9dce5fd63b634025986e6c62b04bbcb9579f410f596cd2a80717",
+    "test/backend.test.ts": "68be99a9e9b4b5af543202a3d0802c8bd51c291dd7c0235e0b6079c225101643",
+    "test/bts-sandbox.ts": "7051f447caffa93a97e6d1fd0cda8d274a2d83f171ed802b2f330cc77588e64f",
+    "test/catalog.test.ts": "a3bdd23317a8127cef7e713ee1758804e78db47a04d5255447f958d957265c2c",
+    "test/cdp.test.ts": "0178a72b59bf03ceac1f0647e29e16745ca8fb5aa93d115e412571f0efb69490",
+    "test/connect.test.ts": "9c38268d3c9b5bd0378660e869c7ba8c4647fd6e1bd395032b21b81ea6c6e59e",
+    "test/controls.test.ts": "428a46c614cb91e5c3ee1e8d277f71f605c7b34c4bebb1ba15859c8efec7ee56",
+    "test/e2e.test.ts": "cf29c4c91680071141d27aaf86d2c5e5fdb01d84de7998a75e58955e42303a04",
+    "test/gen1-channel-save.test.ts": "f90bbf2d700f0c51d6f2ea015ae755c04db8ba08f7f46e26fc8d3592c667b8dc",
+    "test/gen1-native.test.ts": "81a6e1677ba4b0f56ee1bf56eaa4f6b5cc1af61862c880d16b4e7e94c23e045f",
+    "test/gen1-tone.test.ts": "f6edc565921461250d40fae4e70c41e0e255b7061ffb1524e8fa9f7062f7e055",
+    "test/gen1.test.ts": "1b89f1a4201b3588bc1178b2dc405243a1c026a0426bc527e0130c141f59977d",
+    "test/launcher.test.ts": "8461c8ca20f32eb9d9e5c9b8355be43dc8432bc16351771bcdbca33f50e11e7e",
+    "test/library-agent-amp.test.ts": "a08a7b5d66beaa4d241ed92d7b1746e08b4ef124fbe276a1aab830af2e48dde6",
+    "test/library-agent.test.ts": "d41cd4d5a43cff8078f2b29467bd5f0f64248315c54faa5d14e27c4d60562140",
+    "test/library-refs.test.ts": "eeb86181456875161b8f34f3736b057bc457152810f8a9dd01580391923843a0",
+    "test/library-sandbox.test.ts": "a4b1e60edf94132ccd2d9c72c08f966a183664e0daed32a08a8d0105b16608ad",
+    "test/library-sandbox.ts": "3853573ba86d5400c8b1f41a8b4fc216d1d582a388d58904ffb531e19cb90c72",
+    "test/library-tools-liveset.test.ts": "23678dc69c96752fe334c16be6ab3a415904b9fb422307ed15fc46538bb8e9d5",
+    "test/library-tools.test.ts": "9153dcb91a98b3225c6963fd25c1ab4967ed63cd0456d967f32e98f2bc22a892",
+    "test/page-agent.test.ts": "67c0322406f862839c1552ee7172b9ac9edcf4586ab0e24df4a726c0cb78c6b5",
+    "test/sandbox.test.ts": "4ab33578df30393c60dc6ad1764ddf45ee7da150e7f5cf77793f6db0a52104a2",
+    "test/slots.test.ts": "e8550f58004bb492135a2c12e76461310c322e4c9b5616965c65715d0645ede3",
+    "test/tools.test.ts": "8cae6acc5cc67288d5461e6b00c9aed9ca3c9e705b510357599e61698f5531fa",
+    "test/tsl-file.test.ts": "52374fb93920067777f5b6eb66fc0b73dff38bac3f5d0b107551f5bac17987a4"
+  },
+  "publicationStatus": "Prepared; push/PR success requires separate remote verification"
+}
