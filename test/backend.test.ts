@@ -23,7 +23,7 @@ it('preserves all six Gen 3 tool names by default and exposes no Gen 1 writes', 
 });
 it('selects isolated Gen 1 tools with hardware disabled unless explicitly opted in', async () => {
   const r = registry(); registerBackend(r.server, { KATANA_BACKEND: 'gen1' }, neverMidi);
-  expect(r.tools.size).toBe(8);
+  expect(r.tools.size).toBe(9);
   expect([...r.tools.keys()].every(k => k.startsWith('katana_gen1_'))).toBe(true);
   const status = JSON.parse((await r.tools.get('katana_gen1_status')!()).content[0].text);
   expect(status).toMatchObject({ hardwareEnabled: false, connected: false, writesEnabled: false });
@@ -51,7 +51,13 @@ it('serves Gen 1 tools through the real MCP SDK with no hardware and validates i
   await server.connect(serverTransport);
   await client.connect(clientTransport);
   try {
-    const listed = await client.listTools(); expect(listed.tools).toHaveLength(8);
+    const listed = await client.listTools(); expect(listed.tools).toHaveLength(9);
+    const presets = await client.callTool({ name: 'katana_gen1_list_presets', arguments: {} });
+    expect(JSON.parse((presets.content as { text: string }[])[0].text).presets).toHaveLength(5);
+    for (const name of ['breakstuff', 'douchebag', 'hotdog', 'livin-it-up']) {
+      const preview = await client.callTool({ name: 'katana_gen1_apply_tone', arguments: { name } });
+      expect(JSON.parse((preview.content as { text: string }[])[0].text)).toMatchObject({ dryRun: true, deviceIO: false });
+    }
     const result = await client.callTool({ name: 'katana_gen1_status', arguments: {} });
     expect(result.isError).not.toBe(true);
     const blocked = await client.callTool({ name: 'katana_gen1_connect', arguments: {} });
@@ -60,6 +66,14 @@ it('serves Gen 1 tools through the real MCP SDK with no hardware and validates i
     expect(invalid.isError).toBe(true);
     const plan = await client.callTool({ name: 'katana_gen1_apply_tone', arguments: { name: 'metal' } });
     expect(JSON.parse((plan.content as { text: string }[])[0].text)).toMatchObject({ dryRun: true, deviceIO: false });
+    const ceilingPlan = await client.callTool({ name: 'katana_gen1_apply_tone', arguments: { name: 'metal', outputLevel: 70 } });
+    expect(ceilingPlan.isError).not.toBe(true);
+    expect(JSON.parse((ceilingPlan.content as { text: string }[])[0].text)).toMatchObject({ requestedOutputLevel: 70, dryRun: true, deviceIO: false });
+    const overCeiling = await client.callTool({ name: 'katana_gen1_apply_tone', arguments: { name: 'metal', outputLevel: 71 } });
+    expect(overCeiling.isError).toBe(true);
+    const invalidLevel = await client.callTool({ name: 'katana_gen1_set', arguments: { key: 'TemporaryLevel', value: 71 } });
+    expect(invalidLevel.isError).toBe(true);
+    expect((invalidLevel.content as { text: string }[])[0].text).toContain('ceiling 70');
     const apply = await client.callTool({ name: 'katana_gen1_apply_tone', arguments: { name: 'metal', dryRun: false } });
     expect(apply.isError).toBe(true);
   } finally { await client.close(); await server.close(); }

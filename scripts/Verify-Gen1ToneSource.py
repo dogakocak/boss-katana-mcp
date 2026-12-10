@@ -86,6 +86,10 @@ def inspect(root):
         ('NoiseSuppressorThreshold', 'NS1: THRESHOLD', 'ns1_threshold', 0x91a25d, 0x91a272, 100),
         ('ReverbLevel', 'REVERB: EFFECT LEVEL', 'reverb_effect_level', 0x919a16, 0x919a2b, 100),
         ('DelayLevel', 'DELAY: EFFECT LEVEL', 'delay_effect_level', 0x9185a2, 0x9185b7, 120),
+        ('BoosterDrive', 'OD/DS: DRIVE', 'od_ds_drive', 0x910f57, 0x910f6c, 120),
+        ('BoosterLevel', 'OD/DS: EFFECT LEVEL', 'od_ds_effect_level', 0x910fd5, 0x910fea, 100),
+        ('BoosterSoloOn', 'OD/DS: SOLO SW', 'od_ds_solo_sw', 0x910fff, 0x911014, 1),
+        ('BoosterDirectMix', 'OD/DS: DIRECT MIX', 'od_ds_direct_mix', 0x911053, 0x911068, 100),
     ]
     entries = json.loads(address_bytes)['temporary']
     for key, label, identifier, id_offset, range_offset, maximum in rows:
@@ -105,8 +109,25 @@ def inspect(root):
         facts.append({'key': key, 'addressMapName': label, 'address': mapped[0]['address'],
             'abcId': identifier, 'idOpcodeFwsOffset': hex(id_offset),
             'rangeStartFwsOffset': hex(range_offset), **values})
+    types = []
+    # Recorded literal val/name operands inside ParameterDefinitionGT's type arrays.
+    # This does not execute/decompile the SWF or establish device firmware support.
+    for key, label, code, name, code_offset, name_offset in [
+        ('BoosterType', 'OD/DS: TYPE', 12, 'T-SCREAM', 0x910e1d, 0x910e22),
+        ('ReverbType', 'REVERB: TYPE', 1, 'ROOM', 0x919978, 0x91997d),
+    ]:
+        if data[code_offset:code_offset + 2] != bytes([0x24, code]):
+            raise ValueError(f'Unexpected type code: {key}')
+        if pushed_string(data, strings, code_offset + 2)[0] != 'name' or pushed_string(data, strings, name_offset)[0] != name:
+            raise ValueError(f'Unexpected type label: {key}')
+        mapped = [p for p in entries if p.get('name') == label]
+        if len(mapped) != 1 or mapped[0]['size'] != '00,00,00,01':
+            raise ValueError(f'Unexpected type address: {key}')
+        types.append({'key': key, 'addressMapName': label, 'address': mapped[0]['address'],
+            'rawCode': code, 'label': name, 'valueOpcodeFwsOffset': hex(code_offset),
+            'nameOpcodeFwsOffset': hex(name_offset)})
     return {'status': 'PASS', 'authority': 'installed BTS 4.0.0 static definitions; not a hardware range sweep',
-        'swfSha256': swf_sha, 'addressMapSha256': map_sha, 'facts': facts,
+        'swfSha256': swf_sha, 'addressMapSha256': map_sha, 'facts': facts, 'pedalTypes': types,
         'limitations': 'Does not establish raw/panel conversion, firmware-wide support, acoustic volume safety or persistence.'}
 
 
