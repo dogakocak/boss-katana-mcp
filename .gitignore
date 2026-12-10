@@ -24,3 +24,6 @@ desktop.ini
 # Local agent working files
 .superpowers/
 .claude/
+
+# Private sound-analysis exports, audio and per-user reports (never publish)
+data/audio-analysis/

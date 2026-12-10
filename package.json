@@ -11,6 +11,7 @@
     "build": "tsc -p tsconfig.json",
     "test": "vitest run",
     "test:gen1": "vitest run test/gen1.test.ts test/gen1-native.test.ts test/gen1-tone.test.ts test/backend.test.ts",
+    "test:audio-analysis": "vitest run test/audio-analysis.test.ts test/audio-analysis-mcp.test.ts",
     "test:e2e": "powershell -NoProfile -Command \"$env:KATANA_E2E='1'; npx vitest run test/e2e.test.ts\""
   },
   "dependencies": {

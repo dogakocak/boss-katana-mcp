@@ -5,9 +5,18 @@ import { registerKatanaTools } from './tools.js';
 import { Gen1MidiAdapter, type MidiBackend } from './gen1/adapter.js';
 import { createNativeMidiBackend } from './gen1/native-midi.js';
 import { registerGen1Tools } from './gen1/tools.js';
+import { AudioAnalysisArchive } from './audio-analysis/archive.js';
+import { registerAudioAnalysisTools } from './audio-analysis/tools.js';
 
 export function registerBackend(server: McpServer, env: NodeJS.ProcessEnv = process.env,
   midi: MidiBackend = createNativeMidiBackend()): void {
+  const mode = env.KATANA_MODE ?? 'tone';
+  if (!['tone', 'audio-analysis'].includes(mode)) throw new Error(`Unknown KATANA_MODE: ${mode}. Use tone or audio-analysis.`);
+  if (mode === 'audio-analysis' || env.KATANA_ENABLE_AUDIO_ANALYSIS === '1') {
+    registerAudioAnalysisTools(server, new AudioAnalysisArchive(env.KATANA_AUDIO_ANALYSIS_DIR));
+    // Analysis-only mode never registers amp tools, even when hardware/write gates are set.
+    if (mode === 'audio-analysis') return;
+  }
   const backend = env.KATANA_BACKEND ?? 'gen3';
   if (backend === 'gen3') {
     registerKatanaTools(server, { bts: createCdpBts(), launch: () => launch() });
