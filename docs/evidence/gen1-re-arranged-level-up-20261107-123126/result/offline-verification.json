@@ -1,0 +1,35 @@
+{
+  "verification": "PASS",
+  "operation": "BLOCKED_NO_WRITE",
+  "currentLevel": 44,
+  "requestedTarget": 8,
+  "softwareCeiling": 10,
+  "counts": {
+    "identity": 1,
+    "rq1": 18,
+    "dt1": 0,
+    "received": 19
+  },
+  "observed": {
+    "TemporaryAmpType": 8,
+    "BoosterOn": 0,
+    "ModOn": 0,
+    "FxOn": 0,
+    "TemporaryGain": 28,
+    "TemporaryBass": 48,
+    "TemporaryMiddle": 55,
+    "TemporaryTreble": 58,
+    "TemporaryPresence": 32,
+    "NoiseSuppressorOn": 1,
+    "NoiseSuppressorThreshold": 25,
+    "DelayLevel": 35,
+    "ReverbLevel": 15,
+    "DelayOn": 1,
+    "ReverbOn": 1,
+    "DelayTime": 542,
+    "DelayFeedback": 35,
+    "TemporaryLevel": 44
+  },
+  "auditSha256": "cc664d3c1f6244f4ddad62fc8ddb1b0017003e72c80a82e828fd0e459da9dc70",
+  "hardwareIO": "Only retained evidence examined; no additional device I/O"
+}

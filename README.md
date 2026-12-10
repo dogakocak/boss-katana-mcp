@@ -59,6 +59,12 @@ Describe a tone and the knobs in **BOSS TONE STUDIO** move live, as if you had t
 
 ### Experimental Gen 1 support
 
+Local experimental presets are available for **Break Stuff, Douche Bag, Hot Dog
+(heavy rhythm), and Livin’ It Up (delayed intro)**. Use
+`katana_gen1_list_presets` to list them or `katana_gen1_apply_tone` to preview
+(default: zero MIDI I/O). Livin It Up has read-only delay prerequisites.
+See [song preset usage and limitations](docs/gen1-song-presets.md).
+
 KATANA-50 Gen 1 has an isolated, **experimental** direct MIDI backend. Its
 **read-only adapter path was verified on one operator-labelled KATANA-50 Gen 1**
 on 2026-10-23: identity matched, all 20 addresses read successfully in 23
@@ -78,14 +84,16 @@ Audible quality, other firmware and physical fault recovery remain unverified.
 `katana_gen1_apply_tone {"name":"metal"}` previews with **zero I/O** by default.
 Applying requires `dryRun:false`, a connection and both write/low-MASTER startup
 opt-ins. Bounded effective amp/Gain/EQ/effect-toggle/NS1 controls are also available
-through `katana_gen1_set`. Temporary LEVEL is capped at 10; the metal recipe ends
-at `min(previous LEVEL,5)`. Keep physical MASTER low. All panel/system, patch-save
-and firmware writes remain blocked; Gen 3 tone recipes do not apply to Gen 1.
+through `katana_gen1_set`. Temporary LEVEL is capped at 70; the metal recipe ends
+at `min(previous LEVEL,5)`. Keep physical MASTER low. The Gen 1 MCP tools block
+panel/system, patch-save and firmware writes; Gen 3 tone recipes do not apply to Gen 1.
 See [write support and its source evidence](docs/gen1-write-support.md) and the
 [approved physical session report](docs/gen1-hardware-metal-2026-10-23.md).
 
 The later operator-commanded delay/reverb extension adds `DelayLevel` and bounded
-`ReverbLevel` writes (0..50): 32 readable keys, 16 writable effective controls.
+`ReverbLevel` writes (0..50), initially 32 readable keys and 16 writable controls.
+With the bounded pedal extension, the current catalog contains **38 readable keys
+and 22 writable effective controls**.
 Both effects ON and wet levels 15 passed readback on the recorded device; audible
 quality remains unverified. Details are in the [command journal](docs/gen1-user-command-log.md).
 
@@ -204,6 +212,20 @@ python assets/src/build.py   # rebuild the README images (Pillow + Edge)
 > `Enable-BossKatanaMcp.ps1` makes BOSS TONE STUDIO **always** open a DevTools port on `127.0.0.1:9222`. While the
 > app is open, any local process can control it through that port. Run `scripts\Disable-BossKatanaMcp.ps1` when you
 > don't need it.
+
+Gen 1 also supports bounded **T-SCREAM overdrive** and **ROOM reverb** controls,
+including booster drive/level. New pedal parameters require temporary LEVEL=0;
+all existing write gates remain. [Source, limits and manual-device evidence](docs/gen1-pedal-support.md).
+
+## Experimental “Ses analizi” mode
+
+Songsterr link → official Plus WAV export through the MCP client's browser →
+local signal analysis → reusable JSON/Markdown archive. Set
+`KATANA_MODE=audio-analysis` for four analysis tools with **no amp I/O**, or
+`KATANA_ENABLE_AUDIO_ANALYSIS=1` to add archive search/retrieval to the normal tone
+backend. A browser-capable client handles the official download; the server is
+not a standalone Songsterr downloader. Exports are Songsterr synthesized audio,
+not authenticated artist tones. [Setup, workflow and limits](docs/audio-analysis.md).
 
 ## Contributing
 

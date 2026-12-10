@@ -1,0 +1,75 @@
+{
+  "name": "livin-it-up-delayed-intro-inspired",
+  "experimental": true,
+  "rawValues": true,
+  "changes": [
+    {
+      "key": "TemporaryAmpType",
+      "value": 8
+    },
+    {
+      "key": "BoosterOn",
+      "value": 0
+    },
+    {
+      "key": "ModOn",
+      "value": 0
+    },
+    {
+      "key": "FxOn",
+      "value": 0
+    },
+    {
+      "key": "ReverbOn",
+      "value": 0
+    },
+    {
+      "key": "TemporaryGain",
+      "value": 35
+    },
+    {
+      "key": "TemporaryBass",
+      "value": 48
+    },
+    {
+      "key": "TemporaryMiddle",
+      "value": 55
+    },
+    {
+      "key": "TemporaryTreble",
+      "value": 60
+    },
+    {
+      "key": "TemporaryPresence",
+      "value": 35
+    },
+    {
+      "key": "NoiseSuppressorOn",
+      "value": 1
+    },
+    {
+      "key": "NoiseSuppressorThreshold",
+      "value": 30
+    },
+    {
+      "key": "DelayLevel",
+      "value": 45
+    },
+    {
+      "key": "DelayOn",
+      "value": 1
+    }
+  ],
+  "requestedOutputLevel": 5,
+  "authenticArtistPreset": false,
+  "audibleResultVerified": false,
+  "operatorRequest": "livin it up - limpbizkit girişi. delayli hali",
+  "operatorConfirmation": "Continued 2026-10-28 chat session: MASTER low and Tone Studio closed confirmed immediately before Break Stuff command; no intervening change reported",
+  "outputPolicy": "Pre-read all originals; reduce LEVEL to zero; set evidenced parameters; verify all; final LEVEL=min(original,5). No retry, rollback, patch save or firmware operation.",
+  "artistSource": null,
+  "sourceLimit": "No primary evidence found for exact Livin It Up intro settings. Manually selected Clean+delay approximation; DelayTime and DelayFeedback are read-only and preserved; no exact song tempo match claimed.",
+  "readOnlyKeys": [
+    "DelayTime",
+    "DelayFeedback"
+  ]
+}

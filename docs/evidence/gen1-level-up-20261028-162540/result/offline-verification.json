@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "mode": "offline-only-no-hardware",
+  "checks": [
+    "Single exact LEVEL8 DT1 only",
+    "All retained Roland frame checksums",
+    "Recorded before5 after8 and sampled context unchanged",
+    "Audit hash",
+    "Clean disconnect"
+  ],
+  "auditSha256": "01d3ad2b5c88a5c9500e47f6bff40dc66980000cd0987bb9502e5a12b009947b"
+}

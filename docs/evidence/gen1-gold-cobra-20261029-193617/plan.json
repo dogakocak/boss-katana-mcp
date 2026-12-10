@@ -1,0 +1,67 @@
+{
+  "name": "gold-cobra-rhythm-inspired-transient",
+  "experimental": true,
+  "rawValues": true,
+  "changes": [
+    {
+      "key": "TemporaryAmpType",
+      "value": 23
+    },
+    {
+      "key": "BoosterOn",
+      "value": 0
+    },
+    {
+      "key": "ModOn",
+      "value": 0
+    },
+    {
+      "key": "FxOn",
+      "value": 0
+    },
+    {
+      "key": "DelayOn",
+      "value": 0
+    },
+    {
+      "key": "ReverbOn",
+      "value": 0
+    },
+    {
+      "key": "TemporaryGain",
+      "value": 80
+    },
+    {
+      "key": "TemporaryBass",
+      "value": 60
+    },
+    {
+      "key": "TemporaryMiddle",
+      "value": 50
+    },
+    {
+      "key": "TemporaryTreble",
+      "value": 55
+    },
+    {
+      "key": "TemporaryPresence",
+      "value": 35
+    },
+    {
+      "key": "NoiseSuppressorOn",
+      "value": 1
+    },
+    {
+      "key": "NoiseSuppressorThreshold",
+      "value": 50
+    }
+  ],
+  "requestedOutputLevel": 5,
+  "authenticArtistPreset": false,
+  "audibleResultVerified": false,
+  "operatorRequest": "Songsterr Gold Cobra s83581; arayüzden yapma, eskisi gibi normal yap, ben onaylayınca kaydet",
+  "operatorConfirmation": "Physical MASTER low confirmed 2026-10-29; Tone Studio closed confirmed in current chat. Temporary MIDI edits approved; preset library/CH save not approved.",
+  "outputPolicy": "Pre-read originals; LEVEL=0 while editing; final LEVEL=min(original,5); no retries, rollback, preset library registration, CH save or firmware operation.",
+  "artistSource": "https://www.songsterr.com/a/wsa/limp-bizkit-gold-cobra-tab-s83581",
+  "sourceLimit": "Song page identifies distortion rhythm guitar, but no exact effect parameters. Manually chosen approximation, not artist preset."
+}

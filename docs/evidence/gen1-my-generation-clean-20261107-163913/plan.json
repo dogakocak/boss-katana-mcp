@@ -1,0 +1,85 @@
+{
+  "name": "my-generation-2m10-clean-light-delay-transient",
+  "experimental": true,
+  "rawValues": true,
+  "changes": [
+    {
+      "key": "TemporaryAmpType",
+      "value": 8
+    },
+    {
+      "key": "BoosterOn",
+      "value": 0
+    },
+    {
+      "key": "ModOn",
+      "value": 0
+    },
+    {
+      "key": "FxOn",
+      "value": 0
+    },
+    {
+      "key": "TemporaryGain",
+      "value": 24
+    },
+    {
+      "key": "TemporaryBass",
+      "value": 45
+    },
+    {
+      "key": "TemporaryMiddle",
+      "value": 55
+    },
+    {
+      "key": "TemporaryTreble",
+      "value": 60
+    },
+    {
+      "key": "TemporaryPresence",
+      "value": 32
+    },
+    {
+      "key": "NoiseSuppressorOn",
+      "value": 1
+    },
+    {
+      "key": "NoiseSuppressorThreshold",
+      "value": 20
+    },
+    {
+      "key": "DelayLevel",
+      "value": 22
+    },
+    {
+      "key": "ReverbType",
+      "value": 1
+    },
+    {
+      "key": "ReverbLevel",
+      "value": 8
+    },
+    {
+      "key": "DelayOn",
+      "value": 1
+    },
+    {
+      "key": "ReverbOn",
+      "value": 1
+    }
+  ],
+  "requestedOutputLevel": 30,
+  "authenticArtistPreset": false,
+  "audibleResultVerified": false,
+  "operatorRequest": "My Generation clean riff from 2:10; analyze and apply now; CH2 only after later approval",
+  "operatorConfirmation": "2026-11-07: active-session physical MASTER low and Tone Studio closed confirmation. Temporary edits requested; preset/library/CH save not approved.",
+  "outputPolicy": "Pre-read all fields; LEVEL0 before targets; verify; restore min(initial,30). No channel/preset/name/system/firmware writes.",
+  "artistSource": "https://www.songsterr.com/a/wsa/limp-bizkit-my-generation-tab-s492",
+  "sourceLimit": "Songsterr clean break/alternate picking label verified. Official synth WAV 130-150s measured, original recording and timeline alignment unverified; no measured numeric Katana mapping. Hand-selected clean/light-delay/ROOM approximation. Existing DelayTime/Feedback preserved; delay algorithm not identified or changed.",
+  "readOnlyKeys": [
+    "DelayTime",
+    "DelayFeedback"
+  ],
+  "analysisId": "4b2b509f-2249-4a18-92f0-a7a6a2042b06",
+  "channel2SaveApproved": false
+}

@@ -1,0 +1,60 @@
+{
+  "operation": "save Bank A / CH2",
+  "overwriteChannel2Approved": true,
+  "operatorRequest": "olmus channel2 ye kaydet",
+  "operatorConfirmation": "User approved current My Generation clean/delay tone and permanent CH2 save; active-session low physical MASTER/Tone Studio closed attestation retained. CH1 writes not authorized.",
+  "expected": {
+    "DelayLevel": 45,
+    "DelayOn": 1,
+    "TemporaryAmpType": 8,
+    "BoosterOn": 0,
+    "ModOn": 0,
+    "FxOn": 0,
+    "TemporaryGain": 24,
+    "TemporaryBass": 45,
+    "TemporaryMiddle": 55,
+    "TemporaryTreble": 60,
+    "TemporaryPresence": 32,
+    "NoiseSuppressorOn": 1,
+    "NoiseSuppressorThreshold": 20,
+    "ReverbType": 1,
+    "ReverbLevel": 8,
+    "ReverbOn": 1,
+    "DelayTime": 448,
+    "DelayFeedback": 35,
+    "TemporaryLevel": 70
+  },
+  "reapplyApprovedTone": true,
+  "source": {
+    "corroboration": "https://raw.githubusercontent.com/snhirsch/katana-midi-bridge/master/doc/katana_sysex.txt",
+    "saveAddress": [
+      127,
+      0,
+      1,
+      4
+    ],
+    "saveData": [
+      0,
+      2
+    ],
+    "savedPrefix": [
+      16,
+      2
+    ],
+    "protectedPrefix": [
+      16,
+      1
+    ],
+    "channel50Labels": [
+      "PANEL",
+      "A: CH1",
+      "A: CH2",
+      "B: CH1",
+      "B: CH2"
+    ],
+    "pinnedSourceReference": "docs/evidence/gen1-save-ch1-20261107-162559/plan.json"
+  },
+  "policy": "Backup before all writes; exact approved clean fields only may be restored muted; no timing/feedback writes. Single CH2 save, separate read-only verification, no CH1 writes.",
+  "previousNoWritePreflight": "docs\\evidence\\gen1-save-ch2-20261107-165338",
+  "reason": "Read-only preflight found stored CH1 metal tone instead of the user-approved clean tone. Restore exact approved clean/delay45/LEVEL70 in the same connection under LEVEL0 before the single CH2 save. DelayTime/Feedback remain read-only and must match."
+}

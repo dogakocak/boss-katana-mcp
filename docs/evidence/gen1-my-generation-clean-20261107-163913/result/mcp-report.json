@@ -1,0 +1,229 @@
+{
+  "status": "FAIL",
+  "startedAtUtc": "2026-11-07T16:39:32.754Z",
+  "mode": "operator-requested-my-generation-clean-MCP-stdio",
+  "node": "v24.14.1",
+  "sourceRevision": "2caeb9856b1f93513beb616ae36727b84c98ddbe",
+  "sourceFiles": {
+    "src/gen1/adapter.ts": "7bc76b1bc68d8bc0086082b60f5ad9d99d80b19731551348a39ac45c742fa0e1",
+    "src/gen1/parameters.ts": "802d0cbb6dc71384d1ba76b85ecc8e5a1c7910cc5764ca3fb04b6508c64854e0",
+    "src/gen1/tones.ts": "c1dcedf606948ab185499d48a1c2d55d927a6d701558f410e2196bc9c9ad244c",
+    "src/gen1/tools.ts": "430a53acca7f13f853b8efd01f32957d4aebffc503a3970e88766724b1b04fda",
+    "src/gen1/protocol.ts": "babc0c3f0e37791333470f8d7a611aecce4eca50c81817de3a494a42704ace98",
+    "src/gen1/native-midi.ts": "ca7e3eee414606269af4d60cc400ab92529d87102991b9f20d7e6dc167f39316",
+    "src/backend.ts": "f41785beaf6fa6aa15aad4ba1166a9cc52401c951fd410af823f9f570226ea77",
+    "src/index.ts": "8b95933efff1afdc75024b19a0012d2f1e3095a0113c3444ab1b440b0582dffa",
+    "dist/gen1/adapter.js": "b3b160edacb314ba3bcea5427133c8f9aaf55b4bd4f0ebabf770b03975646169",
+    "dist/gen1/parameters.js": "d61cc20371855ec352f23b076331b0cfdba57ff8dfc30b3d2e4258f1e460a594",
+    "dist/gen1/tones.js": "9adf91881bfabe5c480f20b0979a7e3c5a5a6116a8477d6c1a5a0631aa32df52",
+    "dist/gen1/tools.js": "a5a2c20f8e34aa66bb51990e83591494d6dcc8e3f5453bc437278580a225ba24",
+    "dist/gen1/protocol.js": "fa4bc1775c0b864323336383ede919e6034b8a39d2b43e4f915592f4643ab929",
+    "dist/gen1/native-midi.js": "fa1a04f559a503787190cbfedc7beb7409ae83e4889dca94863459ab4e58f7b7",
+    "dist/backend.js": "1de3094adfcb71cdcfc24bd1e1cb171972828d52abb8913b728ce7d6ff6153cf",
+    "dist/index.js": "861af1dc7f2038cd63e15a054289506a6e31f9a7333cd6c7fb2256ae68eb8ce6",
+    "scripts/Apply-Gen1Metal.mjs": "bd7511e81178654fb420767dcd96272f5230bd6ff142534b7c687c337ce67aaa",
+    "scripts/Gen1MetalGuard.mjs": "c3390b0e82c4bfb25f3046207f4874cadd7e6adc388f91682880eca44d687ddc",
+    "session/runner.mjs": "02341ec1fa76faa91424ef82600ee18ddfd2ba76dacd2a85fa76935a8ea98248",
+    "session/guard.mjs": "0869eff4af29b186df2c518edce7e6182d902cc91bf51f9bedb1ffd486e91df1",
+    "session/plan.json": "9b1b8ae80b8b864085049f008bbff9656f977e97d85baf70aa0e660684616fbf"
+  },
+  "operatorAttestation": {
+    "writesApproved": true,
+    "physicalMasterLow": true,
+    "modelLabel": "KATANA-50 Gen 1",
+    "confirmedOn": "2026-11-07",
+    "scope": "Continued current chat session; no repeated physical confirmation"
+  },
+  "calls": [
+    {
+      "name": "katana_gen1_status",
+      "arguments": {},
+      "startedAtUtc": "2026-11-07T16:39:33.166Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"backend\": \"gen1-midi\",\n  \"experimental\": true,\n  \"hardwareEnabled\": true,\n  \"connected\": false,\n  \"locked\": false,\n  \"modelConfirmedByOperator\": true,\n  \"firmware\": \"unknown\",\n  \"volumeWrites\": false,\n  \"temporaryLevelWriteCeiling\": 30,\n  \"writesEnabled\": true,\n  \"warning\": \"Cached connection state; physical liveness is checked by explicit I/O. MIDI identity cannot prove KATANA-50 submodel.\"\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T16:39:33.170Z"
+    },
+    {
+      "name": "katana_gen1_discover",
+      "arguments": {},
+      "startedAtUtc": "2026-11-07T16:39:33.171Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "Expected exactly one KATANA input/output pair. Check USB, driver and close Tone Studio."
+          }
+        ],
+        "isError": true
+      },
+      "finishedAtUtc": "2026-11-07T16:39:33.198Z"
+    },
+    {
+      "name": "katana_gen1_disconnect",
+      "arguments": {},
+      "startedAtUtc": "2026-11-07T16:39:33.199Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"backend\": \"gen1-midi\",\n  \"experimental\": true,\n  \"hardwareEnabled\": true,\n  \"connected\": false,\n  \"locked\": false,\n  \"modelConfirmedByOperator\": true,\n  \"firmware\": \"unknown\",\n  \"volumeWrites\": false,\n  \"temporaryLevelWriteCeiling\": 30,\n  \"writesEnabled\": true,\n  \"warning\": \"Cached connection state; physical liveness is checked by explicit I/O. MIDI identity cannot prove KATANA-50 submodel.\"\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T16:39:33.201Z"
+    }
+  ],
+  "failure": "Error: katana_gen1_discover: Expected exactly one KATANA input/output pair. Check USB, driver and close Tone Studio.",
+  "cleanupFailure": null,
+  "stderr": "\r\nMidiInWinMM::initialize: no MIDI input devices currently available.\r\n\r\n",
+  "environment": {
+    "KATANA_MODE": "tone",
+    "KATANA_ENABLE_AUDIO_ANALYSIS": "0",
+    "KATANA_BACKEND": "gen1",
+    "KATANA_GEN1_ENABLE_HARDWARE": "1",
+    "KATANA_GEN1_MODEL_CONFIRMED": "1",
+    "KATANA_GEN1_ALLOW_WRITES": "1",
+    "KATANA_GEN1_LOW_MASTER_CONFIRMED": "1"
+  },
+  "operatorRequest": "My Generation 2:10 clean/light delay; direct MIDI, temporary only; CH2 save awaits approval",
+  "tools": [
+    "katana_gen1_status",
+    "katana_gen1_list_params",
+    "katana_gen1_list_presets",
+    "katana_gen1_discover",
+    "katana_gen1_connect",
+    "katana_gen1_disconnect",
+    "katana_gen1_read",
+    "katana_gen1_set",
+    "katana_gen1_apply_tone"
+  ],
+  "initialStatus": {
+    "backend": "gen1-midi",
+    "experimental": true,
+    "hardwareEnabled": true,
+    "connected": false,
+    "locked": false,
+    "modelConfirmedByOperator": true,
+    "firmware": "unknown",
+    "volumeWrites": false,
+    "temporaryLevelWriteCeiling": 30,
+    "writesEnabled": true,
+    "warning": "Cached connection state; physical liveness is checked by explicit I/O. MIDI identity cannot prove KATANA-50 submodel."
+  },
+  "preview": {
+    "name": "my-generation-2m10-clean-light-delay-transient",
+    "experimental": true,
+    "rawValues": true,
+    "changes": [
+      {
+        "key": "TemporaryAmpType",
+        "value": 8
+      },
+      {
+        "key": "BoosterOn",
+        "value": 0
+      },
+      {
+        "key": "ModOn",
+        "value": 0
+      },
+      {
+        "key": "FxOn",
+        "value": 0
+      },
+      {
+        "key": "TemporaryGain",
+        "value": 24
+      },
+      {
+        "key": "TemporaryBass",
+        "value": 45
+      },
+      {
+        "key": "TemporaryMiddle",
+        "value": 55
+      },
+      {
+        "key": "TemporaryTreble",
+        "value": 60
+      },
+      {
+        "key": "TemporaryPresence",
+        "value": 32
+      },
+      {
+        "key": "NoiseSuppressorOn",
+        "value": 1
+      },
+      {
+        "key": "NoiseSuppressorThreshold",
+        "value": 20
+      },
+      {
+        "key": "DelayLevel",
+        "value": 22
+      },
+      {
+        "key": "ReverbType",
+        "value": 1
+      },
+      {
+        "key": "ReverbLevel",
+        "value": 8
+      },
+      {
+        "key": "DelayOn",
+        "value": 1
+      },
+      {
+        "key": "ReverbOn",
+        "value": 1
+      }
+    ],
+    "requestedOutputLevel": 30,
+    "authenticArtistPreset": false,
+    "audibleResultVerified": false,
+    "operatorRequest": "My Generation clean riff from 2:10; analyze and apply now; CH2 only after later approval",
+    "operatorConfirmation": "2026-11-07: active-session physical MASTER low and Tone Studio closed confirmation. Temporary edits requested; preset/library/CH save not approved.",
+    "outputPolicy": "Pre-read all fields; LEVEL0 before targets; verify; restore min(initial,30). No channel/preset/name/system/firmware writes.",
+    "artistSource": "https://www.songsterr.com/a/wsa/limp-bizkit-my-generation-tab-s492",
+    "sourceLimit": "Songsterr clean break/alternate picking label verified. Official synth WAV 130-150s measured, original recording and timeline alignment unverified; no measured numeric Katana mapping. Hand-selected clean/light-delay/ROOM approximation. Existing DelayTime/Feedback preserved; delay algorithm not identified or changed.",
+    "readOnlyKeys": [
+      "DelayTime",
+      "DelayFeedback"
+    ],
+    "analysisId": "4b2b509f-2249-4a18-92f0-a7a6a2042b06",
+    "channel2SaveApproved": false,
+    "dryRun": true,
+    "deviceIO": false
+  },
+  "disconnected": {
+    "backend": "gen1-midi",
+    "experimental": true,
+    "hardwareEnabled": true,
+    "connected": false,
+    "locked": false,
+    "modelConfirmedByOperator": true,
+    "firmware": "unknown",
+    "volumeWrites": false,
+    "temporaryLevelWriteCeiling": 30,
+    "writesEnabled": true,
+    "warning": "Cached connection state; physical liveness is checked by explicit I/O. MIDI identity cannot prove KATANA-50 submodel."
+  },
+  "audit": {
+    "sha256": "c65a0e0339fd901fff19b3a342e7fdf0cc99c2c5076b205dbe899fb99253d386",
+    "sent": 0,
+    "identity": 0,
+    "rq1": 0,
+    "dt1": 0,
+    "blocked": 0,
+    "received": 0
+  },
+  "completedAtUtc": "2026-11-07T16:39:33.214Z"
+}

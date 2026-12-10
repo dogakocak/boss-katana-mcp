@@ -1,0 +1,23 @@
+{
+  "name": "livin-it-up-volume-increase",
+  "operatorRequest": "sesi arttır",
+  "changes": [
+    {
+      "key": "TemporaryLevel",
+      "value": 8
+    }
+  ],
+  "readKeys": [
+    "TemporaryLevel",
+    "TemporaryAmpType",
+    "TemporaryGain",
+    "DelayOn",
+    "DelayLevel",
+    "DelayTime",
+    "DelayFeedback",
+    "ReverbOn"
+  ],
+  "experimental": true,
+  "operatorConfirmation": "Same active chat session; physical MASTER low and Tone Studio closed confirmed on 2026-10-28",
+  "outputPolicy": "Only TemporaryLevel=8, within existing ceiling10. No effect writes, patch save, firmware, retry or rollback."
+}

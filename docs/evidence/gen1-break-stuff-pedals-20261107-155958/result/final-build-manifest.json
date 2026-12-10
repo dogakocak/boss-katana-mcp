@@ -1,0 +1,24 @@
+{
+  "recordedAtUtc": "2026-11-07T16:03:13.178941+00:00",
+  "build": "PASS",
+  "gen1Tests": {
+    "pass": 150,
+    "fail": 0
+  },
+  "fullSuite": {
+    "pass": 210,
+    "fail": 0,
+    "skipped": 49
+  },
+  "sourceAndBuild": {
+    "src/gen1/parameters.ts": "802d0cbb6dc71384d1ba76b85ecc8e5a1c7910cc5764ca3fb04b6508c64854e0",
+    "src/gen1/adapter.ts": "7bc76b1bc68d8bc0086082b60f5ad9d99d80b19731551348a39ac45c742fa0e1",
+    "src/gen1/tools.ts": "430a53acca7f13f853b8efd01f32957d4aebffc503a3970e88766724b1b04fda",
+    "dist/gen1/parameters.js": "d61cc20371855ec352f23b076331b0cfdba57ff8dfc30b3d2e4258f1e460a594",
+    "dist/gen1/adapter.js": "b3b160edacb314ba3bcea5427133c8f9aaf55b4bd4f0ebabf770b03975646169",
+    "dist/gen1/tools.js": "a5a2c20f8e34aa66bb51990e83591494d6dcc8e3f5453bc437278580a225ba24",
+    "scripts/Verify-Gen1ToneSource.py": "2aba4d16f27ea992a3415c986a14fce02dac7a431a02b749a107445e3d0e8beb",
+    "docs/gen1-pedal-source-evidence.json": "9f58956f01781e0989c55160dfeae7740724b8f78dbfd1426c3b0e53db4c5ee6"
+  },
+  "note": "Final source/build. Only the invalid-algorithm error wording changed after the captured hardware run; original report hashes are preserved. No further hardware I/O."
+}

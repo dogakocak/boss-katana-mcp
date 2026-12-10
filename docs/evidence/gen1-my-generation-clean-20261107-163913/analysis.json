@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "analyzerVersion": "1.0.0",
+  "id": "4b2b509f-2249-4a18-92f0-a7a6a2042b06",
+  "status": "analyzed",
+  "analyzedAt": "2026-11-07T16:38:47.644Z",
+  "request": {
+    "schemaVersion": 1,
+    "id": "4b2b509f-2249-4a18-92f0-a7a6a2042b06",
+    "createdAt": "2026-11-07T16:38:47.529Z",
+    "source": {
+      "provider": "songsterr",
+      "songId": "492",
+      "url": "https://www.songsterr.com/a/wsa/limp-bizkit-my-generation-tab-s492",
+      "requestedPart": null,
+      "audioKind": "songsterr-synth",
+      "acquisition": "official-plus-wav-export"
+    },
+    "title": "My Generation",
+    "artist": "Limp Bizkit",
+    "trackLabel": "Songsterr export; lead guitar selected; exported stems not independently isolated",
+    "sectionLabel": "User target 2:10 clean break; export timeline alignment unverified",
+    "startSeconds": 130,
+    "durationSeconds": 20,
+    "metadataProvenance": "client-supplied",
+    "exportScope": "not-independently-verified"
+  },
+  "audio": {
+    "sha256": "818e2b3dae7db4b5d6780f18bfc5c9c5ab083dc83e37d5e1fca8c6937a69bcdb",
+    "bytes": 39062248,
+    "retainedFile": "source.wav",
+    "sourceAssociation": "client-confirmed, not independently authenticated",
+    "exportScope": "not-independently-verified"
+  },
+  "measurements": {
+    "format": {
+      "sampleRate": 44100,
+      "channels": 2,
+      "bitsPerSample": 16,
+      "encoding": "pcm",
+      "frames": 9765551,
+      "durationSeconds": 221.44106575963718,
+      "dataOffset": 44,
+      "dataBytes": 39062204,
+      "blockAlign": 4
+    },
+    "range": {
+      "startSeconds": 130,
+      "durationSeconds": 20
+    },
+    "method": {
+      "name": "deterministic-signal-features",
+      "fftSize": 2048,
+      "window": "Hann",
+      "spectralFrames": 256,
+      "spectralSampling": "Up to 128 uniformly spaced frames per channel per 20-second section; channel powers summed.",
+      "sectionSeconds": 20,
+      "envelopeHopApproxMs": 10,
+      "modelTraining": false
+    },
+    "measured": {
+      "rmsDbfs": -20.58,
+      "peakDbfs": -0.78,
+      "crestDb": 19.79,
+      "clippedSampleFraction": 0,
+      "spectrum": {
+        "centroidHz": 448.494,
+        "rolloff85Hz": 258.398,
+        "bandEnergyPercent": {
+          "bass20to250": 82.798,
+          "mid250to2000": 13.383,
+          "treble2000to8000": 2.626,
+          "above8000": 1.193
+        }
+      }
+    },
+    "quality": {
+      "silentOrNearSilent": false,
+      "clippingDetected": false
+    },
+    "sections": [
+      {
+        "startSeconds": 130,
+        "durationSeconds": 20,
+        "rmsDbfs": -20.58,
+        "peakDbfs": -0.78,
+        "crestDb": 19.79,
+        "clippedSampleFraction": 0,
+        "spectrum": {
+          "centroidHz": 448.494,
+          "rolloff85Hz": 258.398,
+          "bandEnergyPercent": {
+            "bass20to250": 82.798,
+            "mid250to2000": 13.383,
+            "treble2000to8000": 2.626,
+            "above8000": 1.193
+          }
+        },
+        "repetitions": {
+          "candidates": [],
+          "delayConfirmed": false,
+          "interpretation": "Unverified repeated-attack intervals; rhythm and echoes are confounded. Not a delay-time recommendation."
+        },
+        "spectralFrames": 256
+      }
+    ],
+    "limitations": [
+      "Songsterr synth export, not the artist recording or original amplifier settings.",
+      "Full-mix measurements cannot isolate guitar from bass, drums or other instruments.",
+      "Spectral balance depends on notes, tuning and arrangement as well as tone; percentages are not Katana EQ values.",
+      "Repeated attacks do not establish delay; gain, amp model, reverb, modulation and effect algorithms remain unidentified.",
+      "Samples at or above 0.999 full scale trigger a clipping warning; this threshold alone does not prove waveform clipping.",
+      "No audio similarity score, artist-match verification, AI training, tone application or hardware I/O."
+    ]
+  },
+  "toneUse": {
+    "readyForToneReference": true,
+    "exactArtistTone": false,
+    "hardwareVerified": false,
+    "numericalKatanaParameters": null,
+    "instruction": "Use these measured features as reference context, not as amplifier settings. Check source kind, range and quality. Tone application and preset saving require a separate user command."
+  },
+  "deviceIO": false
+}

@@ -1,0 +1,79 @@
+{
+  "name": "re-arranged-clean-inspired-transient",
+  "experimental": true,
+  "rawValues": true,
+  "changes": [
+    {
+      "key": "TemporaryAmpType",
+      "value": 8
+    },
+    {
+      "key": "BoosterOn",
+      "value": 0
+    },
+    {
+      "key": "ModOn",
+      "value": 0
+    },
+    {
+      "key": "FxOn",
+      "value": 0
+    },
+    {
+      "key": "TemporaryGain",
+      "value": 28
+    },
+    {
+      "key": "TemporaryBass",
+      "value": 48
+    },
+    {
+      "key": "TemporaryMiddle",
+      "value": 55
+    },
+    {
+      "key": "TemporaryTreble",
+      "value": 58
+    },
+    {
+      "key": "TemporaryPresence",
+      "value": 32
+    },
+    {
+      "key": "NoiseSuppressorOn",
+      "value": 1
+    },
+    {
+      "key": "NoiseSuppressorThreshold",
+      "value": 25
+    },
+    {
+      "key": "DelayLevel",
+      "value": 35
+    },
+    {
+      "key": "ReverbLevel",
+      "value": 15
+    },
+    {
+      "key": "DelayOn",
+      "value": 1
+    },
+    {
+      "key": "ReverbOn",
+      "value": 1
+    }
+  ],
+  "requestedOutputLevel": 5,
+  "authenticArtistPreset": false,
+  "audibleResultVerified": false,
+  "operatorRequest": "https://www.songsterr.com/a/wsa/limp-bizkit-re-arranged-tab-s22121 bunu yap",
+  "operatorConfirmation": "2026-11-07: active-session physical MASTER low and Tone Studio closed confirmation. Temporary edits requested; preset/library/CH save not approved.",
+  "outputPolicy": "Pre-read all originals; reduce LEVEL to zero; set evidenced parameters; verify all; final LEVEL=min(original,5). No retry, rollback, patch save or firmware operation.",
+  "artistSource": "https://www.songsterr.com/a/wsa/limp-bizkit-re-arranged-tab-s22121",
+  "sourceLimit": "Songsterr labels Wes Borland / Electric Guitar (clean), but supplies no exact amplifier or effects recipe. Hand-selected Clean+delay+reverb approximation. DelayTime/Feedback are read-only and preserved; algorithms are not identified or changed. No audio analysis or artist/tempo match claim.",
+  "readOnlyKeys": [
+    "DelayTime",
+    "DelayFeedback"
+  ]
+}

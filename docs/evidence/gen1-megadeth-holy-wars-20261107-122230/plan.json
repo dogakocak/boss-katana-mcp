@@ -1,0 +1,67 @@
+{
+  "name": "megadeth-holy-wars-inspired-transient",
+  "experimental": true,
+  "rawValues": true,
+  "changes": [
+    {
+      "key": "TemporaryAmpType",
+      "value": 23
+    },
+    {
+      "key": "BoosterOn",
+      "value": 0
+    },
+    {
+      "key": "ModOn",
+      "value": 0
+    },
+    {
+      "key": "FxOn",
+      "value": 0
+    },
+    {
+      "key": "DelayOn",
+      "value": 0
+    },
+    {
+      "key": "ReverbOn",
+      "value": 0
+    },
+    {
+      "key": "TemporaryGain",
+      "value": 65
+    },
+    {
+      "key": "TemporaryBass",
+      "value": 48
+    },
+    {
+      "key": "TemporaryMiddle",
+      "value": 62
+    },
+    {
+      "key": "TemporaryTreble",
+      "value": 65
+    },
+    {
+      "key": "TemporaryPresence",
+      "value": 50
+    },
+    {
+      "key": "NoiseSuppressorOn",
+      "value": 1
+    },
+    {
+      "key": "NoiseSuppressorThreshold",
+      "value": 50
+    }
+  ],
+  "requestedOutputLevel": 5,
+  "authenticArtistPreset": false,
+  "audibleResultVerified": false,
+  "operatorRequest": "holy wars - megadeth",
+  "operatorConfirmation": "2026-11-07: existing active-session physical MASTER low and Tone Studio closed confirmation; requested temporary tone, no preset/CH save.",
+  "outputPolicy": "Pre-read originals; LEVEL=0 while editing; final LEVEL=min(original,5); no retries, rollback, preset library registration, CH save or firmware operation.",
+  "artistSource": null,
+  "sourceLimit": "Hand-selected dry thrash rhythm approximation for Holy Wars; no authenticated artist preset, recording-match or audio-analysis claim. No tuning/pitch change."
+}

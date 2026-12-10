@@ -1,0 +1,67 @@
+{"sequence":1,"timeUtc":"2026-11-07T16:17:43.731Z","direction":"TX_ATTEMPT","kind":"identity","hex":"F0 7E 7F 06 01 F7"}
+{"sequence":2,"timeUtc":"2026-11-07T16:17:43.733Z","direction":"TX_NATIVE_RETURNED","kind":"identity","hex":"F0 7E 7F 06 01 F7"}
+{"sequence":3,"timeUtc":"2026-11-07T16:17:43.733Z","direction":"RX","hex":"F0 7E 00 06 02 41 33 03 00 00 00 00 00 00 F7"}
+{"sequence":4,"timeUtc":"2026-11-07T16:17:43.735Z","direction":"TX_ATTEMPT","kind":"read","key":"TemporaryLevel","saved":false,"address":[96,0,0,88],"length":1,"hex":"F0 41 00 00 00 00 33 11 60 00 00 58 00 00 00 01 47 F7"}
+{"sequence":5,"timeUtc":"2026-11-07T16:17:43.736Z","direction":"TX_NATIVE_RETURNED","kind":"read","key":"TemporaryLevel","saved":false,"address":[96,0,0,88],"length":1,"hex":"F0 41 00 00 00 00 33 11 60 00 00 58 00 00 00 01 47 F7"}
+{"sequence":6,"timeUtc":"2026-11-07T16:17:43.736Z","direction":"RX","hex":"F0 41 00 00 00 00 33 12 60 00 00 58 36 12 F7"}
+{"sequence":7,"timeUtc":"2026-11-07T16:17:43.737Z","direction":"TX_ATTEMPT","kind":"read","key":"TemporaryAmpType","saved":false,"address":[96,0,0,81],"length":1,"hex":"F0 41 00 00 00 00 33 11 60 00 00 51 00 00 00 01 4E F7"}
+{"sequence":8,"timeUtc":"2026-11-07T16:17:43.737Z","direction":"TX_NATIVE_RETURNED","kind":"read","key":"TemporaryAmpType","saved":false,"address":[96,0,0,81],"length":1,"hex":"F0 41 00 00 00 00 33 11 60 00 00 51 00 00 00 01 4E F7"}
+{"sequence":9,"timeUtc":"2026-11-07T16:17:43.758Z","direction":"RX","hex":"F0 41 00 00 00 00 33 12 60 00 00 51 18 37 F7"}
+{"sequence":10,"timeUtc":"2026-11-07T16:17:43.759Z","direction":"TX_ATTEMPT","kind":"read","key":"TemporaryGain","saved":false,"address":[96,0,0,82],"length":1,"hex":"F0 41 00 00 00 00 33 11 60 00 00 52 00 00 00 01 4D F7"}
+{"sequence":11,"timeUtc":"2026-11-07T16:17:43.760Z","direction":"TX_NATIVE_RETURNED","kind":"read","key":"TemporaryGain","saved":false,"address":[96,0,0,82],"length":1,"hex":"F0 41 00 00 00 00 33 11 60 00 00 52 00 00 00 01 4D F7"}
+{"sequence":12,"timeUtc":"2026-11-07T16:17:43.780Z","direction":"RX","hex":"F0 41 00 00 00 00 33 12 60 00 00 52 4F 7F F7"}
+{"sequence":13,"timeUtc":"2026-11-07T16:17:43.781Z","direction":"TX_ATTEMPT","kind":"read","key":"TemporaryBass","saved":false,"address":[96,0,0,84],"length":1,"hex":"F0 41 00 00 00 00 33 11 60 00 00 54 00 00 00 01 4B F7"}
+{"sequence":14,"timeUtc":"2026-11-07T16:17:43.782Z","direction":"TX_NATIVE_RETURNED","kind":"read","key":"TemporaryBass","saved":false,"address":[96,0,0,84],"length":1,"hex":"F0 41 00 00 00 00 33 11 60 00 00 54 00 00 00 01 4B F7"}
+{"sequence":15,"timeUtc":"2026-11-07T16:17:43.802Z","direction":"RX","hex":"F0 41 00 00 00 00 33 12 60 00 00 54 4C 00 F7"}
+{"sequence":16,"timeUtc":"2026-11-07T16:17:43.803Z","direction":"TX_ATTEMPT","kind":"read","key":"TemporaryMiddle","saved":false,"address":[96,0,0,85],"length":1,"hex":"F0 41 00 00 00 00 33 11 60 00 00 55 00 00 00 01 4A F7"}
+{"sequence":17,"timeUtc":"2026-11-07T16:17:43.803Z","direction":"TX_NATIVE_RETURNED","kind":"read","key":"TemporaryMiddle","saved":false,"address":[96,0,0,85],"length":1,"hex":"F0 41 00 00 00 00 33 11 60 00 00 55 00 00 00 01 4A F7"}
+{"sequence":18,"timeUtc":"2026-11-07T16:17:43.824Z","direction":"RX","hex":"F0 41 00 00 00 00 33 12 60 00 00 55 46 05 F7"}
+{"sequence":19,"timeUtc":"2026-11-07T16:17:43.825Z","direction":"TX_ATTEMPT","kind":"read","key":"TemporaryTreble","saved":false,"address":[96,0,0,86],"length":1,"hex":"F0 41 00 00 00 00 33 11 60 00 00 56 00 00 00 01 49 F7"}
+{"sequence":20,"timeUtc":"2026-11-07T16:17:43.826Z","direction":"TX_NATIVE_RETURNED","kind":"read","key":"TemporaryTreble","saved":false,"address":[96,0,0,86],"length":1,"hex":"F0 41 00 00 00 00 33 11 60 00 00 56 00 00 00 01 49 F7"}
+{"sequence":21,"timeUtc":"2026-11-07T16:17:43.846Z","direction":"RX","hex":"F0 41 00 00 00 00 33 12 60 00 00 56 26 24 F7"}
+{"sequence":22,"timeUtc":"2026-11-07T16:17:43.847Z","direction":"TX_ATTEMPT","kind":"read","key":"TemporaryPresence","saved":false,"address":[96,0,0,87],"length":1,"hex":"F0 41 00 00 00 00 33 11 60 00 00 57 00 00 00 01 48 F7"}
+{"sequence":23,"timeUtc":"2026-11-07T16:17:43.847Z","direction":"TX_NATIVE_RETURNED","kind":"read","key":"TemporaryPresence","saved":false,"address":[96,0,0,87],"length":1,"hex":"F0 41 00 00 00 00 33 11 60 00 00 57 00 00 00 01 48 F7"}
+{"sequence":24,"timeUtc":"2026-11-07T16:17:43.868Z","direction":"RX","hex":"F0 41 00 00 00 00 33 12 60 00 00 57 2D 1C F7"}
+{"sequence":25,"timeUtc":"2026-11-07T16:17:43.869Z","direction":"TX_ATTEMPT","kind":"read","key":"NoiseSuppressorOn","saved":false,"address":[96,0,6,99],"length":1,"hex":"F0 41 00 00 00 00 33 11 60 00 06 63 00 00 00 01 36 F7"}
+{"sequence":26,"timeUtc":"2026-11-07T16:17:43.869Z","direction":"TX_NATIVE_RETURNED","kind":"read","key":"NoiseSuppressorOn","saved":false,"address":[96,0,6,99],"length":1,"hex":"F0 41 00 00 00 00 33 11 60 00 06 63 00 00 00 01 36 F7"}
+{"sequence":27,"timeUtc":"2026-11-07T16:17:43.890Z","direction":"RX","hex":"F0 41 00 00 00 00 33 12 60 00 06 63 01 36 F7"}
+{"sequence":28,"timeUtc":"2026-11-07T16:17:43.891Z","direction":"TX_ATTEMPT","kind":"read","key":"NoiseSuppressorThreshold","saved":false,"address":[96,0,6,100],"length":1,"hex":"F0 41 00 00 00 00 33 11 60 00 06 64 00 00 00 01 35 F7"}
+{"sequence":29,"timeUtc":"2026-11-07T16:17:43.892Z","direction":"TX_NATIVE_RETURNED","kind":"read","key":"NoiseSuppressorThreshold","saved":false,"address":[96,0,6,100],"length":1,"hex":"F0 41 00 00 00 00 33 11 60 00 06 64 00 00 00 01 35 F7"}
+{"sequence":30,"timeUtc":"2026-11-07T16:17:43.912Z","direction":"RX","hex":"F0 41 00 00 00 00 33 12 60 00 06 64 37 7F F7"}
+{"sequence":31,"timeUtc":"2026-11-07T16:17:43.913Z","direction":"TX_ATTEMPT","kind":"read","key":"ModOn","saved":false,"address":[96,0,1,64],"length":1,"hex":"F0 41 00 00 00 00 33 11 60 00 01 40 00 00 00 01 5E F7"}
+{"sequence":32,"timeUtc":"2026-11-07T16:17:43.914Z","direction":"TX_NATIVE_RETURNED","kind":"read","key":"ModOn","saved":false,"address":[96,0,1,64],"length":1,"hex":"F0 41 00 00 00 00 33 11 60 00 01 40 00 00 00 01 5E F7"}
+{"sequence":33,"timeUtc":"2026-11-07T16:17:43.934Z","direction":"RX","hex":"F0 41 00 00 00 00 33 12 60 00 01 40 00 5F F7"}
+{"sequence":34,"timeUtc":"2026-11-07T16:17:43.935Z","direction":"TX_ATTEMPT","kind":"read","key":"FxOn","saved":false,"address":[96,0,3,76],"length":1,"hex":"F0 41 00 00 00 00 33 11 60 00 03 4C 00 00 00 01 50 F7"}
+{"sequence":35,"timeUtc":"2026-11-07T16:17:43.936Z","direction":"TX_NATIVE_RETURNED","kind":"read","key":"FxOn","saved":false,"address":[96,0,3,76],"length":1,"hex":"F0 41 00 00 00 00 33 11 60 00 03 4C 00 00 00 01 50 F7"}
+{"sequence":36,"timeUtc":"2026-11-07T16:17:43.956Z","direction":"RX","hex":"F0 41 00 00 00 00 33 12 60 00 03 4C 00 51 F7"}
+{"sequence":37,"timeUtc":"2026-11-07T16:17:43.957Z","direction":"TX_ATTEMPT","kind":"read","key":"DelayOn","saved":false,"address":[96,0,5,96],"length":1,"hex":"F0 41 00 00 00 00 33 11 60 00 05 60 00 00 00 01 3A F7"}
+{"sequence":38,"timeUtc":"2026-11-07T16:17:43.957Z","direction":"TX_NATIVE_RETURNED","kind":"read","key":"DelayOn","saved":false,"address":[96,0,5,96],"length":1,"hex":"F0 41 00 00 00 00 33 11 60 00 05 60 00 00 00 01 3A F7"}
+{"sequence":39,"timeUtc":"2026-11-07T16:17:43.978Z","direction":"RX","hex":"F0 41 00 00 00 00 33 12 60 00 05 60 00 3B F7"}
+{"sequence":40,"timeUtc":"2026-11-07T16:17:43.979Z","direction":"TX_ATTEMPT","kind":"read","key":"BoosterType","saved":false,"address":[96,0,0,49],"length":1,"hex":"F0 41 00 00 00 00 33 11 60 00 00 31 00 00 00 01 6E F7"}
+{"sequence":41,"timeUtc":"2026-11-07T16:17:43.980Z","direction":"TX_NATIVE_RETURNED","kind":"read","key":"BoosterType","saved":false,"address":[96,0,0,49],"length":1,"hex":"F0 41 00 00 00 00 33 11 60 00 00 31 00 00 00 01 6E F7"}
+{"sequence":42,"timeUtc":"2026-11-07T16:17:44.000Z","direction":"RX","hex":"F0 41 00 00 00 00 33 12 60 00 00 31 0C 63 F7"}
+{"sequence":43,"timeUtc":"2026-11-07T16:17:44.001Z","direction":"TX_ATTEMPT","kind":"read","key":"BoosterDrive","saved":false,"address":[96,0,0,50],"length":1,"hex":"F0 41 00 00 00 00 33 11 60 00 00 32 00 00 00 01 6D F7"}
+{"sequence":44,"timeUtc":"2026-11-07T16:17:44.001Z","direction":"TX_NATIVE_RETURNED","kind":"read","key":"BoosterDrive","saved":false,"address":[96,0,0,50],"length":1,"hex":"F0 41 00 00 00 00 33 11 60 00 00 32 00 00 00 01 6D F7"}
+{"sequence":45,"timeUtc":"2026-11-07T16:17:44.022Z","direction":"RX","hex":"F0 41 00 00 00 00 33 12 60 00 00 32 00 6E F7"}
+{"sequence":46,"timeUtc":"2026-11-07T16:17:44.023Z","direction":"TX_ATTEMPT","kind":"read","key":"BoosterLevel","saved":false,"address":[96,0,0,55],"length":1,"hex":"F0 41 00 00 00 00 33 11 60 00 00 37 00 00 00 01 68 F7"}
+{"sequence":47,"timeUtc":"2026-11-07T16:17:44.023Z","direction":"TX_NATIVE_RETURNED","kind":"read","key":"BoosterLevel","saved":false,"address":[96,0,0,55],"length":1,"hex":"F0 41 00 00 00 00 33 11 60 00 00 37 00 00 00 01 68 F7"}
+{"sequence":48,"timeUtc":"2026-11-07T16:17:44.044Z","direction":"RX","hex":"F0 41 00 00 00 00 33 12 60 00 00 37 23 46 F7"}
+{"sequence":49,"timeUtc":"2026-11-07T16:17:44.045Z","direction":"TX_ATTEMPT","kind":"read","key":"BoosterSoloOn","saved":false,"address":[96,0,0,53],"length":1,"hex":"F0 41 00 00 00 00 33 11 60 00 00 35 00 00 00 01 6A F7"}
+{"sequence":50,"timeUtc":"2026-11-07T16:17:44.045Z","direction":"TX_NATIVE_RETURNED","kind":"read","key":"BoosterSoloOn","saved":false,"address":[96,0,0,53],"length":1,"hex":"F0 41 00 00 00 00 33 11 60 00 00 35 00 00 00 01 6A F7"}
+{"sequence":51,"timeUtc":"2026-11-07T16:17:44.066Z","direction":"RX","hex":"F0 41 00 00 00 00 33 12 60 00 00 35 00 6B F7"}
+{"sequence":52,"timeUtc":"2026-11-07T16:17:44.067Z","direction":"TX_ATTEMPT","kind":"read","key":"BoosterDirectMix","saved":false,"address":[96,0,0,56],"length":1,"hex":"F0 41 00 00 00 00 33 11 60 00 00 38 00 00 00 01 67 F7"}
+{"sequence":53,"timeUtc":"2026-11-07T16:17:44.068Z","direction":"TX_NATIVE_RETURNED","kind":"read","key":"BoosterDirectMix","saved":false,"address":[96,0,0,56],"length":1,"hex":"F0 41 00 00 00 00 33 11 60 00 00 38 00 00 00 01 67 F7"}
+{"sequence":54,"timeUtc":"2026-11-07T16:17:44.088Z","direction":"RX","hex":"F0 41 00 00 00 00 33 12 60 00 00 38 00 68 F7"}
+{"sequence":55,"timeUtc":"2026-11-07T16:17:44.089Z","direction":"TX_ATTEMPT","kind":"read","key":"ReverbType","saved":false,"address":[96,0,6,17],"length":1,"hex":"F0 41 00 00 00 00 33 11 60 00 06 11 00 00 00 01 08 F7"}
+{"sequence":56,"timeUtc":"2026-11-07T16:17:44.089Z","direction":"TX_NATIVE_RETURNED","kind":"read","key":"ReverbType","saved":false,"address":[96,0,6,17],"length":1,"hex":"F0 41 00 00 00 00 33 11 60 00 06 11 00 00 00 01 08 F7"}
+{"sequence":57,"timeUtc":"2026-11-07T16:17:44.110Z","direction":"RX","hex":"F0 41 00 00 00 00 33 12 60 00 06 11 01 08 F7"}
+{"sequence":58,"timeUtc":"2026-11-07T16:17:44.111Z","direction":"TX_ATTEMPT","kind":"read","key":"ReverbLevel","saved":false,"address":[96,0,6,24],"length":1,"hex":"F0 41 00 00 00 00 33 11 60 00 06 18 00 00 00 01 01 F7"}
+{"sequence":59,"timeUtc":"2026-11-07T16:17:44.111Z","direction":"TX_NATIVE_RETURNED","kind":"read","key":"ReverbLevel","saved":false,"address":[96,0,6,24],"length":1,"hex":"F0 41 00 00 00 00 33 11 60 00 06 18 00 00 00 01 01 F7"}
+{"sequence":60,"timeUtc":"2026-11-07T16:17:44.132Z","direction":"RX","hex":"F0 41 00 00 00 00 33 12 60 00 06 18 00 02 F7"}
+{"sequence":61,"timeUtc":"2026-11-07T16:17:44.133Z","direction":"TX_ATTEMPT","kind":"read","key":"BoosterOn","saved":false,"address":[96,0,0,48],"length":1,"hex":"F0 41 00 00 00 00 33 11 60 00 00 30 00 00 00 01 6F F7"}
+{"sequence":62,"timeUtc":"2026-11-07T16:17:44.133Z","direction":"TX_NATIVE_RETURNED","kind":"read","key":"BoosterOn","saved":false,"address":[96,0,0,48],"length":1,"hex":"F0 41 00 00 00 00 33 11 60 00 00 30 00 00 00 01 6F F7"}
+{"sequence":63,"timeUtc":"2026-11-07T16:17:44.154Z","direction":"RX","hex":"F0 41 00 00 00 00 33 12 60 00 00 30 00 70 F7"}
+{"sequence":64,"timeUtc":"2026-11-07T16:17:44.155Z","direction":"TX_ATTEMPT","kind":"read","key":"ReverbOn","saved":false,"address":[96,0,6,16],"length":1,"hex":"F0 41 00 00 00 00 33 11 60 00 06 10 00 00 00 01 09 F7"}
+{"sequence":65,"timeUtc":"2026-11-07T16:17:44.156Z","direction":"TX_NATIVE_RETURNED","kind":"read","key":"ReverbOn","saved":false,"address":[96,0,6,16],"length":1,"hex":"F0 41 00 00 00 00 33 11 60 00 06 10 00 00 00 01 09 F7"}
+{"sequence":66,"timeUtc":"2026-11-07T16:17:44.176Z","direction":"RX","hex":"F0 41 00 00 00 00 33 12 60 00 06 10 00 0A F7"}
+{"sequence":67,"timeUtc":"2026-11-07T16:17:44.178Z","direction":"JOURNAL","stage":"temporary-preflight","temporaryBefore":{"TemporaryLevel":54,"TemporaryAmpType":24,"TemporaryGain":79,"TemporaryBass":76,"TemporaryMiddle":70,"TemporaryTreble":38,"TemporaryPresence":45,"NoiseSuppressorOn":1,"NoiseSuppressorThreshold":55,"ModOn":0,"FxOn":0,"DelayOn":0,"BoosterType":12,"BoosterDrive":0,"BoosterLevel":35,"BoosterSoloOn":0,"BoosterDirectMix":0,"ReverbType":1,"ReverbLevel":0,"BoosterOn":0,"ReverbOn":0}}

@@ -1,0 +1,167 @@
+{
+  "status": "PASS",
+  "action": "save",
+  "target": "Bank A / CH2",
+  "startedAtUtc": "2026-11-07T16:57:43.188Z",
+  "events": [
+    {
+      "stage": "backup-retained"
+    },
+    {
+      "stage": "approved-tone-preparation",
+      "key": "TemporaryLevel",
+      "before": 30,
+      "value": 0
+    },
+    {
+      "stage": "approved-tone-preparation",
+      "key": "DelayLevel",
+      "before": 0,
+      "value": 45
+    },
+    {
+      "stage": "approved-tone-preparation",
+      "key": "TemporaryAmpType",
+      "before": 23,
+      "value": 8
+    },
+    {
+      "stage": "approved-tone-preparation",
+      "key": "TemporaryGain",
+      "before": 78,
+      "value": 24
+    },
+    {
+      "stage": "approved-tone-preparation",
+      "key": "TemporaryBass",
+      "before": 58,
+      "value": 45
+    },
+    {
+      "stage": "approved-tone-preparation",
+      "key": "TemporaryMiddle",
+      "before": 35,
+      "value": 55
+    },
+    {
+      "stage": "approved-tone-preparation",
+      "key": "TemporaryTreble",
+      "before": 65,
+      "value": 60
+    },
+    {
+      "stage": "approved-tone-preparation",
+      "key": "TemporaryPresence",
+      "before": 45,
+      "value": 32
+    },
+    {
+      "stage": "approved-tone-preparation",
+      "key": "NoiseSuppressorThreshold",
+      "before": 55,
+      "value": 20
+    },
+    {
+      "stage": "approved-tone-preparation",
+      "key": "ReverbType",
+      "before": 1,
+      "value": 1
+    },
+    {
+      "stage": "approved-tone-preparation",
+      "key": "ReverbLevel",
+      "before": 8,
+      "value": 8
+    },
+    {
+      "stage": "approved-tone-preparation",
+      "key": "BoosterOn",
+      "before": 1,
+      "value": 0
+    },
+    {
+      "stage": "approved-tone-preparation",
+      "key": "ModOn",
+      "before": 0,
+      "value": 0
+    },
+    {
+      "stage": "approved-tone-preparation",
+      "key": "FxOn",
+      "before": 0,
+      "value": 0
+    },
+    {
+      "stage": "approved-tone-preparation",
+      "key": "DelayOn",
+      "before": 0,
+      "value": 1
+    },
+    {
+      "stage": "approved-tone-preparation",
+      "key": "ReverbOn",
+      "before": 1,
+      "value": 1
+    },
+    {
+      "stage": "approved-tone-preparation",
+      "key": "NoiseSuppressorOn",
+      "before": 1,
+      "value": 1
+    },
+    {
+      "stage": "approved-tone-preparation",
+      "key": "TemporaryLevel",
+      "before": 0,
+      "value": 70
+    },
+    {
+      "stage": "save-about-to-send",
+      "target": "Bank A / CH2",
+      "data": [
+        0,
+        2
+      ]
+    },
+    {
+      "stage": "single-save-sent",
+      "storedReadbackVerified": false
+    }
+  ],
+  "failure": null,
+  "cleanupFailure": null,
+  "sourceSha256": {
+    "run.mjs": "2a488dc91cd693d7b34dcfbeb88d241679a73829f62ba07ffdb1e926b83ef14d",
+    "transaction.mjs": "5f08167cc4f8174fa3922ca08d9566e0cc242c24d52e7314ee03659702dc6dc8",
+    "plan.json": "31a1ab4595fe63fba2dbea5bbabd85b8e3d754f41e6a112cce334c1944267dc6"
+  },
+  "discovery": {
+    "inputs": [
+      "KATANA",
+      "KATANA DAW CTRL",
+      "KATANA CTRL"
+    ],
+    "outputs": [
+      "Microsoft GS Wavetable Synth",
+      "KATANA",
+      "KATANA DAW CTRL",
+      "KATANA CTRL"
+    ]
+  },
+  "application": {
+    "target": "Bank A / CH2",
+    "saveSent": true,
+    "storedReadbackVerified": false,
+    "separateReadOnlyVerificationRequired": true
+  },
+  "audit": {
+    "sha256": "339b2711bdd6091e4c7eb6e95689b7af3eaf75fbb0b811c613c566aff9d5e663",
+    "identity": 1,
+    "rq1": 212,
+    "dt1": 16,
+    "persistentSaves": 1,
+    "rx": 216,
+    "blocked": 0
+  },
+  "completedAtUtc": "2026-11-07T16:57:48.665Z"
+}

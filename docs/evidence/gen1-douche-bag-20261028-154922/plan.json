@@ -1,0 +1,67 @@
+{
+  "name": "douche-bag-inspired",
+  "experimental": true,
+  "rawValues": true,
+  "changes": [
+    {
+      "key": "TemporaryAmpType",
+      "value": 23
+    },
+    {
+      "key": "BoosterOn",
+      "value": 0
+    },
+    {
+      "key": "ModOn",
+      "value": 0
+    },
+    {
+      "key": "FxOn",
+      "value": 0
+    },
+    {
+      "key": "DelayOn",
+      "value": 0
+    },
+    {
+      "key": "ReverbOn",
+      "value": 0
+    },
+    {
+      "key": "TemporaryGain",
+      "value": 78
+    },
+    {
+      "key": "TemporaryBass",
+      "value": 60
+    },
+    {
+      "key": "TemporaryMiddle",
+      "value": 45
+    },
+    {
+      "key": "TemporaryTreble",
+      "value": 58
+    },
+    {
+      "key": "TemporaryPresence",
+      "value": 35
+    },
+    {
+      "key": "NoiseSuppressorOn",
+      "value": 1
+    },
+    {
+      "key": "NoiseSuppressorThreshold",
+      "value": 55
+    }
+  ],
+  "requestedOutputLevel": 5,
+  "authenticArtistPreset": false,
+  "audibleResultVerified": false,
+  "operatorRequest": "limpbizkit douche bag istiyorum",
+  "operatorConfirmation": "Continued 2026-10-28 chat session: MASTER low and Tone Studio closed confirmed immediately before Break Stuff command; no intervening change reported",
+  "outputPolicy": "Pre-read all originals; reduce LEVEL to zero; set evidenced parameters; verify all; final LEVEL=min(original,5). No retry, rollback, patch save or firmware operation.",
+  "artistSource": "https://www.musicradar.com/news/guitars/interview-wes-borland-on-rejoining-limp-bizkit-and-new-album-gold-cobra-484071",
+  "sourceLimit": "Album-era interview mentions Orange Thunderverb 200 and Orange 4x12; no verified Douche Bag parameter settings supplied. Katana values below are our approximation, not Orange emulation or an artist preset."
+}

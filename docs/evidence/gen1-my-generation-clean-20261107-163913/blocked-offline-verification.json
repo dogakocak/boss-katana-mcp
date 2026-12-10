@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "scope": "offline verification of blocked attempt, not tone application",
+  "hardwareApplication": "BLOCKED",
+  "sent": 0,
+  "identity": 0,
+  "rq1": 0,
+  "dt1": 0,
+  "auditSha256": "c65a0e0339fd901fff19b3a342e7fdf0cc99c2c5076b205dbe899fb99253d386",
+  "applicationReadback": "SKIPPED",
+  "channel2Save": "NOT AUTHORIZED / NOT SENT",
+  "portInventory": {
+    "inputs": [],
+    "outputs": [
+      "Microsoft GS Wavetable Synth"
+    ]
+  }
+}

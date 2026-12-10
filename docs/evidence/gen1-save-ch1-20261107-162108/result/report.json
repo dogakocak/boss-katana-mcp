@@ -1,0 +1,151 @@
+{
+  "status": "FAIL",
+  "startedAtUtc": "2026-11-07T16:21:21.113Z",
+  "operatorRequest": "bu eklediğini channel 1 e kaydet",
+  "target": "Bank A / CH1",
+  "operatorConfirmation": "Explicit permanent CH1 overwrite request; current-session physical MASTER low and Tone Studio closed attestation retained. No other channel or firmware operation authorized.",
+  "sourceFiles": {
+    "scripts/Save-Gen1Channel1.mjs": "a325fd04d07a71556683494f62ff657e04732a1f10f06b62a38ebb4bb8143f1a",
+    "src/gen1/save-channel1.ts": "4f2957fd76dceafca0e4c112133fc9ca8c90d2f8b739722b91e0731e654e8978",
+    "dist/gen1/save-channel1.js": "a26c157f852d9a925d81ddcf4b19736ee2a96363559aff6766d8d3611b49034e",
+    "src/gen1/parameters.ts": "802d0cbb6dc71384d1ba76b85ecc8e5a1c7910cc5764ca3fb04b6508c64854e0",
+    "dist/gen1/parameters.js": "d61cc20371855ec352f23b076331b0cfdba57ff8dfc30b3d2e4258f1e460a594",
+    "src/gen1/protocol.ts": "babc0c3f0e37791333470f8d7a611aecce4eca50c81817de3a494a42704ace98",
+    "dist/gen1/protocol.js": "fa4bc1775c0b864323336383ede919e6034b8a39d2b43e4f915592f4643ab929",
+    "src/gen1/native-midi.ts": "ca7e3eee414606269af4d60cc400ab92529d87102991b9f20d7e6dc167f39316",
+    "dist/gen1/native-midi.js": "fa1a04f559a503787190cbfedc7beb7409ae83e4889dca94863459ab4e58f7b7"
+  },
+  "events": [
+    {
+      "stage": "temporary-preflight",
+      "temporaryBefore": {
+        "TemporaryLevel": 54,
+        "TemporaryAmpType": 1,
+        "TemporaryGain": 79,
+        "TemporaryBass": 76,
+        "TemporaryMiddle": 70,
+        "TemporaryTreble": 38,
+        "TemporaryPresence": 45,
+        "NoiseSuppressorOn": 1,
+        "NoiseSuppressorThreshold": 55,
+        "ModOn": 0,
+        "FxOn": 0,
+        "DelayOn": 0,
+        "BoosterType": 12,
+        "BoosterDrive": 0,
+        "BoosterLevel": 35,
+        "BoosterSoloOn": 0,
+        "BoosterDirectMix": 0,
+        "ReverbType": 1,
+        "ReverbLevel": 0,
+        "BoosterOn": 0,
+        "ReverbOn": 0
+      }
+    },
+    {
+      "stage": "channel1-partial-backup",
+      "previousChannel1": {
+        "TemporaryLevel": 49,
+        "TemporaryAmpType": 23,
+        "TemporaryGain": 96,
+        "TemporaryBass": 35,
+        "TemporaryMiddle": 53,
+        "TemporaryTreble": 48,
+        "TemporaryPresence": 16,
+        "NoiseSuppressorOn": 1,
+        "NoiseSuppressorThreshold": 47,
+        "ModOn": 0,
+        "FxOn": 0,
+        "DelayOn": 0,
+        "BoosterType": 14,
+        "BoosterDrive": 0,
+        "BoosterLevel": 65,
+        "BoosterSoloOn": 0,
+        "BoosterDirectMix": 0,
+        "ReverbType": 4,
+        "ReverbLevel": 0,
+        "BoosterOn": 0,
+        "ReverbOn": 0
+      },
+      "previousName": [
+        75,
+        65,
+        84,
+        65,
+        78,
+        65,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32
+      ],
+      "temporaryName": [
+        72,
+        79,
+        84,
+        32,
+        68,
+        79,
+        71,
+        32,
+        67,
+        76,
+        69,
+        65,
+        78,
+        32,
+        32,
+        32
+      ],
+      "limitation": "21-field/name snapshot, not a complete restorable patch backup."
+    },
+    {
+      "stage": "tone-preparation",
+      "key": "TemporaryLevel",
+      "before": 54,
+      "value": 0
+    },
+    {
+      "stage": "save-failure",
+      "saveAttempted": false,
+      "error": "Error: Unexpected DT1 device, model, address or length; connection locked.",
+      "noAutomaticRetry": true
+    },
+    {
+      "stage": "editor-mode-exit-sent",
+      "value": 0,
+      "readbackVerified": false
+    }
+  ],
+  "failure": "Error: Unexpected DT1 device, model, address or length; connection locked.",
+  "cleanupFailure": null,
+  "planSha256": "1fbf0baaacdade32d0dfb4afd64227a7776f9271bc439e33af224bf4130e6d36",
+  "discovery": {
+    "inputs": [
+      "KATANA",
+      "KATANA DAW CTRL",
+      "KATANA CTRL"
+    ],
+    "outputs": [
+      "Microsoft GS Wavetable Synth",
+      "KATANA",
+      "KATANA DAW CTRL",
+      "KATANA CTRL"
+    ]
+  },
+  "audit": {
+    "sha256": "33b82501859fb7d7bbda537bcf524bd588fc95ca94d4441f352254754a2cbf6f",
+    "reads": 62,
+    "identities": 1,
+    "persistentSaves": 0,
+    "writes": 3,
+    "blocked": 0
+  },
+  "completedAtUtc": "2026-11-07T16:21:22.665Z"
+}

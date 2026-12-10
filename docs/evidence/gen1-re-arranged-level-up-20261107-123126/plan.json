@@ -1,0 +1,28 @@
+{
+  "name": "re-arranged-level-up",
+  "targetLevel": 8,
+  "readKeys": [
+    "TemporaryAmpType",
+    "BoosterOn",
+    "ModOn",
+    "FxOn",
+    "TemporaryGain",
+    "TemporaryBass",
+    "TemporaryMiddle",
+    "TemporaryTreble",
+    "TemporaryPresence",
+    "NoiseSuppressorOn",
+    "NoiseSuppressorThreshold",
+    "DelayLevel",
+    "ReverbLevel",
+    "DelayOn",
+    "ReverbOn",
+    "DelayTime",
+    "DelayFeedback",
+    "TemporaryLevel"
+  ],
+  "operatorRequest": "sesini aç",
+  "operatorConfirmation": "2026-11-07: current-session physical MASTER low and Tone Studio closed. User explicitly requests louder output. One temporary LEVEL write only; no preset/CH save.",
+  "authenticArtistPreset": false,
+  "outputPolicy": "Increase only TemporaryLevel to8 if current is below8; no other write, no retries or save."
+}

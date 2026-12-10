@@ -1,0 +1,71 @@
+{
+  "status": "FAIL",
+  "startedAtUtc": "2026-11-07T16:17:43.582Z",
+  "operatorRequest": "bu eklediğini channel 1 e kaydet",
+  "target": "Bank A / CH1",
+  "operatorConfirmation": "Explicit permanent CH1 overwrite request; current-session physical MASTER low and Tone Studio closed attestation retained. No other channel or firmware operation authorized.",
+  "sourceFiles": {
+    "scripts/Save-Gen1Channel1.mjs": "7ee5a1ef3aef48788515c4a2ea23a763b2ae1efcc2d602b8978b05b5a926356b",
+    "src/gen1/save-channel1.ts": "8616c0cf326cc31da0e3c6d995a2c2af6b45da1f838c6fdb17356f99062178fc",
+    "dist/gen1/save-channel1.js": "fd1025e516ae2e89ef0b176119be27fa6cfbd062ca65a9f15b07734dec24805a",
+    "src/gen1/parameters.ts": "802d0cbb6dc71384d1ba76b85ecc8e5a1c7910cc5764ca3fb04b6508c64854e0",
+    "dist/gen1/parameters.js": "d61cc20371855ec352f23b076331b0cfdba57ff8dfc30b3d2e4258f1e460a594",
+    "src/gen1/protocol.ts": "babc0c3f0e37791333470f8d7a611aecce4eca50c81817de3a494a42704ace98",
+    "dist/gen1/protocol.js": "fa4bc1775c0b864323336383ede919e6034b8a39d2b43e4f915592f4643ab929",
+    "src/gen1/native-midi.ts": "ca7e3eee414606269af4d60cc400ab92529d87102991b9f20d7e6dc167f39316",
+    "dist/gen1/native-midi.js": "fa1a04f559a503787190cbfedc7beb7409ae83e4889dca94863459ab4e58f7b7"
+  },
+  "events": [
+    {
+      "stage": "temporary-preflight",
+      "temporaryBefore": {
+        "TemporaryLevel": 54,
+        "TemporaryAmpType": 24,
+        "TemporaryGain": 79,
+        "TemporaryBass": 76,
+        "TemporaryMiddle": 70,
+        "TemporaryTreble": 38,
+        "TemporaryPresence": 45,
+        "NoiseSuppressorOn": 1,
+        "NoiseSuppressorThreshold": 55,
+        "ModOn": 0,
+        "FxOn": 0,
+        "DelayOn": 0,
+        "BoosterType": 12,
+        "BoosterDrive": 0,
+        "BoosterLevel": 35,
+        "BoosterSoloOn": 0,
+        "BoosterDirectMix": 0,
+        "ReverbType": 1,
+        "ReverbLevel": 0,
+        "BoosterOn": 0,
+        "ReverbOn": 0
+      }
+    }
+  ],
+  "failure": "Error: Current tone differs from the approved pedal tone; no CH1 save attempted.",
+  "cleanupFailure": null,
+  "planSha256": "fd1df1c368079073d51c0b96954d97b12347101ec7741c0b4c5c8cdb3a7338a5",
+  "discovery": {
+    "inputs": [
+      "KATANA",
+      "KATANA DAW CTRL",
+      "KATANA CTRL"
+    ],
+    "outputs": [
+      "Microsoft GS Wavetable Synth",
+      "KATANA",
+      "KATANA DAW CTRL",
+      "KATANA CTRL"
+    ]
+  },
+  "audit": {
+    "sha256": "5265c7ffcc31644149dd6b4bc94232b7d92618c92db08eb4a248234633ffdf10",
+    "reads": 21,
+    "identities": 1,
+    "persistentSaves": 0,
+    "writes": 0,
+    "blocked": 0
+  },
+  "completedAtUtc": "2026-11-07T16:17:44.182Z"
+}

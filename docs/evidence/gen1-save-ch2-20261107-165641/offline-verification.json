@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "mode": "offline-only",
+  "persistentSavesAcrossAttempts": 1,
+  "saveData": [
+    0,
+    2
+  ],
+  "saveCounts": {
+    "identity": 1,
+    "rq1": 212,
+    "dt1": 16,
+    "persistentSaves": 1,
+    "rx": 216,
+    "blocked": 0
+  },
+  "readOnlyCounts": {
+    "identity": 1,
+    "rq1": 97,
+    "dt1": 0,
+    "persistentSaves": 0,
+    "rx": 98,
+    "blocked": 0
+  },
+  "storedMatchesApproved": true,
+  "protectedCh1SampleUnchanged": true,
+  "temporaryMatchesStored": true,
+  "savedName": "HOT DOG CLEAN",
+  "powerCycleVerified": false,
+  "saveAuditSha256": "339b2711bdd6091e4c7eb6e95689b7af3eaf75fbb0b811c613c566aff9d5e663",
+  "readonlyAuditSha256": "01a27ba2c17a6979f52035b0acb515009e93abe5aba30472ed08604315ac1486"
+}

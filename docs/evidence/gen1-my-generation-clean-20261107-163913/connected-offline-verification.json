@@ -1,0 +1,104 @@
+{
+  "status": "PASS",
+  "mode": "offline-only-no-hardware",
+  "counts": {
+    "identity": 1,
+    "rq1": 92,
+    "dt1": 12,
+    "received": 93
+  },
+  "writes": [
+    {
+      "key": "TemporaryLevel",
+      "value": 0
+    },
+    {
+      "key": "TemporaryAmpType",
+      "value": 8
+    },
+    {
+      "key": "BoosterOn",
+      "value": 0
+    },
+    {
+      "key": "TemporaryGain",
+      "value": 24
+    },
+    {
+      "key": "TemporaryBass",
+      "value": 45
+    },
+    {
+      "key": "TemporaryMiddle",
+      "value": 55
+    },
+    {
+      "key": "TemporaryTreble",
+      "value": 60
+    },
+    {
+      "key": "TemporaryPresence",
+      "value": 32
+    },
+    {
+      "key": "NoiseSuppressorThreshold",
+      "value": 20
+    },
+    {
+      "key": "DelayLevel",
+      "value": 22
+    },
+    {
+      "key": "DelayOn",
+      "value": 1
+    },
+    {
+      "key": "TemporaryLevel",
+      "value": 30
+    }
+  ],
+  "before": {
+    "TemporaryLevel": 30,
+    "TemporaryAmpType": 23,
+    "BoosterOn": 1,
+    "ModOn": 0,
+    "FxOn": 0,
+    "TemporaryGain": 79,
+    "TemporaryBass": 58,
+    "TemporaryMiddle": 35,
+    "TemporaryTreble": 38,
+    "TemporaryPresence": 45,
+    "NoiseSuppressorOn": 1,
+    "NoiseSuppressorThreshold": 55,
+    "DelayLevel": 0,
+    "ReverbType": 1,
+    "ReverbLevel": 8,
+    "DelayOn": 0,
+    "ReverbOn": 1,
+    "DelayTime": 448,
+    "DelayFeedback": 35
+  },
+  "finalReadbacks": {
+    "TemporaryLevel": 30,
+    "TemporaryAmpType": 8,
+    "BoosterOn": 0,
+    "ModOn": 0,
+    "FxOn": 0,
+    "TemporaryGain": 24,
+    "TemporaryBass": 45,
+    "TemporaryMiddle": 55,
+    "TemporaryTreble": 60,
+    "TemporaryPresence": 32,
+    "NoiseSuppressorOn": 1,
+    "NoiseSuppressorThreshold": 20,
+    "DelayLevel": 22,
+    "ReverbType": 1,
+    "ReverbLevel": 8,
+    "DelayOn": 1,
+    "ReverbOn": 1,
+    "DelayTime": 448,
+    "DelayFeedback": 35
+  },
+  "auditSha256": "0ac615783c42f40ae056336c3690443b356e8f20810c047da5d569140e1a75af",
+  "audibleResultVerified": false
+}

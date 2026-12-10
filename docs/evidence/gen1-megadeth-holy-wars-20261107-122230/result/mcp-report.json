@@ -1,0 +1,1373 @@
+{
+  "status": "PASS",
+  "startedAtUtc": "2026-11-07T12:22:41.779Z",
+  "mode": "operator-requested-megadeth-holy-wars-transient-MCP-stdio",
+  "node": "v24.14.1",
+  "sourceRevision": "2caeb9856b1f93513beb616ae36727b84c98ddbe",
+  "sourceFiles": {
+    "src/gen1/adapter.ts": "7f6f0266721e5e150b2d6bf456cc118a48d0758b7b8933e5c1715908d1297bcd",
+    "src/gen1/parameters.ts": "a41fd6fea5a1ffb32d65e40af18babfcbc4e9719acda7ad3a7554eb22305d118",
+    "src/gen1/tones.ts": "1cd2b3a8874043048276c789d905693578e2a6b830e32fa07243e654116d114c",
+    "src/gen1/tools.ts": "7165fb1992c05ba7a0381d718da729e20268a234cb982c9e0445df74ea2e187a",
+    "src/gen1/protocol.ts": "babc0c3f0e37791333470f8d7a611aecce4eca50c81817de3a494a42704ace98",
+    "src/gen1/native-midi.ts": "ca7e3eee414606269af4d60cc400ab92529d87102991b9f20d7e6dc167f39316",
+    "src/backend.ts": "f41785beaf6fa6aa15aad4ba1166a9cc52401c951fd410af823f9f570226ea77",
+    "src/index.ts": "8b95933efff1afdc75024b19a0012d2f1e3095a0113c3444ab1b440b0582dffa",
+    "dist/gen1/adapter.js": "cf65d200fb5b362a453676ac37129795c34ba688fd265a0bee9959fead140ec2",
+    "dist/gen1/parameters.js": "d23bd762fff85c6fdc8145fa7539406cd893a8aa5989ed9c8e49e1f8b7f48f13",
+    "dist/gen1/tones.js": "43e7b1ff2c4f2d7d3594ff4878da5ea95939faddef16a5029d6371b987c17524",
+    "dist/gen1/tools.js": "1954b3664d3821ccbaea9d5bf6103ed5e24127fe509d6ce1fdb727a4f768aa5d",
+    "dist/gen1/protocol.js": "fa4bc1775c0b864323336383ede919e6034b8a39d2b43e4f915592f4643ab929",
+    "dist/gen1/native-midi.js": "fa1a04f559a503787190cbfedc7beb7409ae83e4889dca94863459ab4e58f7b7",
+    "dist/backend.js": "1de3094adfcb71cdcfc24bd1e1cb171972828d52abb8913b728ce7d6ff6153cf",
+    "dist/index.js": "861af1dc7f2038cd63e15a054289506a6e31f9a7333cd6c7fb2256ae68eb8ce6",
+    "scripts/Apply-Gen1Metal.mjs": "bd7511e81178654fb420767dcd96272f5230bd6ff142534b7c687c337ce67aaa",
+    "scripts/Gen1MetalGuard.mjs": "c3390b0e82c4bfb25f3046207f4874cadd7e6adc388f91682880eca44d687ddc",
+    "session/runner.mjs": "ae5e69d9bd02b2a681e77e9fccc1e710d8e22a47fbed0aaed1628b2eb602fa29",
+    "session/guard.mjs": "1f6d14402149eba08ba04890266793a75350c68aed601d274af893c37c679621",
+    "session/plan.json": "71ab46dc1922082497b734367c3c84667d1d7b901ef6b94e98b783740fb7dc57"
+  },
+  "operatorAttestation": {
+    "writesApproved": true,
+    "physicalMasterLow": true,
+    "modelLabel": "KATANA-50 Gen 1",
+    "confirmedOn": "2026-11-07",
+    "scope": "Active-session MASTER low and Tone Studio closed confirmations; temporary only, save pending"
+  },
+  "calls": [
+    {
+      "name": "katana_gen1_status",
+      "arguments": {},
+      "startedAtUtc": "2026-11-07T12:22:42.272Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"backend\": \"gen1-midi\",\n  \"experimental\": true,\n  \"hardwareEnabled\": true,\n  \"connected\": false,\n  \"locked\": false,\n  \"modelConfirmedByOperator\": true,\n  \"firmware\": \"unknown\",\n  \"volumeWrites\": false,\n  \"temporaryLevelWriteCeiling\": 10,\n  \"writesEnabled\": true,\n  \"warning\": \"Cached connection state; physical liveness is checked by explicit I/O. MIDI identity cannot prove KATANA-50 submodel.\"\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:42.277Z"
+    },
+    {
+      "name": "katana_gen1_discover",
+      "arguments": {},
+      "startedAtUtc": "2026-11-07T12:22:42.279Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"ports\": {\n    \"inputs\": [\n      \"KATANA\",\n      \"KATANA DAW CTRL\",\n      \"KATANA CTRL\"\n    ],\n    \"outputs\": [\n      \"Microsoft GS Wavetable Synth\",\n      \"KATANA\",\n      \"KATANA DAW CTRL\",\n      \"KATANA CTRL\"\n    ]\n  },\n  \"candidate\": {\n    \"input\": 0,\n    \"output\": 1\n  },\n  \"modelVerified\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:42.319Z"
+    },
+    {
+      "name": "katana_gen1_connect",
+      "arguments": {},
+      "startedAtUtc": "2026-11-07T12:22:42.321Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"backend\": \"gen1-midi\",\n  \"experimental\": true,\n  \"hardwareEnabled\": true,\n  \"connected\": true,\n  \"locked\": false,\n  \"modelConfirmedByOperator\": true,\n  \"firmware\": \"unknown\",\n  \"volumeWrites\": false,\n  \"temporaryLevelWriteCeiling\": 10,\n  \"writesEnabled\": true,\n  \"warning\": \"Cached connection state; physical liveness is checked by explicit I/O. MIDI identity cannot prove KATANA-50 submodel.\"\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:42.434Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "TemporaryLevel",
+        "explicitResearch": true
+      },
+      "startedAtUtc": "2026-11-07T12:22:42.437Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"TemporaryLevel\",\n  \"raw\": 5,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:42.442Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "TemporaryAmpType",
+        "explicitResearch": true
+      },
+      "startedAtUtc": "2026-11-07T12:22:42.444Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"TemporaryAmpType\",\n  \"raw\": 23,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:42.464Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "BoosterOn",
+        "explicitResearch": true
+      },
+      "startedAtUtc": "2026-11-07T12:22:42.465Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"BoosterOn\",\n  \"raw\": 0,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:42.486Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "ModOn",
+        "explicitResearch": true
+      },
+      "startedAtUtc": "2026-11-07T12:22:42.487Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"ModOn\",\n  \"raw\": 0,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:42.509Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "FxOn",
+        "explicitResearch": true
+      },
+      "startedAtUtc": "2026-11-07T12:22:42.510Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"FxOn\",\n  \"raw\": 0,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:42.530Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "DelayOn",
+        "explicitResearch": true
+      },
+      "startedAtUtc": "2026-11-07T12:22:42.531Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"DelayOn\",\n  \"raw\": 0,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:42.552Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "ReverbOn",
+        "explicitResearch": true
+      },
+      "startedAtUtc": "2026-11-07T12:22:42.553Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"ReverbOn\",\n  \"raw\": 0,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:42.574Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "TemporaryGain",
+        "explicitResearch": true
+      },
+      "startedAtUtc": "2026-11-07T12:22:42.575Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"TemporaryGain\",\n  \"raw\": 70,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:42.596Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "TemporaryBass",
+        "explicitResearch": true
+      },
+      "startedAtUtc": "2026-11-07T12:22:42.597Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"TemporaryBass\",\n  \"raw\": 42,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:42.618Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "TemporaryMiddle",
+        "explicitResearch": true
+      },
+      "startedAtUtc": "2026-11-07T12:22:42.620Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"TemporaryMiddle\",\n  \"raw\": 58,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:42.640Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "TemporaryTreble",
+        "explicitResearch": true
+      },
+      "startedAtUtc": "2026-11-07T12:22:42.641Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"TemporaryTreble\",\n  \"raw\": 62,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:42.662Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "TemporaryPresence",
+        "explicitResearch": true
+      },
+      "startedAtUtc": "2026-11-07T12:22:42.663Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"TemporaryPresence\",\n  \"raw\": 45,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:42.684Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "NoiseSuppressorOn",
+        "explicitResearch": true
+      },
+      "startedAtUtc": "2026-11-07T12:22:42.685Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"NoiseSuppressorOn\",\n  \"raw\": 1,\n  \"research\": true,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:42.706Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "NoiseSuppressorThreshold",
+        "explicitResearch": true
+      },
+      "startedAtUtc": "2026-11-07T12:22:42.707Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"NoiseSuppressorThreshold\",\n  \"raw\": 60,\n  \"research\": true,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:42.728Z"
+    },
+    {
+      "name": "katana_gen1_set",
+      "arguments": {
+        "key": "TemporaryLevel",
+        "value": 0
+      },
+      "startedAtUtc": "2026-11-07T12:22:42.730Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"TemporaryLevel\",\n  \"before\": 5,\n  \"raw\": 0,\n  \"readbackVerified\": true,\n  \"experimental\": true,\n  \"savedToPatch\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:42.772Z"
+    },
+    {
+      "name": "katana_gen1_set",
+      "arguments": {
+        "key": "TemporaryAmpType",
+        "value": 23
+      },
+      "startedAtUtc": "2026-11-07T12:22:42.775Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"TemporaryAmpType\",\n  \"before\": 23,\n  \"raw\": 23,\n  \"readbackVerified\": true,\n  \"experimental\": true,\n  \"savedToPatch\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:42.816Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "TemporaryLevel"
+      },
+      "startedAtUtc": "2026-11-07T12:22:42.817Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"TemporaryLevel\",\n  \"raw\": 0,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:42.838Z"
+    },
+    {
+      "name": "katana_gen1_set",
+      "arguments": {
+        "key": "BoosterOn",
+        "value": 0
+      },
+      "startedAtUtc": "2026-11-07T12:22:42.840Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"BoosterOn\",\n  \"before\": 0,\n  \"raw\": 0,\n  \"readbackVerified\": true,\n  \"experimental\": true,\n  \"savedToPatch\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:42.882Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "TemporaryLevel"
+      },
+      "startedAtUtc": "2026-11-07T12:22:42.883Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"TemporaryLevel\",\n  \"raw\": 0,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:42.904Z"
+    },
+    {
+      "name": "katana_gen1_set",
+      "arguments": {
+        "key": "ModOn",
+        "value": 0
+      },
+      "startedAtUtc": "2026-11-07T12:22:42.906Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"ModOn\",\n  \"before\": 0,\n  \"raw\": 0,\n  \"readbackVerified\": true,\n  \"experimental\": true,\n  \"savedToPatch\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:42.947Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "TemporaryLevel"
+      },
+      "startedAtUtc": "2026-11-07T12:22:42.949Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"TemporaryLevel\",\n  \"raw\": 0,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:42.970Z"
+    },
+    {
+      "name": "katana_gen1_set",
+      "arguments": {
+        "key": "FxOn",
+        "value": 0
+      },
+      "startedAtUtc": "2026-11-07T12:22:42.971Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"FxOn\",\n  \"before\": 0,\n  \"raw\": 0,\n  \"readbackVerified\": true,\n  \"experimental\": true,\n  \"savedToPatch\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:43.014Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "TemporaryLevel"
+      },
+      "startedAtUtc": "2026-11-07T12:22:43.015Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"TemporaryLevel\",\n  \"raw\": 0,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:43.036Z"
+    },
+    {
+      "name": "katana_gen1_set",
+      "arguments": {
+        "key": "DelayOn",
+        "value": 0
+      },
+      "startedAtUtc": "2026-11-07T12:22:43.037Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"DelayOn\",\n  \"before\": 0,\n  \"raw\": 0,\n  \"readbackVerified\": true,\n  \"experimental\": true,\n  \"savedToPatch\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:43.080Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "TemporaryLevel"
+      },
+      "startedAtUtc": "2026-11-07T12:22:43.081Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"TemporaryLevel\",\n  \"raw\": 0,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:43.102Z"
+    },
+    {
+      "name": "katana_gen1_set",
+      "arguments": {
+        "key": "ReverbOn",
+        "value": 0
+      },
+      "startedAtUtc": "2026-11-07T12:22:43.103Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"ReverbOn\",\n  \"before\": 0,\n  \"raw\": 0,\n  \"readbackVerified\": true,\n  \"experimental\": true,\n  \"savedToPatch\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:43.146Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "TemporaryLevel"
+      },
+      "startedAtUtc": "2026-11-07T12:22:43.147Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"TemporaryLevel\",\n  \"raw\": 0,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:43.168Z"
+    },
+    {
+      "name": "katana_gen1_set",
+      "arguments": {
+        "key": "TemporaryGain",
+        "value": 65
+      },
+      "startedAtUtc": "2026-11-07T12:22:43.169Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"TemporaryGain\",\n  \"before\": 70,\n  \"raw\": 65,\n  \"readbackVerified\": true,\n  \"experimental\": true,\n  \"savedToPatch\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:43.212Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "TemporaryLevel"
+      },
+      "startedAtUtc": "2026-11-07T12:22:43.214Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"TemporaryLevel\",\n  \"raw\": 0,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:43.234Z"
+    },
+    {
+      "name": "katana_gen1_set",
+      "arguments": {
+        "key": "TemporaryBass",
+        "value": 48
+      },
+      "startedAtUtc": "2026-11-07T12:22:43.235Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"TemporaryBass\",\n  \"before\": 42,\n  \"raw\": 48,\n  \"readbackVerified\": true,\n  \"experimental\": true,\n  \"savedToPatch\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:43.278Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "TemporaryLevel"
+      },
+      "startedAtUtc": "2026-11-07T12:22:43.280Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"TemporaryLevel\",\n  \"raw\": 0,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:43.300Z"
+    },
+    {
+      "name": "katana_gen1_set",
+      "arguments": {
+        "key": "TemporaryMiddle",
+        "value": 62
+      },
+      "startedAtUtc": "2026-11-07T12:22:43.302Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"TemporaryMiddle\",\n  \"before\": 58,\n  \"raw\": 62,\n  \"readbackVerified\": true,\n  \"experimental\": true,\n  \"savedToPatch\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:43.344Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "TemporaryLevel"
+      },
+      "startedAtUtc": "2026-11-07T12:22:43.345Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"TemporaryLevel\",\n  \"raw\": 0,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:43.366Z"
+    },
+    {
+      "name": "katana_gen1_set",
+      "arguments": {
+        "key": "TemporaryTreble",
+        "value": 65
+      },
+      "startedAtUtc": "2026-11-07T12:22:43.367Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"TemporaryTreble\",\n  \"before\": 62,\n  \"raw\": 65,\n  \"readbackVerified\": true,\n  \"experimental\": true,\n  \"savedToPatch\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:43.410Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "TemporaryLevel"
+      },
+      "startedAtUtc": "2026-11-07T12:22:43.412Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"TemporaryLevel\",\n  \"raw\": 0,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:43.432Z"
+    },
+    {
+      "name": "katana_gen1_set",
+      "arguments": {
+        "key": "TemporaryPresence",
+        "value": 50
+      },
+      "startedAtUtc": "2026-11-07T12:22:43.433Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"TemporaryPresence\",\n  \"before\": 45,\n  \"raw\": 50,\n  \"readbackVerified\": true,\n  \"experimental\": true,\n  \"savedToPatch\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:43.476Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "TemporaryLevel"
+      },
+      "startedAtUtc": "2026-11-07T12:22:43.478Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"TemporaryLevel\",\n  \"raw\": 0,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:43.498Z"
+    },
+    {
+      "name": "katana_gen1_set",
+      "arguments": {
+        "key": "NoiseSuppressorOn",
+        "value": 1
+      },
+      "startedAtUtc": "2026-11-07T12:22:43.500Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"NoiseSuppressorOn\",\n  \"before\": 1,\n  \"raw\": 1,\n  \"readbackVerified\": true,\n  \"experimental\": true,\n  \"savedToPatch\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:43.542Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "TemporaryLevel"
+      },
+      "startedAtUtc": "2026-11-07T12:22:43.543Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"TemporaryLevel\",\n  \"raw\": 0,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:43.564Z"
+    },
+    {
+      "name": "katana_gen1_set",
+      "arguments": {
+        "key": "NoiseSuppressorThreshold",
+        "value": 50
+      },
+      "startedAtUtc": "2026-11-07T12:22:43.565Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"NoiseSuppressorThreshold\",\n  \"before\": 60,\n  \"raw\": 50,\n  \"readbackVerified\": true,\n  \"experimental\": true,\n  \"savedToPatch\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:43.608Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "TemporaryLevel"
+      },
+      "startedAtUtc": "2026-11-07T12:22:43.609Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"TemporaryLevel\",\n  \"raw\": 0,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:43.630Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "TemporaryAmpType",
+        "explicitResearch": true
+      },
+      "startedAtUtc": "2026-11-07T12:22:43.631Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"TemporaryAmpType\",\n  \"raw\": 23,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:43.652Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "BoosterOn",
+        "explicitResearch": true
+      },
+      "startedAtUtc": "2026-11-07T12:22:43.653Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"BoosterOn\",\n  \"raw\": 0,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:43.674Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "ModOn",
+        "explicitResearch": true
+      },
+      "startedAtUtc": "2026-11-07T12:22:43.675Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"ModOn\",\n  \"raw\": 0,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:43.696Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "FxOn",
+        "explicitResearch": true
+      },
+      "startedAtUtc": "2026-11-07T12:22:43.696Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"FxOn\",\n  \"raw\": 0,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:43.718Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "DelayOn",
+        "explicitResearch": true
+      },
+      "startedAtUtc": "2026-11-07T12:22:43.719Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"DelayOn\",\n  \"raw\": 0,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:43.740Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "ReverbOn",
+        "explicitResearch": true
+      },
+      "startedAtUtc": "2026-11-07T12:22:43.741Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"ReverbOn\",\n  \"raw\": 0,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:43.762Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "TemporaryGain",
+        "explicitResearch": true
+      },
+      "startedAtUtc": "2026-11-07T12:22:43.763Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"TemporaryGain\",\n  \"raw\": 65,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:43.784Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "TemporaryBass",
+        "explicitResearch": true
+      },
+      "startedAtUtc": "2026-11-07T12:22:43.785Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"TemporaryBass\",\n  \"raw\": 48,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:43.806Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "TemporaryMiddle",
+        "explicitResearch": true
+      },
+      "startedAtUtc": "2026-11-07T12:22:43.807Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"TemporaryMiddle\",\n  \"raw\": 62,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:43.828Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "TemporaryTreble",
+        "explicitResearch": true
+      },
+      "startedAtUtc": "2026-11-07T12:22:43.829Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"TemporaryTreble\",\n  \"raw\": 65,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:43.850Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "TemporaryPresence",
+        "explicitResearch": true
+      },
+      "startedAtUtc": "2026-11-07T12:22:43.851Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"TemporaryPresence\",\n  \"raw\": 50,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:43.872Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "NoiseSuppressorOn",
+        "explicitResearch": true
+      },
+      "startedAtUtc": "2026-11-07T12:22:43.872Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"NoiseSuppressorOn\",\n  \"raw\": 1,\n  \"research\": true,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:43.894Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "NoiseSuppressorThreshold",
+        "explicitResearch": true
+      },
+      "startedAtUtc": "2026-11-07T12:22:43.894Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"NoiseSuppressorThreshold\",\n  \"raw\": 50,\n  \"research\": true,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:43.916Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "TemporaryLevel"
+      },
+      "startedAtUtc": "2026-11-07T12:22:43.917Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"TemporaryLevel\",\n  \"raw\": 0,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:43.938Z"
+    },
+    {
+      "name": "katana_gen1_set",
+      "arguments": {
+        "key": "TemporaryLevel",
+        "value": 5
+      },
+      "startedAtUtc": "2026-11-07T12:22:43.940Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"TemporaryLevel\",\n  \"before\": 0,\n  \"raw\": 5,\n  \"readbackVerified\": true,\n  \"experimental\": true,\n  \"savedToPatch\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:43.982Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "TemporaryLevel"
+      },
+      "startedAtUtc": "2026-11-07T12:22:43.983Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"TemporaryLevel\",\n  \"raw\": 5,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:44.004Z"
+    },
+    {
+      "name": "katana_gen1_disconnect",
+      "arguments": {},
+      "startedAtUtc": "2026-11-07T12:22:44.006Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"backend\": \"gen1-midi\",\n  \"experimental\": true,\n  \"hardwareEnabled\": true,\n  \"connected\": false,\n  \"locked\": false,\n  \"modelConfirmedByOperator\": true,\n  \"firmware\": \"unknown\",\n  \"volumeWrites\": false,\n  \"temporaryLevelWriteCeiling\": 10,\n  \"writesEnabled\": true,\n  \"warning\": \"Cached connection state; physical liveness is checked by explicit I/O. MIDI identity cannot prove KATANA-50 submodel.\"\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-11-07T12:22:44.010Z"
+    }
+  ],
+  "failure": null,
+  "cleanupFailure": null,
+  "stderr": "",
+  "environment": {
+    "KATANA_MODE": "tone",
+    "KATANA_ENABLE_AUDIO_ANALYSIS": "0",
+    "KATANA_BACKEND": "gen1",
+    "KATANA_GEN1_ENABLE_HARDWARE": "1",
+    "KATANA_GEN1_MODEL_CONFIRMED": "1",
+    "KATANA_GEN1_ALLOW_WRITES": "1",
+    "KATANA_GEN1_LOW_MASTER_CONFIRMED": "1"
+  },
+  "operatorRequest": "Megadeth Holy Wars; direct MIDI only; do not save until approval",
+  "tools": [
+    "katana_gen1_status",
+    "katana_gen1_list_params",
+    "katana_gen1_list_presets",
+    "katana_gen1_discover",
+    "katana_gen1_connect",
+    "katana_gen1_disconnect",
+    "katana_gen1_read",
+    "katana_gen1_set",
+    "katana_gen1_apply_tone"
+  ],
+  "initialStatus": {
+    "backend": "gen1-midi",
+    "experimental": true,
+    "hardwareEnabled": true,
+    "connected": false,
+    "locked": false,
+    "modelConfirmedByOperator": true,
+    "firmware": "unknown",
+    "volumeWrites": false,
+    "temporaryLevelWriteCeiling": 10,
+    "writesEnabled": true,
+    "warning": "Cached connection state; physical liveness is checked by explicit I/O. MIDI identity cannot prove KATANA-50 submodel."
+  },
+  "preview": {
+    "name": "megadeth-holy-wars-inspired-transient",
+    "experimental": true,
+    "rawValues": true,
+    "changes": [
+      {
+        "key": "TemporaryAmpType",
+        "value": 23
+      },
+      {
+        "key": "BoosterOn",
+        "value": 0
+      },
+      {
+        "key": "ModOn",
+        "value": 0
+      },
+      {
+        "key": "FxOn",
+        "value": 0
+      },
+      {
+        "key": "DelayOn",
+        "value": 0
+      },
+      {
+        "key": "ReverbOn",
+        "value": 0
+      },
+      {
+        "key": "TemporaryGain",
+        "value": 65
+      },
+      {
+        "key": "TemporaryBass",
+        "value": 48
+      },
+      {
+        "key": "TemporaryMiddle",
+        "value": 62
+      },
+      {
+        "key": "TemporaryTreble",
+        "value": 65
+      },
+      {
+        "key": "TemporaryPresence",
+        "value": 50
+      },
+      {
+        "key": "NoiseSuppressorOn",
+        "value": 1
+      },
+      {
+        "key": "NoiseSuppressorThreshold",
+        "value": 50
+      }
+    ],
+    "requestedOutputLevel": 5,
+    "authenticArtistPreset": false,
+    "audibleResultVerified": false,
+    "operatorRequest": "holy wars - megadeth",
+    "operatorConfirmation": "2026-11-07: existing active-session physical MASTER low and Tone Studio closed confirmation; requested temporary tone, no preset/CH save.",
+    "outputPolicy": "Pre-read originals; LEVEL=0 while editing; final LEVEL=min(original,5); no retries, rollback, preset library registration, CH save or firmware operation.",
+    "artistSource": null,
+    "sourceLimit": "Hand-selected dry thrash rhythm approximation for Holy Wars; no authenticated artist preset, recording-match or audio-analysis claim. No tuning/pitch change.",
+    "dryRun": true,
+    "deviceIO": false
+  },
+  "discovery": {
+    "ports": {
+      "inputs": [
+        "KATANA",
+        "KATANA DAW CTRL",
+        "KATANA CTRL"
+      ],
+      "outputs": [
+        "Microsoft GS Wavetable Synth",
+        "KATANA",
+        "KATANA DAW CTRL",
+        "KATANA CTRL"
+      ]
+    },
+    "candidate": {
+      "input": 0,
+      "output": 1
+    },
+    "modelVerified": false
+  },
+  "connection": {
+    "backend": "gen1-midi",
+    "experimental": true,
+    "hardwareEnabled": true,
+    "connected": true,
+    "locked": false,
+    "modelConfirmedByOperator": true,
+    "firmware": "unknown",
+    "volumeWrites": false,
+    "temporaryLevelWriteCeiling": 10,
+    "writesEnabled": true,
+    "warning": "Cached connection state; physical liveness is checked by explicit I/O. MIDI identity cannot prove KATANA-50 submodel."
+  },
+  "application": {
+    "before": {
+      "TemporaryLevel": 5,
+      "TemporaryAmpType": 23,
+      "BoosterOn": 0,
+      "ModOn": 0,
+      "FxOn": 0,
+      "DelayOn": 0,
+      "ReverbOn": 0,
+      "TemporaryGain": 70,
+      "TemporaryBass": 42,
+      "TemporaryMiddle": 58,
+      "TemporaryTreble": 62,
+      "TemporaryPresence": 45,
+      "NoiseSuppressorOn": 1,
+      "NoiseSuppressorThreshold": 60
+    },
+    "completed": [
+      {
+        "key": "TemporaryLevel",
+        "before": 5,
+        "raw": 0,
+        "readbackVerified": true,
+        "experimental": true,
+        "savedToPatch": false
+      },
+      {
+        "key": "TemporaryAmpType",
+        "before": 23,
+        "raw": 23,
+        "readbackVerified": true,
+        "experimental": true,
+        "savedToPatch": false
+      },
+      {
+        "key": "BoosterOn",
+        "before": 0,
+        "raw": 0,
+        "readbackVerified": true,
+        "experimental": true,
+        "savedToPatch": false
+      },
+      {
+        "key": "ModOn",
+        "before": 0,
+        "raw": 0,
+        "readbackVerified": true,
+        "experimental": true,
+        "savedToPatch": false
+      },
+      {
+        "key": "FxOn",
+        "before": 0,
+        "raw": 0,
+        "readbackVerified": true,
+        "experimental": true,
+        "savedToPatch": false
+      },
+      {
+        "key": "DelayOn",
+        "before": 0,
+        "raw": 0,
+        "readbackVerified": true,
+        "experimental": true,
+        "savedToPatch": false
+      },
+      {
+        "key": "ReverbOn",
+        "before": 0,
+        "raw": 0,
+        "readbackVerified": true,
+        "experimental": true,
+        "savedToPatch": false
+      },
+      {
+        "key": "TemporaryGain",
+        "before": 70,
+        "raw": 65,
+        "readbackVerified": true,
+        "experimental": true,
+        "savedToPatch": false
+      },
+      {
+        "key": "TemporaryBass",
+        "before": 42,
+        "raw": 48,
+        "readbackVerified": true,
+        "experimental": true,
+        "savedToPatch": false
+      },
+      {
+        "key": "TemporaryMiddle",
+        "before": 58,
+        "raw": 62,
+        "readbackVerified": true,
+        "experimental": true,
+        "savedToPatch": false
+      },
+      {
+        "key": "TemporaryTreble",
+        "before": 62,
+        "raw": 65,
+        "readbackVerified": true,
+        "experimental": true,
+        "savedToPatch": false
+      },
+      {
+        "key": "TemporaryPresence",
+        "before": 45,
+        "raw": 50,
+        "readbackVerified": true,
+        "experimental": true,
+        "savedToPatch": false
+      },
+      {
+        "key": "NoiseSuppressorOn",
+        "before": 1,
+        "raw": 1,
+        "readbackVerified": true,
+        "experimental": true,
+        "savedToPatch": false
+      },
+      {
+        "key": "NoiseSuppressorThreshold",
+        "before": 60,
+        "raw": 50,
+        "readbackVerified": true,
+        "experimental": true,
+        "savedToPatch": false
+      },
+      {
+        "key": "TemporaryLevel",
+        "before": 0,
+        "raw": 5,
+        "readbackVerified": true,
+        "experimental": true,
+        "savedToPatch": false
+      }
+    ],
+    "stage": "complete",
+    "writesStarted": true,
+    "savedToPatch": false,
+    "audibleResultVerified": false,
+    "finalLevel": 5,
+    "after": {
+      "TemporaryAmpType": 23,
+      "BoosterOn": 0,
+      "ModOn": 0,
+      "FxOn": 0,
+      "DelayOn": 0,
+      "ReverbOn": 0,
+      "TemporaryGain": 65,
+      "TemporaryBass": 48,
+      "TemporaryMiddle": 62,
+      "TemporaryTreble": 65,
+      "TemporaryPresence": 50,
+      "NoiseSuppressorOn": 1,
+      "NoiseSuppressorThreshold": 50,
+      "TemporaryLevel": 5
+    },
+    "readbackVerified": true
+  },
+  "disconnected": {
+    "backend": "gen1-midi",
+    "experimental": true,
+    "hardwareEnabled": true,
+    "connected": false,
+    "locked": false,
+    "modelConfirmedByOperator": true,
+    "firmware": "unknown",
+    "volumeWrites": false,
+    "temporaryLevelWriteCeiling": 10,
+    "writesEnabled": true,
+    "warning": "Cached connection state; physical liveness is checked by explicit I/O. MIDI identity cannot prove KATANA-50 submodel."
+  },
+  "audit": {
+    "sha256": "9ab781ac67e977ce327179ffb4228bc1e7fa27d89e5d7207d04c6ece106a3d77",
+    "sent": 81,
+    "identity": 1,
+    "rq1": 72,
+    "dt1": 8,
+    "blocked": 0,
+    "received": 73
+  },
+  "completedAtUtc": "2026-11-07T12:22:44.032Z"
+}
