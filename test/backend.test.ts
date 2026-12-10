@@ -17,9 +17,14 @@ const neverMidi: MidiBackend = {
   open: async () => { throw new Error('Unexpected native MIDI access'); },
 };
 
-it('preserves all six Gen 3 tool names by default and exposes no Gen 1 writes', () => {
+it('registers the Gen 3 tone, controls, slot and liveset tools by default and exposes no Gen 1 tools', () => {
   const r = registry(); registerBackend(r.server, {}, neverMidi);
-  expect([...r.tools.keys()]).toEqual(['katana_status', 'katana_launch', 'katana_connect', 'katana_get', 'katana_set', 'katana_list_params']);
+  expect([...r.tools.keys()]).toEqual([
+    'katana_status', 'katana_launch', 'katana_connect', 'katana_get', 'katana_set', 'katana_list_params', 'katana_controls',
+    'katana_list_patches', 'katana_select_patch', 'katana_write',
+    'katana_liveset_list', 'katana_liveset_create', 'katana_liveset_rename', 'katana_liveset_delete', 'katana_liveset_add_current',
+    'katana_liveset_load', 'katana_liveset_to_amp', 'katana_liveset_from_amp', 'katana_liveset_export', 'katana_liveset_import',
+  ]);
 });
 it('selects isolated Gen 1 tools with hardware disabled unless explicitly opted in', async () => {
   const r = registry(); registerBackend(r.server, { KATANA_BACKEND: 'gen1' }, neverMidi);
@@ -37,6 +42,7 @@ it('Gen 3 status and connect retain their handler contract with mocked BTS', asy
     status: async () => ({ connected: true, patchName: 'GEN3', colors: [0, 1, 2, 0, 1] }),
     connect: async () => ({ started: false, already: true }),
     index: async () => [], read: async () => ({}), write: async () => ({}),
+    controls: async () => ({ gafc: true, readings: [] }),
   };
   const h = createHandlers({ bts, launch: async () => ({ ok: true, message: 'unchanged' }) });
   expect(JSON.parse((await h.status()).content[0].text)).toMatchObject({ ampConnected: true, patchName: 'GEN3', activeVariation: { booster: 'green', mod: 'red', fx: 'yellow' } });

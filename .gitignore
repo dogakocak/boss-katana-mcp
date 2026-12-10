@@ -27,3 +27,7 @@ desktop.ini
 
 # Private sound-analysis exports, audio and per-user reports (never publish)
 data/audio-analysis/
+docs/superpowers/
+
+# Python
+__pycache__/
