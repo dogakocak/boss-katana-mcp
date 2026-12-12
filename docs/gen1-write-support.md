@@ -1,10 +1,15 @@
 # Experimental Gen 1 temporary tone writes
 
+Current main LEVEL ceiling: **70**, explicitly requested on 2026-11-07; see
+[the policy change](gen1-level-ceiling-2026-11-07.md). The bounded T-SCREAM / ROOM
+[pedal extension](gen1-pedal-support.md) adds algorithm, drive and level controls.
+The dated sessions below retain their historical scope.
+
 ## Current wet-level policy — explicit request for 50
 
 At 22:10 on 2026-10-23, the operator explicitly requested 50 after finding 25
 inaudible. The application ceiling for **DelayLevel/ReverbLevel is now 50**;
-the pinned source limits (120/100), main LEVEL ceiling (10) and write gates
+the pinned source limits (120/100), historical main LEVEL ceiling (10) and write gates
 are unchanged. Both wet levels 25→50 passed readback; main LEVEL stayed 5.
 The user identified the amp speaker as the output and confirmed the effects
 were now audible. This is operator listening confirmation, not an audio
@@ -57,7 +62,7 @@ it never runs the SWF, launches BTS or accesses MIDI.
 | TemporaryAmpType | 60 00 00 51 | Default codes 1/8/11/24/23 | Acoustic/Clean/Crunch/Lead/Brown only |
 | TemporaryGain | 60 00 00 52 | 0..120 | Integer raw DSP value |
 | TemporaryBass/Middle/Treble/Presence | 60 00 00 54/55/56/57 | 0..100 | Integer raw DSP values |
-| TemporaryLevel | 60 00 00 58 | 0..100 in editor | Software ceiling **10** |
+| TemporaryLevel | 60 00 00 58 | 0..100 in editor | Software ceiling **70** |
 | BoosterOn / ModOn | 60 00 00 30 / 60 00 01 40 | 0=off, 1=on | Boolean raw codes |
 | FxOn / DelayOn / ReverbOn | 60 00 03 4C / 60 00 05 60 / 60 00 06 10 | 0=off, 1=on | Boolean raw codes |
 | NoiseSuppressorOn / Threshold | 60 00 06 63 / 64 | 0/1 and 0..100 | Independent raw controls |
@@ -98,7 +103,7 @@ The whole operation occupies the adapter queue. It pre-reads all 14 original
 fields before writing, reduces effective LEVEL to zero, verifies each change
 and checks LEVEL stayed zero, then verifies every tone target again. Finally it
 sets LEVEL to `min(previous LEVEL, outputLevel)`; outputLevel defaults to 5 and
-must be 0..10. A previous zero remains zero. No panel-volume conversion is used.
+must be 0..30. A previous zero remains zero. No panel-volume conversion is used.
 
 **The numerical ceiling is a conservative application policy, not an acoustic
 safety guarantee.** Keep physical MASTER low; model-switch behavior can still

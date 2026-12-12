@@ -1,0 +1,234 @@
+[
+  {
+    "name": "break-stuff",
+    "changes": [
+      {
+        "key": "TemporaryAmpType",
+        "value": 23
+      },
+      {
+        "key": "BoosterOn",
+        "value": 0
+      },
+      {
+        "key": "ModOn",
+        "value": 0
+      },
+      {
+        "key": "FxOn",
+        "value": 0
+      },
+      {
+        "key": "DelayOn",
+        "value": 0
+      },
+      {
+        "key": "ReverbOn",
+        "value": 0
+      },
+      {
+        "key": "TemporaryGain",
+        "value": 72
+      },
+      {
+        "key": "TemporaryBass",
+        "value": 62
+      },
+      {
+        "key": "TemporaryMiddle",
+        "value": 32
+      },
+      {
+        "key": "TemporaryTreble",
+        "value": 60
+      },
+      {
+        "key": "TemporaryPresence",
+        "value": 38
+      },
+      {
+        "key": "NoiseSuppressorOn",
+        "value": 1
+      },
+      {
+        "key": "NoiseSuppressorThreshold",
+        "value": 50
+      }
+    ]
+  },
+  {
+    "name": "douche-bag",
+    "changes": [
+      {
+        "key": "TemporaryAmpType",
+        "value": 23
+      },
+      {
+        "key": "BoosterOn",
+        "value": 0
+      },
+      {
+        "key": "ModOn",
+        "value": 0
+      },
+      {
+        "key": "FxOn",
+        "value": 0
+      },
+      {
+        "key": "DelayOn",
+        "value": 0
+      },
+      {
+        "key": "ReverbOn",
+        "value": 0
+      },
+      {
+        "key": "TemporaryGain",
+        "value": 78
+      },
+      {
+        "key": "TemporaryBass",
+        "value": 60
+      },
+      {
+        "key": "TemporaryMiddle",
+        "value": 45
+      },
+      {
+        "key": "TemporaryTreble",
+        "value": 58
+      },
+      {
+        "key": "TemporaryPresence",
+        "value": 35
+      },
+      {
+        "key": "NoiseSuppressorOn",
+        "value": 1
+      },
+      {
+        "key": "NoiseSuppressorThreshold",
+        "value": 55
+      }
+    ]
+  },
+  {
+    "name": "hot-dog",
+    "changes": [
+      {
+        "key": "TemporaryAmpType",
+        "value": 23
+      },
+      {
+        "key": "BoosterOn",
+        "value": 0
+      },
+      {
+        "key": "ModOn",
+        "value": 0
+      },
+      {
+        "key": "FxOn",
+        "value": 0
+      },
+      {
+        "key": "DelayOn",
+        "value": 0
+      },
+      {
+        "key": "ReverbOn",
+        "value": 0
+      },
+      {
+        "key": "TemporaryGain",
+        "value": 80
+      },
+      {
+        "key": "TemporaryBass",
+        "value": 62
+      },
+      {
+        "key": "TemporaryMiddle",
+        "value": 38
+      },
+      {
+        "key": "TemporaryTreble",
+        "value": 62
+      },
+      {
+        "key": "TemporaryPresence",
+        "value": 42
+      },
+      {
+        "key": "NoiseSuppressorOn",
+        "value": 1
+      },
+      {
+        "key": "NoiseSuppressorThreshold",
+        "value": 55
+      }
+    ]
+  },
+  {
+    "name": "livin-it-up",
+    "changes": [
+      {
+        "key": "TemporaryAmpType",
+        "value": 8
+      },
+      {
+        "key": "BoosterOn",
+        "value": 0
+      },
+      {
+        "key": "ModOn",
+        "value": 0
+      },
+      {
+        "key": "FxOn",
+        "value": 0
+      },
+      {
+        "key": "ReverbOn",
+        "value": 0
+      },
+      {
+        "key": "TemporaryGain",
+        "value": 35
+      },
+      {
+        "key": "TemporaryBass",
+        "value": 48
+      },
+      {
+        "key": "TemporaryMiddle",
+        "value": 55
+      },
+      {
+        "key": "TemporaryTreble",
+        "value": 60
+      },
+      {
+        "key": "TemporaryPresence",
+        "value": 35
+      },
+      {
+        "key": "NoiseSuppressorOn",
+        "value": 1
+      },
+      {
+        "key": "NoiseSuppressorThreshold",
+        "value": 30
+      },
+      {
+        "key": "DelayLevel",
+        "value": 45
+      },
+      {
+        "key": "DelayOn",
+        "value": 1
+      }
+    ]
+  }
+]

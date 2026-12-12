@@ -1,0 +1,67 @@
+{
+  "name": "break-stuff-metallic-transient",
+  "experimental": true,
+  "rawValues": true,
+  "changes": [
+    {
+      "key": "TemporaryAmpType",
+      "value": 23
+    },
+    {
+      "key": "BoosterOn",
+      "value": 0
+    },
+    {
+      "key": "ModOn",
+      "value": 0
+    },
+    {
+      "key": "FxOn",
+      "value": 0
+    },
+    {
+      "key": "DelayOn",
+      "value": 0
+    },
+    {
+      "key": "ReverbOn",
+      "value": 0
+    },
+    {
+      "key": "TemporaryGain",
+      "value": 78
+    },
+    {
+      "key": "TemporaryBass",
+      "value": 58
+    },
+    {
+      "key": "TemporaryMiddle",
+      "value": 35
+    },
+    {
+      "key": "TemporaryTreble",
+      "value": 65
+    },
+    {
+      "key": "TemporaryPresence",
+      "value": 45
+    },
+    {
+      "key": "NoiseSuppressorOn",
+      "value": 1
+    },
+    {
+      "key": "NoiseSuppressorThreshold",
+      "value": 55
+    }
+  ],
+  "requestedOutputLevel": 30,
+  "authenticArtistPreset": false,
+  "audibleResultVerified": false,
+  "operatorRequest": "biraz daha metalik yap",
+  "operatorConfirmation": "2026-11-07: active-session MASTER low and Tone Studio closed confirmation. User requests a temporary harder/brighter variation; no catalog or CH save.",
+  "outputPolicy": "Pre-read all originals; LEVEL0 while editing; final=min(original,30). No preset/catalog/CH save, firmware, retries or rollback.",
+  "artistSource": null,
+  "sourceLimit": "Manual small harder/brighter variation of the saved Break Stuff starting sound; not an authenticated artist preset or audio-match result."
+}

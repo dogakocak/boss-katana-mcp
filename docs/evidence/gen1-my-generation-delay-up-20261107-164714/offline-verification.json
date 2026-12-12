@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "mode": "offline-only-no-hardware",
+  "counts": {
+    "identity": 1,
+    "rq1": 49,
+    "dt1": 3,
+    "received": 50
+  },
+  "writes": [
+    {
+      "key": "TemporaryLevel",
+      "value": 0
+    },
+    {
+      "key": "DelayLevel",
+      "value": 45
+    },
+    {
+      "key": "TemporaryLevel",
+      "value": 30
+    }
+  ],
+  "before": {
+    "TemporaryLevel": 91,
+    "DelayLevel": 22,
+    "DelayOn": 1,
+    "TemporaryAmpType": 8,
+    "BoosterOn": 0,
+    "ModOn": 0,
+    "FxOn": 0,
+    "TemporaryGain": 24,
+    "TemporaryBass": 45,
+    "TemporaryMiddle": 55,
+    "TemporaryTreble": 60,
+    "TemporaryPresence": 32,
+    "NoiseSuppressorOn": 1,
+    "NoiseSuppressorThreshold": 20,
+    "ReverbType": 1,
+    "ReverbLevel": 8,
+    "ReverbOn": 1,
+    "DelayTime": 448,
+    "DelayFeedback": 35
+  },
+  "finalReadbacks": {
+    "TemporaryLevel": 30,
+    "DelayLevel": 45,
+    "DelayOn": 1,
+    "TemporaryAmpType": 8,
+    "BoosterOn": 0,
+    "ModOn": 0,
+    "FxOn": 0,
+    "TemporaryGain": 24,
+    "TemporaryBass": 45,
+    "TemporaryMiddle": 55,
+    "TemporaryTreble": 60,
+    "TemporaryPresence": 32,
+    "NoiseSuppressorOn": 1,
+    "NoiseSuppressorThreshold": 20,
+    "ReverbType": 1,
+    "ReverbLevel": 8,
+    "ReverbOn": 1,
+    "DelayTime": 448,
+    "DelayFeedback": 35
+  },
+  "auditSha256": "85dc45047e9878350092f3b9cb25994b118394e8c8b3633cfb33acdbbb037a5d",
+  "audibleResultVerified": false
+}

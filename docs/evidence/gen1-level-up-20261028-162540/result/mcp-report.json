@@ -1,0 +1,537 @@
+{
+  "status": "PASS",
+  "startedAtUtc": "2026-10-28T16:25:47.303Z",
+  "mode": "operator-requested-level-increase-MCP-stdio",
+  "node": "v24.14.1",
+  "sourceRevision": "2caeb9856b1f93513beb616ae36727b84c98ddbe",
+  "sourceFiles": {
+    "src/gen1/adapter.ts": "bf68ac7a69f3f441c66d3c73c2ce6b6e0aefdb2859b7b0bf6adab575c078ba19",
+    "src/gen1/parameters.ts": "a41fd6fea5a1ffb32d65e40af18babfcbc4e9719acda7ad3a7554eb22305d118",
+    "src/gen1/tones.ts": "8fb928eb41c022b08f10823d4dc0cfea6704502847dcf1e93e408435399e1221",
+    "src/gen1/tools.ts": "1ea4e65e70b7ff2a814dd0e50c4885c3d505b7b70da7b7964c4325bca0f3dad6",
+    "src/gen1/protocol.ts": "babc0c3f0e37791333470f8d7a611aecce4eca50c81817de3a494a42704ace98",
+    "src/gen1/native-midi.ts": "ca7e3eee414606269af4d60cc400ab92529d87102991b9f20d7e6dc167f39316",
+    "src/backend.ts": "0d5f733c1a21b9dda67e8352f78ab697b89a65586f4b3d29eaab8c389ac7b3e5",
+    "src/index.ts": "8b95933efff1afdc75024b19a0012d2f1e3095a0113c3444ab1b440b0582dffa",
+    "dist/gen1/adapter.js": "ebf3b42af08d685c41f2c437d7a604926e5948115621cacec628e926e0d5f4e1",
+    "dist/gen1/parameters.js": "d23bd762fff85c6fdc8145fa7539406cd893a8aa5989ed9c8e49e1f8b7f48f13",
+    "dist/gen1/tones.js": "4641e0141661bbdad60373a01a8880ad007a365c630115d2078080699a4de8c2",
+    "dist/gen1/tools.js": "cce973045fea0c01033ff280a4437ec813a18f5a07f50c63fa076a9e7c866740",
+    "dist/gen1/protocol.js": "fa4bc1775c0b864323336383ede919e6034b8a39d2b43e4f915592f4643ab929",
+    "dist/gen1/native-midi.js": "fa1a04f559a503787190cbfedc7beb7409ae83e4889dca94863459ab4e58f7b7",
+    "dist/backend.js": "a7f4bd897398ff8332bea276732024a3ead09898833ac995b03457dd8aec3e01",
+    "dist/index.js": "861af1dc7f2038cd63e15a054289506a6e31f9a7333cd6c7fb2256ae68eb8ce6",
+    "scripts/Apply-Gen1Metal.mjs": "bd7511e81178654fb420767dcd96272f5230bd6ff142534b7c687c337ce67aaa",
+    "scripts/Gen1MetalGuard.mjs": "c3390b0e82c4bfb25f3046207f4874cadd7e6adc388f91682880eca44d687ddc",
+    "session/runner.mjs": "16518628e16cd960a49607a9225d78007776e53cc2645b3e76d870b468d2dae8",
+    "session/guard.mjs": "965504e0cc43a177e658a2315eee8c68fb0bddcf03cc55aacb1c2137864a3c93",
+    "session/plan.json": "50c0031ad87896a54ac2240a3984afc62decc62387c36e8c6a34b7ed63a75d3c"
+  },
+  "operatorAttestation": {
+    "writesApproved": true,
+    "physicalMasterLow": true,
+    "modelLabel": "KATANA-50 Gen 1",
+    "confirmedOn": "2026-10-28",
+    "scope": "Continued current chat session; no repeated physical confirmation"
+  },
+  "calls": [
+    {
+      "name": "katana_gen1_status",
+      "arguments": {},
+      "startedAtUtc": "2026-10-28T16:25:47.643Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"backend\": \"gen1-midi\",\n  \"experimental\": true,\n  \"hardwareEnabled\": true,\n  \"connected\": false,\n  \"locked\": false,\n  \"modelConfirmedByOperator\": true,\n  \"firmware\": \"unknown\",\n  \"volumeWrites\": false,\n  \"temporaryLevelWriteCeiling\": 10,\n  \"writesEnabled\": true,\n  \"warning\": \"Cached connection state; physical liveness is checked by explicit I/O. MIDI identity cannot prove KATANA-50 submodel.\"\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-10-28T16:25:47.648Z"
+    },
+    {
+      "name": "katana_gen1_discover",
+      "arguments": {},
+      "startedAtUtc": "2026-10-28T16:25:47.649Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"ports\": {\n    \"inputs\": [\n      \"KATANA\",\n      \"KATANA DAW CTRL\",\n      \"KATANA CTRL\"\n    ],\n    \"outputs\": [\n      \"Microsoft GS Wavetable Synth\",\n      \"KATANA\",\n      \"KATANA DAW CTRL\",\n      \"KATANA CTRL\"\n    ]\n  },\n  \"candidate\": {\n    \"input\": 0,\n    \"output\": 1\n  },\n  \"modelVerified\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-10-28T16:25:47.683Z"
+    },
+    {
+      "name": "katana_gen1_connect",
+      "arguments": {},
+      "startedAtUtc": "2026-10-28T16:25:47.684Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"backend\": \"gen1-midi\",\n  \"experimental\": true,\n  \"hardwareEnabled\": true,\n  \"connected\": true,\n  \"locked\": false,\n  \"modelConfirmedByOperator\": true,\n  \"firmware\": \"unknown\",\n  \"volumeWrites\": false,\n  \"temporaryLevelWriteCeiling\": 10,\n  \"writesEnabled\": true,\n  \"warning\": \"Cached connection state; physical liveness is checked by explicit I/O. MIDI identity cannot prove KATANA-50 submodel.\"\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-10-28T16:25:47.768Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "TemporaryLevel",
+        "explicitResearch": true
+      },
+      "startedAtUtc": "2026-10-28T16:25:47.771Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"TemporaryLevel\",\n  \"raw\": 5,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-10-28T16:25:47.775Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "TemporaryAmpType",
+        "explicitResearch": true
+      },
+      "startedAtUtc": "2026-10-28T16:25:47.776Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"TemporaryAmpType\",\n  \"raw\": 8,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-10-28T16:25:47.797Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "TemporaryGain",
+        "explicitResearch": true
+      },
+      "startedAtUtc": "2026-10-28T16:25:47.798Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"TemporaryGain\",\n  \"raw\": 35,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-10-28T16:25:47.819Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "DelayOn",
+        "explicitResearch": true
+      },
+      "startedAtUtc": "2026-10-28T16:25:47.820Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"DelayOn\",\n  \"raw\": 1,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-10-28T16:25:47.841Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "DelayLevel",
+        "explicitResearch": true
+      },
+      "startedAtUtc": "2026-10-28T16:25:47.842Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"DelayLevel\",\n  \"raw\": 58,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-10-28T16:25:47.863Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "DelayTime",
+        "explicitResearch": true
+      },
+      "startedAtUtc": "2026-10-28T16:25:47.864Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"DelayTime\",\n  \"raw\": 456,\n  \"research\": true,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-10-28T16:25:47.885Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "DelayFeedback",
+        "explicitResearch": true
+      },
+      "startedAtUtc": "2026-10-28T16:25:47.886Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"DelayFeedback\",\n  \"raw\": 31,\n  \"research\": true,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-10-28T16:25:47.907Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "ReverbOn",
+        "explicitResearch": true
+      },
+      "startedAtUtc": "2026-10-28T16:25:47.908Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"ReverbOn\",\n  \"raw\": 0,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-10-28T16:25:47.929Z"
+    },
+    {
+      "name": "katana_gen1_set",
+      "arguments": {
+        "key": "TemporaryLevel",
+        "value": 8
+      },
+      "startedAtUtc": "2026-10-28T16:25:47.930Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"TemporaryLevel\",\n  \"before\": 5,\n  \"raw\": 8,\n  \"readbackVerified\": true,\n  \"experimental\": true,\n  \"savedToPatch\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-10-28T16:25:47.973Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "TemporaryLevel",
+        "explicitResearch": true
+      },
+      "startedAtUtc": "2026-10-28T16:25:47.975Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"TemporaryLevel\",\n  \"raw\": 8,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-10-28T16:25:47.994Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "TemporaryAmpType",
+        "explicitResearch": true
+      },
+      "startedAtUtc": "2026-10-28T16:25:47.995Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"TemporaryAmpType\",\n  \"raw\": 8,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-10-28T16:25:48.016Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "TemporaryGain",
+        "explicitResearch": true
+      },
+      "startedAtUtc": "2026-10-28T16:25:48.017Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"TemporaryGain\",\n  \"raw\": 35,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-10-28T16:25:48.039Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "DelayOn",
+        "explicitResearch": true
+      },
+      "startedAtUtc": "2026-10-28T16:25:48.040Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"DelayOn\",\n  \"raw\": 1,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-10-28T16:25:48.060Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "DelayLevel",
+        "explicitResearch": true
+      },
+      "startedAtUtc": "2026-10-28T16:25:48.061Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"DelayLevel\",\n  \"raw\": 58,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-10-28T16:25:48.082Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "DelayTime",
+        "explicitResearch": true
+      },
+      "startedAtUtc": "2026-10-28T16:25:48.083Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"DelayTime\",\n  \"raw\": 456,\n  \"research\": true,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-10-28T16:25:48.104Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "DelayFeedback",
+        "explicitResearch": true
+      },
+      "startedAtUtc": "2026-10-28T16:25:48.105Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"DelayFeedback\",\n  \"raw\": 31,\n  \"research\": true,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-10-28T16:25:48.126Z"
+    },
+    {
+      "name": "katana_gen1_read",
+      "arguments": {
+        "key": "ReverbOn",
+        "explicitResearch": true
+      },
+      "startedAtUtc": "2026-10-28T16:25:48.127Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"key\": \"ReverbOn\",\n  \"raw\": 0,\n  \"research\": false,\n  \"atomicSnapshot\": false,\n  \"hardwareVerifiedImplementation\": false\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-10-28T16:25:48.148Z"
+    },
+    {
+      "name": "katana_gen1_disconnect",
+      "arguments": {},
+      "startedAtUtc": "2026-10-28T16:25:48.150Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"backend\": \"gen1-midi\",\n  \"experimental\": true,\n  \"hardwareEnabled\": true,\n  \"connected\": false,\n  \"locked\": false,\n  \"modelConfirmedByOperator\": true,\n  \"firmware\": \"unknown\",\n  \"volumeWrites\": false,\n  \"temporaryLevelWriteCeiling\": 10,\n  \"writesEnabled\": true,\n  \"warning\": \"Cached connection state; physical liveness is checked by explicit I/O. MIDI identity cannot prove KATANA-50 submodel.\"\n}"
+          }
+        ]
+      },
+      "finishedAtUtc": "2026-10-28T16:25:48.153Z"
+    }
+  ],
+  "failure": null,
+  "cleanupFailure": null,
+  "stderr": "",
+  "environment": {
+    "KATANA_BACKEND": "gen1",
+    "KATANA_GEN1_ENABLE_HARDWARE": "1",
+    "KATANA_GEN1_MODEL_CONFIRMED": "1",
+    "KATANA_GEN1_ALLOW_WRITES": "1",
+    "KATANA_GEN1_LOW_MASTER_CONFIRMED": "1"
+  },
+  "operatorRequest": "sesi arttir",
+  "tools": [
+    "katana_gen1_status",
+    "katana_gen1_list_params",
+    "katana_gen1_discover",
+    "katana_gen1_connect",
+    "katana_gen1_disconnect",
+    "katana_gen1_read",
+    "katana_gen1_set",
+    "katana_gen1_apply_tone"
+  ],
+  "initialStatus": {
+    "backend": "gen1-midi",
+    "experimental": true,
+    "hardwareEnabled": true,
+    "connected": false,
+    "locked": false,
+    "modelConfirmedByOperator": true,
+    "firmware": "unknown",
+    "volumeWrites": false,
+    "temporaryLevelWriteCeiling": 10,
+    "writesEnabled": true,
+    "warning": "Cached connection state; physical liveness is checked by explicit I/O. MIDI identity cannot prove KATANA-50 submodel."
+  },
+  "preview": {
+    "name": "livin-it-up-volume-increase",
+    "operatorRequest": "sesi arttır",
+    "changes": [
+      {
+        "key": "TemporaryLevel",
+        "value": 8
+      }
+    ],
+    "readKeys": [
+      "TemporaryLevel",
+      "TemporaryAmpType",
+      "TemporaryGain",
+      "DelayOn",
+      "DelayLevel",
+      "DelayTime",
+      "DelayFeedback",
+      "ReverbOn"
+    ],
+    "experimental": true,
+    "operatorConfirmation": "Same active chat session; physical MASTER low and Tone Studio closed confirmed on 2026-10-28",
+    "outputPolicy": "Only TemporaryLevel=8, within existing ceiling10. No effect writes, patch save, firmware, retry or rollback.",
+    "dryRun": true,
+    "deviceIO": false
+  },
+  "discovery": {
+    "ports": {
+      "inputs": [
+        "KATANA",
+        "KATANA DAW CTRL",
+        "KATANA CTRL"
+      ],
+      "outputs": [
+        "Microsoft GS Wavetable Synth",
+        "KATANA",
+        "KATANA DAW CTRL",
+        "KATANA CTRL"
+      ]
+    },
+    "candidate": {
+      "input": 0,
+      "output": 1
+    },
+    "modelVerified": false
+  },
+  "connection": {
+    "backend": "gen1-midi",
+    "experimental": true,
+    "hardwareEnabled": true,
+    "connected": true,
+    "locked": false,
+    "modelConfirmedByOperator": true,
+    "firmware": "unknown",
+    "volumeWrites": false,
+    "temporaryLevelWriteCeiling": 10,
+    "writesEnabled": true,
+    "warning": "Cached connection state; physical liveness is checked by explicit I/O. MIDI identity cannot prove KATANA-50 submodel."
+  },
+  "application": {
+    "before": {
+      "TemporaryLevel": 5,
+      "TemporaryAmpType": 8,
+      "TemporaryGain": 35,
+      "DelayOn": 1,
+      "DelayLevel": 58,
+      "DelayTime": 456,
+      "DelayFeedback": 31,
+      "ReverbOn": 0
+    },
+    "after": {
+      "TemporaryLevel": 8,
+      "TemporaryAmpType": 8,
+      "TemporaryGain": 35,
+      "DelayOn": 1,
+      "DelayLevel": 58,
+      "DelayTime": 456,
+      "DelayFeedback": 31,
+      "ReverbOn": 0
+    },
+    "completed": [
+      {
+        "key": "TemporaryLevel",
+        "before": 5,
+        "raw": 8,
+        "readbackVerified": true,
+        "experimental": true,
+        "savedToPatch": false
+      }
+    ],
+    "stage": "complete",
+    "writesStarted": true,
+    "savedToPatch": false,
+    "audibleResultVerified": false,
+    "finalLevel": 8,
+    "readbackVerified": true
+  },
+  "disconnected": {
+    "backend": "gen1-midi",
+    "experimental": true,
+    "hardwareEnabled": true,
+    "connected": false,
+    "locked": false,
+    "modelConfirmedByOperator": true,
+    "firmware": "unknown",
+    "volumeWrites": false,
+    "temporaryLevelWriteCeiling": 10,
+    "writesEnabled": true,
+    "warning": "Cached connection state; physical liveness is checked by explicit I/O. MIDI identity cannot prove KATANA-50 submodel."
+  },
+  "audit": {
+    "sha256": "01d3ad2b5c88a5c9500e47f6bff40dc66980000cd0987bb9502e5a12b009947b",
+    "sent": 20,
+    "identity": 1,
+    "rq1": 18,
+    "dt1": 1,
+    "blocked": 0,
+    "received": 19
+  },
+  "completedAtUtc": "2026-10-28T16:25:48.166Z"
+}

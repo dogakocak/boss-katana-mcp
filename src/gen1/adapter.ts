@@ -1,4 +1,4 @@
-import { GEN1_PARAMETERS, parameter, validateWrite, validateCurrent, type Gen1Parameter } from './parameters.js';
+import { GEN1_PARAMETERS, TEMPORARY_LEVEL_WRITE_CEILING, parameter, validateWrite, validateCurrent, type Gen1Parameter } from './parameters.js';
 import { tonePlan } from './tones.js';
 import { decodeData, encodeData, encodeRead, Gen1Error, identityRequest, verifyIdentity } from './protocol.js';
 
@@ -68,7 +68,7 @@ export class Gen1MidiAdapter implements Gen1Adapter {
   status(): object {
     return { backend: 'gen1-midi', experimental: true, hardwareEnabled: !!this.options.hardwareEnabled,
       connected: !!this.connection, locked: this.locked, modelConfirmedByOperator: !!this.options.modelConfirmed,
-      firmware: 'unknown', volumeWrites: false, temporaryLevelWriteCeiling: 10,
+      firmware: 'unknown', volumeWrites: false, temporaryLevelWriteCeiling: TEMPORARY_LEVEL_WRITE_CEILING,
       writesEnabled: !!this.options.allowWrites && !!this.options.lowMasterConfirmed,
       warning: 'Cached connection state; physical liveness is checked by explicit I/O. MIDI identity cannot prove KATANA-50 submodel.' };
   }
@@ -121,6 +121,12 @@ export class Gen1MidiAdapter implements Gen1Adapter {
     return this.serial(async () => {
       this.requireConnection();
       this.requireWrites();
+      if (p.requiresMutedLevel) {
+        let current: number;
+        try { current = await this.readRaw(parameter('TemporaryLevel').address, 1); }
+        catch (e) { return this.fault(e); }
+        if (current !== 0) throw new Gen1Error(`${key} requires TemporaryLevel=0; no pedal write sent.`);
+      }
       try { return await this.writeVerified(p, value); }
       catch (e) { return this.fault(e); }
     });
@@ -129,6 +135,7 @@ export class Gen1MidiAdapter implements Gen1Adapter {
   applyTone(name: string, outputLevel = 5, dryRun = true): Promise<object> {
     const plan = tonePlan(name, outputLevel);
     const changes = plan.changes.map(c => ({ ...c, p: validateWrite(c.key, c.value) }));
+    const required = plan.requiredReadbacks.map(c => ({ ...c, p: parameter(c.key, true) }));
     const level = validateWrite('TemporaryLevel', outputLevel);
     // Planning never touches ports, even if connected or write-enabled.
     if (dryRun) return Promise.resolve({ ...plan, dryRun: true, deviceIO: false });
@@ -142,6 +149,11 @@ export class Gen1MidiAdapter implements Gen1Adapter {
         for (const p of [level, ...changes.map(c => c.p)]) {
           const raw = await this.readRaw(p.address, p.length);
           before[p.key] = raw; validateCurrent(p, raw);
+        }
+        for (const { p, raw: expected } of required) {
+          before[p.key] = await this.readRaw(p.address, p.length);
+          if (before[p.key] !== expected)
+            throw new Gen1Error(`${plan.name} requires existing ${p.key}=${expected}; observed ${before[p.key]}. This field is read-only; no tone writes sent. Set it manually in Tone Studio, close Tone Studio, then start a fresh session.`);
         }
         const finalLevel = Math.min(before.TemporaryLevel, outputLevel);
         stage = 'reduce-level'; writesStarted = true;
@@ -157,6 +169,11 @@ export class Gen1MidiAdapter implements Gen1Adapter {
         for (const { p, value } of changes) {
           if (await this.readRaw(p.address, p.length) !== value)
             throw new Gen1Error(`Final readback mismatch: ${p.key}.`);
+        }
+        stage = 'verify-read-only-context';
+        for (const { p, raw: expected } of required) {
+          if (await this.readRaw(p.address, p.length) !== expected)
+            throw new Gen1Error(`Required read-only context changed: ${p.key}; output remains muted unless external controls changed it.`);
         }
         stage = 'restore-limited-level';
         completed.push(await this.writeVerified(level, finalLevel));

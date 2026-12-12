@@ -1,0 +1,64 @@
+{
+  "status": "PASS",
+  "operation": "SAVED_A_CH1_AND_READ_ONLY_VERIFIED",
+  "persistentSaveCommandsAcrossAllAttempts": 1,
+  "saveCommandEchoObserved": true,
+  "readonlyVerificationCounts": {
+    "tx": 52,
+    "rq1": 51,
+    "identity": 1,
+    "dt1": 0,
+    "rx": 52
+  },
+  "storedMatchesApprovedTone": true,
+  "selectedChannelRaw": 1,
+  "temporaryMatchesApprovedTone": false,
+  "temporaryDifference": {
+    "TemporaryAmpType": {
+      "expected": 23,
+      "observed": 8
+    }
+  },
+  "savedName": "HOT DOG CLEAN",
+  "powerCycleVerified": false,
+  "attempts": [
+    {
+      "path": "docs\\evidence\\gen1-save-ch1-20261107-162559",
+      "status": "FAIL",
+      "failure": "Error: Unexpected DT1 device, model, address or length; connection locked.",
+      "writes": 6,
+      "persistentSaves": 1
+    },
+    {
+      "path": "docs\\evidence\\gen1-save-ch1-20261107-161700",
+      "status": "FAIL",
+      "failure": "Error: Current tone differs from the approved pedal tone; no CH1 save attempted.",
+      "writes": 0,
+      "persistentSaves": 0
+    },
+    {
+      "path": "docs\\evidence\\gen1-save-ch1-20261107-161953",
+      "status": "FAIL",
+      "failure": "Error: MIDI response timeout; no retry.",
+      "writes": 0,
+      "persistentSaves": 0
+    },
+    {
+      "path": "docs\\evidence\\gen1-save-ch1-20261107-162108",
+      "status": "FAIL",
+      "failure": "Error: Unexpected DT1 device, model, address or length; connection locked.",
+      "writes": 3,
+      "persistentSaves": 0
+    },
+    {
+      "path": "docs\\evidence\\gen1-save-ch1-20261107-162303",
+      "status": "FAIL",
+      "failure": "Error: Unexpected DT1 device, model, address or length; connection locked.",
+      "writes": 11,
+      "persistentSaves": 0
+    }
+  ],
+  "auditSha256": "5e283a43973e5d0f583f3dfb5125136c66c7ff8c29e8c66584ceeec1c10216fd",
+  "readonlyAuditSha256": "f8968f78c0229af21409119c84aef5780b162b64aead52c6dedcf7ca0e2930fe",
+  "method": "Independent Python byte/checksum/address validation; reads retained files only"
+}

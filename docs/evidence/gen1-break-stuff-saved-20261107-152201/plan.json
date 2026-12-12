@@ -1,0 +1,69 @@
+{
+  "name": "break-stuff",
+  "label": "Limp Bizkit — Break Stuff",
+  "changes": [
+    {
+      "key": "TemporaryAmpType",
+      "value": 23
+    },
+    {
+      "key": "BoosterOn",
+      "value": 0
+    },
+    {
+      "key": "ModOn",
+      "value": 0
+    },
+    {
+      "key": "FxOn",
+      "value": 0
+    },
+    {
+      "key": "ReverbOn",
+      "value": 0
+    },
+    {
+      "key": "TemporaryGain",
+      "value": 72
+    },
+    {
+      "key": "TemporaryBass",
+      "value": 62
+    },
+    {
+      "key": "TemporaryMiddle",
+      "value": 32
+    },
+    {
+      "key": "TemporaryTreble",
+      "value": 60
+    },
+    {
+      "key": "TemporaryPresence",
+      "value": 38
+    },
+    {
+      "key": "NoiseSuppressorOn",
+      "value": 1
+    },
+    {
+      "key": "NoiseSuppressorThreshold",
+      "value": 50
+    },
+    {
+      "key": "DelayOn",
+      "value": 0
+    }
+  ],
+  "requiredReadbacks": [],
+  "limitations": "Experimental hand-selected approximation, not an artist preset; listening unverified.",
+  "evidence": "docs/gen1-break-stuff-2026-10-28.md",
+  "experimental": true,
+  "rawValues": true,
+  "requestedOutputLevel": 30,
+  "outputPolicy": "Pre-read all fields; reduce temporary LEVEL to 0 first; final LEVEL is min(previous, requested). No patch save. Physical MASTER must remain low.",
+  "warning": "Sequential, not atomic. Stops and locks on uncertainty; no automatic retry or rollback. Readback does not prove the audible result.",
+  "operatorRequest": "break stuff yap",
+  "operatorConfirmation": "2026-11-07: active-session MASTER low / Tone Studio closed confirmation. Temporary application authorized, preset/CH save not approved.",
+  "catalogPreset": true
+}

@@ -1,5 +1,8 @@
 import { Gen1Error } from './protocol.js';
 
+// Operator-requested application policy; the evidenced DSP range remains 0..100.
+export const TEMPORARY_LEVEL_WRITE_CEILING = 70;
+
 export interface Gen1Parameter {
   readonly key: string;
   readonly address: readonly number[];
@@ -8,6 +11,7 @@ export interface Gen1Parameter {
   readonly rawRange?: readonly [number, number];
   readonly writeValues?: readonly number[];
   readonly writeMax?: number;
+  readonly requiresMutedLevel?: boolean;
 }
 
 // Raw PANEL codes are not active DSP controls. See docs/gen1-write-support.md
@@ -38,9 +42,23 @@ export const GEN1_PARAMETERS: readonly Gen1Parameter[] = Object.freeze([
   // Only the five default amp algorithms, not all of the editor's hidden models.
   { key: 'TemporaryAmpType', address: [0x60, 0, 0, 0x51], length: 1, research: false,
     rawRange: [0, 27], writeValues: [1, 8, 11, 24, 23] },
+  // Pinned BTS 4.0.0 type tables and scalar definitions; see gen1-pedal-support.md.
+  // Narrow algorithm allowlists, not permission for every editor-listed effect.
+  { key: 'BoosterType', address: [0x60, 0, 0, 0x31], length: 1, research: false,
+    rawRange: [0, 20], writeValues: [12], requiresMutedLevel: true }, // T-SCREAM
+  { key: 'BoosterDrive', address: [0x60, 0, 0, 0x32], length: 1, research: false,
+    rawRange: [0, 120], writeMax: 30, requiresMutedLevel: true },
+  { key: 'BoosterLevel', address: [0x60, 0, 0, 0x37], length: 1, research: false,
+    rawRange: [0, 100], writeMax: 50, requiresMutedLevel: true },
+  { key: 'BoosterSoloOn', address: [0x60, 0, 0, 0x35], length: 1, research: false,
+    rawRange: [0, 1], requiresMutedLevel: true },
+  { key: 'BoosterDirectMix', address: [0x60, 0, 0, 0x38], length: 1, research: false,
+    rawRange: [0, 100], writeValues: [0], requiresMutedLevel: true },
+  { key: 'ReverbType', address: [0x60, 0, 6, 0x11], length: 1, research: false,
+    rawRange: [0, 6], writeValues: [1], requiresMutedLevel: true }, // ROOM
   ...['Bass', 'Middle', 'Treble', 'Presence', 'Level'].map((name, i) => ({
     key: `Temporary${name}`, address: [0x60, 0, 0, 0x54 + i], length: 1, research: false,
-    rawRange: [0, 100], ...(name === 'Level' ? { writeMax: 10 } : {}),
+    rawRange: [0, 100], ...(name === 'Level' ? { writeMax: TEMPORARY_LEVEL_WRITE_CEILING } : {}),
   })),
   ...([
     ['BoosterOn', [0x60, 0, 0, 0x30]], ['ModOn', [0x60, 0, 1, 0x40]],
@@ -67,7 +85,7 @@ export function validateWrite(key: string, value: number): Gen1Parameter {
   if (!p.rawRange) throw new Gen1Error(`${key} is read-only; no system, patch save or firmware writes.`);
   validateCurrent(p, value);
   if (p.writeValues && !p.writeValues.includes(value))
-    throw new Gen1Error(`${key} supports only default raw amp codes: ${p.writeValues.join(', ')}.`);
+    throw new Gen1Error(`${key} supports only allowlisted raw codes: ${p.writeValues.join(', ')}.`);
   if (p.writeMax !== undefined && value > p.writeMax)
     throw new Gen1Error(`${key} exceeds software output ceiling ${p.writeMax}; keep physical MASTER low.`);
   return p;

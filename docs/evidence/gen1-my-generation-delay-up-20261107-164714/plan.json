@@ -1,0 +1,44 @@
+{
+  "name": "my-generation-clean-delay-up-transient",
+  "experimental": true,
+  "rawValues": true,
+  "changes": [
+    {
+      "key": "DelayLevel",
+      "value": 45
+    },
+    {
+      "key": "DelayOn",
+      "value": 1
+    }
+  ],
+  "requestedOutputLevel": 30,
+  "authenticArtistPreset": false,
+  "audibleResultVerified": false,
+  "operatorRequest": "ses az delayi duyamiyorum: increase audible delay and output within existing ceiling; no CH2 save",
+  "operatorConfirmation": "2026-11-07: active-session physical MASTER low and Tone Studio closed confirmation. Temporary edits requested; preset/library/CH save not approved.",
+  "outputPolicy": "Pre-read LEVEL and all context, mute0, DelayLevel45/DelayOn1, verify targets and unchanged context, final LEVEL30 (existing ceiling). No save/name/system/firmware writes.",
+  "artistSource": "https://www.songsterr.com/a/wsa/limp-bizkit-my-generation-tab-s492",
+  "sourceLimit": "User-requested adjustment of earlier experimental approximation; no new audio analysis or artist match claim.",
+  "readOnlyKeys": [
+    "TemporaryAmpType",
+    "BoosterOn",
+    "ModOn",
+    "FxOn",
+    "TemporaryGain",
+    "TemporaryBass",
+    "TemporaryMiddle",
+    "TemporaryTreble",
+    "TemporaryPresence",
+    "NoiseSuppressorOn",
+    "NoiseSuppressorThreshold",
+    "ReverbType",
+    "ReverbLevel",
+    "ReverbOn",
+    "DelayTime",
+    "DelayFeedback"
+  ],
+  "analysisId": "4b2b509f-2249-4a18-92f0-a7a6a2042b06",
+  "channel2SaveApproved": false,
+  "previousEvidence": "docs\\evidence\\gen1-my-generation-clean-20261107-163913"
+}

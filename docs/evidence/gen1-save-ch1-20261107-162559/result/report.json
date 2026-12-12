@@ -1,0 +1,291 @@
+{
+  "status": "FAIL",
+  "startedAtUtc": "2026-11-07T16:26:13.249Z",
+  "operatorRequest": "bu eklediğini channel 1 e kaydet",
+  "target": "Bank A / CH1",
+  "operatorConfirmation": "Explicit permanent CH1 overwrite request; current-session physical MASTER low and Tone Studio closed attestation retained. No other channel or firmware operation authorized.",
+  "sourceFiles": {
+    "scripts/Save-Gen1Channel1.mjs": "71b3f7635699d0a8760b4cd9345eb83ae7674826ada732a289742b677f5bb8b3",
+    "src/gen1/save-channel1.ts": "e1ce7f81453d6c89330f90120c4563b9f69c149b529b4279640ce0d774b5445f",
+    "dist/gen1/save-channel1.js": "1c747664f6113637c261a5e84edcd5df1913cf64f4938dcb7a237e55cb9c1c7d",
+    "src/gen1/parameters.ts": "802d0cbb6dc71384d1ba76b85ecc8e5a1c7910cc5764ca3fb04b6508c64854e0",
+    "dist/gen1/parameters.js": "d61cc20371855ec352f23b076331b0cfdba57ff8dfc30b3d2e4258f1e460a594",
+    "src/gen1/protocol.ts": "babc0c3f0e37791333470f8d7a611aecce4eca50c81817de3a494a42704ace98",
+    "dist/gen1/protocol.js": "fa4bc1775c0b864323336383ede919e6034b8a39d2b43e4f915592f4643ab929",
+    "src/gen1/native-midi.ts": "ca7e3eee414606269af4d60cc400ab92529d87102991b9f20d7e6dc167f39316",
+    "dist/gen1/native-midi.js": "fa1a04f559a503787190cbfedc7beb7409ae83e4889dca94863459ab4e58f7b7"
+  },
+  "events": [
+    {
+      "stage": "temporary-preflight",
+      "temporaryBefore": {
+        "TemporaryLevel": 0,
+        "TemporaryAmpType": 24,
+        "TemporaryGain": 78,
+        "TemporaryBass": 58,
+        "TemporaryMiddle": 35,
+        "TemporaryTreble": 65,
+        "TemporaryPresence": 45,
+        "NoiseSuppressorOn": 1,
+        "NoiseSuppressorThreshold": 55,
+        "ModOn": 0,
+        "FxOn": 0,
+        "DelayOn": 0,
+        "BoosterType": 12,
+        "BoosterDrive": 12,
+        "BoosterLevel": 35,
+        "BoosterSoloOn": 0,
+        "BoosterDirectMix": 0,
+        "ReverbType": 1,
+        "ReverbLevel": 8,
+        "BoosterOn": 1,
+        "ReverbOn": 1
+      }
+    },
+    {
+      "stage": "channel1-partial-backup",
+      "previousChannel1": {
+        "TemporaryLevel": 49,
+        "TemporaryAmpType": 23,
+        "TemporaryGain": 96,
+        "TemporaryBass": 35,
+        "TemporaryMiddle": 53,
+        "TemporaryTreble": 48,
+        "TemporaryPresence": 16,
+        "NoiseSuppressorOn": 1,
+        "NoiseSuppressorThreshold": 47,
+        "ModOn": 0,
+        "FxOn": 0,
+        "DelayOn": 0,
+        "BoosterType": 14,
+        "BoosterDrive": 0,
+        "BoosterLevel": 65,
+        "BoosterSoloOn": 0,
+        "BoosterDirectMix": 0,
+        "ReverbType": 4,
+        "ReverbLevel": 0,
+        "BoosterOn": 0,
+        "ReverbOn": 0
+      },
+      "previousName": [
+        75,
+        65,
+        84,
+        65,
+        78,
+        65,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32
+      ],
+      "temporaryName": [
+        72,
+        79,
+        84,
+        32,
+        68,
+        79,
+        71,
+        32,
+        67,
+        76,
+        69,
+        65,
+        78,
+        32,
+        32,
+        32
+      ],
+      "limitation": "21-field/name snapshot, not a complete restorable patch backup."
+    },
+    {
+      "stage": "tone-preparation",
+      "key": "TemporaryLevel",
+      "before": 0,
+      "value": 0
+    },
+    {
+      "stage": "tone-preparation",
+      "key": "TemporaryAmpType",
+      "before": 24,
+      "value": 23
+    },
+    {
+      "stage": "tone-preparation",
+      "key": "BoosterType",
+      "before": 12,
+      "value": 12
+    },
+    {
+      "stage": "tone-preparation",
+      "key": "ReverbType",
+      "before": 1,
+      "value": 1
+    },
+    {
+      "stage": "tone-preparation",
+      "key": "TemporaryGain",
+      "before": 78,
+      "value": 78
+    },
+    {
+      "stage": "tone-preparation",
+      "key": "TemporaryBass",
+      "before": 58,
+      "value": 58
+    },
+    {
+      "stage": "tone-preparation",
+      "key": "TemporaryMiddle",
+      "before": 35,
+      "value": 35
+    },
+    {
+      "stage": "tone-preparation",
+      "key": "TemporaryTreble",
+      "before": 65,
+      "value": 65
+    },
+    {
+      "stage": "tone-preparation",
+      "key": "TemporaryPresence",
+      "before": 45,
+      "value": 45
+    },
+    {
+      "stage": "tone-preparation",
+      "key": "NoiseSuppressorThreshold",
+      "before": 55,
+      "value": 55
+    },
+    {
+      "stage": "tone-preparation",
+      "key": "BoosterDrive",
+      "before": 12,
+      "value": 12
+    },
+    {
+      "stage": "tone-preparation",
+      "key": "BoosterLevel",
+      "before": 35,
+      "value": 35
+    },
+    {
+      "stage": "tone-preparation",
+      "key": "BoosterSoloOn",
+      "before": 0,
+      "value": 0
+    },
+    {
+      "stage": "tone-preparation",
+      "key": "BoosterDirectMix",
+      "before": 0,
+      "value": 0
+    },
+    {
+      "stage": "tone-preparation",
+      "key": "ReverbLevel",
+      "before": 8,
+      "value": 8
+    },
+    {
+      "stage": "tone-preparation",
+      "key": "ModOn",
+      "before": 0,
+      "value": 0
+    },
+    {
+      "stage": "tone-preparation",
+      "key": "FxOn",
+      "before": 0,
+      "value": 0
+    },
+    {
+      "stage": "tone-preparation",
+      "key": "DelayOn",
+      "before": 0,
+      "value": 0
+    },
+    {
+      "stage": "tone-preparation",
+      "key": "BoosterOn",
+      "before": 1,
+      "value": 1
+    },
+    {
+      "stage": "tone-preparation",
+      "key": "ReverbOn",
+      "before": 1,
+      "value": 1
+    },
+    {
+      "stage": "tone-preparation",
+      "key": "NoiseSuppressorOn",
+      "before": 1,
+      "value": 1
+    },
+    {
+      "stage": "tone-preparation",
+      "key": "TemporaryLevel",
+      "before": 0,
+      "value": 30
+    },
+    {
+      "stage": "save-command-about-to-send",
+      "target": "Bank A / CH1",
+      "address": [
+        127,
+        0,
+        1,
+        4
+      ],
+      "data": [
+        0,
+        1
+      ]
+    },
+    {
+      "stage": "save-failure",
+      "saveAttempted": true,
+      "error": "Error: Unexpected DT1 device, model, address or length; connection locked.",
+      "noAutomaticRetry": true
+    },
+    {
+      "stage": "editor-mode-exit-sent",
+      "value": 0,
+      "readbackVerified": false
+    }
+  ],
+  "failure": "Error: Unexpected DT1 device, model, address or length; connection locked.",
+  "cleanupFailure": null,
+  "planSha256": "a00a542e7dc9f1a0f0a4c52e74b5902812c956d45267df96009daa220003339a",
+  "discovery": {
+    "inputs": [
+      "KATANA",
+      "KATANA DAW CTRL",
+      "KATANA CTRL"
+    ],
+    "outputs": [
+      "Microsoft GS Wavetable Synth",
+      "KATANA",
+      "KATANA DAW CTRL",
+      "KATANA CTRL"
+    ]
+  },
+  "audit": {
+    "sha256": "5e283a43973e5d0f583f3dfb5125136c66c7ff8c29e8c66584ceeec1c10216fd",
+    "reads": 165,
+    "identities": 1,
+    "persistentSaves": 1,
+    "writes": 6,
+    "blocked": 0
+  },
+  "completedAtUtc": "2026-11-07T16:26:17.600Z"
+}

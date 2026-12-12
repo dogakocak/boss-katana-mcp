@@ -1,0 +1,67 @@
+{
+  "name": "break-stuff-tscream-room-transient",
+  "experimental": true,
+  "rawValues": true,
+  "changes": [
+    {
+      "key": "BoosterType",
+      "value": 12
+    },
+    {
+      "key": "BoosterDrive",
+      "value": 12
+    },
+    {
+      "key": "BoosterLevel",
+      "value": 35
+    },
+    {
+      "key": "BoosterSoloOn",
+      "value": 0
+    },
+    {
+      "key": "BoosterDirectMix",
+      "value": 0
+    },
+    {
+      "key": "ReverbType",
+      "value": 1
+    },
+    {
+      "key": "ReverbLevel",
+      "value": 8
+    },
+    {
+      "key": "BoosterOn",
+      "value": 1
+    },
+    {
+      "key": "ReverbOn",
+      "value": 1
+    }
+  ],
+  "readOnlyKeys": [
+    "TemporaryAmpType",
+    "TemporaryGain",
+    "TemporaryBass",
+    "TemporaryMiddle",
+    "TemporaryTreble",
+    "TemporaryPresence",
+    "NoiseSuppressorOn",
+    "NoiseSuppressorThreshold",
+    "ModOn",
+    "FxOn",
+    "DelayOn"
+  ],
+  "requestedOutputLevel": 30,
+  "operatorRequest": "sadece bunları değiştirme efekt pedalları da var onları da koyacaksın",
+  "operatorConfirmation": "2026-11-07: active-session MASTER low/Tone Studio closed confirmation; pedal application explicitly requested. Temporary only; no preset/catalog/CH save.",
+  "pedals": {
+    "booster": "T-SCREAM, packaged editor raw code12",
+    "reverb": "ROOM, packaged editor raw code1"
+  },
+  "sourceEvidence": "docs/gen1-pedal-source-evidence.json",
+  "authenticArtistPreset": false,
+  "audibleResultVerified": false,
+  "sourceLimit": "Pinned source facts; firmware-wide support and acoustic result not established. Tone/bottom and room time/predelay settings are inherited, not configured. Existing named amplifier/EQ/gate/context fields must remain unchanged. No pitch, modulation, delay, patch-save or firmware write."
+}

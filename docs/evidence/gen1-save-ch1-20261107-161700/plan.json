@@ -1,0 +1,78 @@
+{
+  "operation": "save Bank A / CH1",
+  "overwriteChannel1Approved": true,
+  "expected": {
+    "BoosterType": 12,
+    "BoosterDrive": 12,
+    "BoosterLevel": 35,
+    "BoosterSoloOn": 0,
+    "BoosterDirectMix": 0,
+    "ReverbType": 1,
+    "ReverbLevel": 8,
+    "BoosterOn": 1,
+    "ReverbOn": 1,
+    "TemporaryAmpType": 23,
+    "TemporaryGain": 78,
+    "TemporaryBass": 58,
+    "TemporaryMiddle": 35,
+    "TemporaryTreble": 65,
+    "TemporaryPresence": 45,
+    "NoiseSuppressorOn": 1,
+    "NoiseSuppressorThreshold": 55,
+    "ModOn": 0,
+    "FxOn": 0,
+    "DelayOn": 0,
+    "TemporaryLevel": 30
+  },
+  "operatorRequest": "bu eklediğini channel 1 e kaydet",
+  "operatorConfirmation": "Explicit permanent CH1 overwrite request; current-session physical MASTER low and Tone Studio closed attestation retained. No other channel or firmware operation authorized.",
+  "source": {
+    "swfSha256": "28674f980ae8c854b6888138d86d22c65bfbcc8007d80ae85b89f065b2350480",
+    "mapSha256": "57714a40077d200f2cf55e4869b7c0475dcb24a996c77bb54655a2d2131bd7e4",
+    "commandAddress": [
+      127,
+      0,
+      1,
+      4
+    ],
+    "data": [
+      0,
+      1
+    ],
+    "channelLabelArray": [
+      "PANEL",
+      "A: CH1",
+      "A: CH2",
+      "B: CH1",
+      "B: CH2"
+    ],
+    "methods": [
+      {
+        "method": 9182,
+        "trait": "commandWriteFunc",
+        "fwsOffset": "0x883e46",
+        "bodySha256": "8d3c133d5bd92580dcccfb6d010185e59aaf4d5bc20cab4664ed6d4905e721f6"
+      },
+      {
+        "method": 9770,
+        "trait": "getPatchNum",
+        "fwsOffset": "0x8c42d4",
+        "bodySha256": "2a7da2d74250e61a9d908e94411cc3cf3b24052e12ffc8ad3db50a84c2488276"
+      },
+      {
+        "method": 18645,
+        "trait": "patchWriteDeleyTimerHandler",
+        "fwsOffset": "0x97ebd9",
+        "bodySha256": "7b6b65175ce6336288401751062809602418af8af6a2f020d383aa7a3b59ced7"
+      },
+      {
+        "method": 18636,
+        "trait": null,
+        "fwsOffset": "0x97e830",
+        "bodySha256": "a6a8b8dc9c8b79268a6488241b68b278e28b9b6b7ab85dba3f276f3078371692"
+      }
+    ],
+    "corroboration": "https://raw.githubusercontent.com/snhirsch/katana-midi-bridge/master/doc/katana_sysex.txt",
+    "scope": "Reverse-engineered original Katana-100 protocol corroborated by pinned original BTS mapping; KATANA-50 stored readback must verify this specific save."
+  }
+}

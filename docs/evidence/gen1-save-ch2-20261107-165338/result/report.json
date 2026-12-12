@@ -1,0 +1,37 @@
+{
+  "status": "FAIL",
+  "action": "save",
+  "target": "Bank A / CH2",
+  "startedAtUtc": "2026-11-07T16:55:36.926Z",
+  "events": [],
+  "failure": "Error: Tone drift from approved fingerprint; no write/save attempted",
+  "cleanupFailure": null,
+  "sourceSha256": {
+    "run.mjs": "bf797bd15a9c3ef1fc0eba6d22d7856564fa51d148baff37f50e505cbf5dd442",
+    "transaction.mjs": "2f27ff0d640a863afdb439650eb149d80140691fc7fccd086245d0452bb612cc",
+    "plan.json": "580549cf23a23d66d596b28c7b6e49da8a4bdf4640c97f346e2151b8f0fbeb59"
+  },
+  "discovery": {
+    "inputs": [
+      "KATANA",
+      "KATANA DAW CTRL",
+      "KATANA CTRL"
+    ],
+    "outputs": [
+      "Microsoft GS Wavetable Synth",
+      "KATANA",
+      "KATANA DAW CTRL",
+      "KATANA CTRL"
+    ]
+  },
+  "audit": {
+    "sha256": "bb7b9dfd34fbf36c5568592f716db767c14068807efc1793587c4b066f10bf4d",
+    "identity": 1,
+    "rq1": 32,
+    "dt1": 0,
+    "persistentSaves": 0,
+    "rx": 33,
+    "blocked": 0
+  },
+  "completedAtUtc": "2026-11-07T16:55:37.753Z"
+}

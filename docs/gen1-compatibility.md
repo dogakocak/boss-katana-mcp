@@ -62,14 +62,19 @@ as unknown protocol bytes and are not decoded into an invented firmware version.
 
 This original 20-field allowlist remains available. The later effective controls
 add `TemporaryAmpType`, `TemporaryBass/Middle/Treble/Presence/Level` and
-`BoosterOn/ModOn/FxOn/DelayOn/ReverbOn` and `DelayLevel`: 32 readable keys overall, observed across
-two separate sessions rather than one atomic snapshot. The original nine research
+`BoosterOn/ModOn/FxOn/DelayOn/ReverbOn` and `DelayLevel`: initially 32 readable keys, observed across
+separate sessions rather than one atomic snapshot. The original nine research
 reads retain their explicit-research gate.
 
-`list_params` reports source-defined raw bounds for the 16 effective writable
+The 2026-11-07 pedal extension adds six keys: `BoosterType/Drive/Level/SoloOn/DirectMix`
+and `ReverbType`. There are now **38 readable keys and 22 bounded writable fields**.
+Only T-SCREAM (12) and ROOM (1) are writable algorithm selections; see
+[pedal source and hardware evidence](gen1-pedal-support.md).
+
+`list_params` reports source-defined raw bounds and application limits for the effective writable
 fields and null for the others. [Write support](gen1-write-support.md) records
 all addresses, default amp codes, numeric limits and source offsets. There is no
-patch-name, saved-channel, Booster/Mod algorithm selection, save or firmware API.
+patch-name, saved-channel, Mod/FX/Delay algorithm selection, save or firmware API.
 
 ## Startup and opt-ins
 
@@ -110,7 +115,7 @@ sent, not a NVRAM guarantee. No hardware action is authorized by documentation.
 
 **Volume policy:** all panel `Volume` writes remain rejected. Effective
 `TemporaryLevel` has a source-defined raw 0..100 range, but this application
-permits only 0..10 and the metal recipe defaults to a non-increasing final value
+permits only 0..70 and the metal recipe defaults to a non-increasing final value
 at most 5. These software limits do not establish physical loudness; low physical
 MASTER is independently required. Physical LEVEL 28→0→5 was readback-verified.
 
