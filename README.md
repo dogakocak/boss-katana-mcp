@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.png">
-    <img src="assets/logo.png" width="260" alt="Two pixel-art mascots on a guitar amp: the Claude Code character turning one of its knobs, the Codex pet sitting on the handle beside it">
+    <img src="assets/logo.png" width="260" alt="Two pixel-art mascots on a guitar amp, each turning one of its knobs: the Claude Code character and the Codex pet">
   </picture>
 </p>
 

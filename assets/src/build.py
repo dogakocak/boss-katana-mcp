@@ -3,12 +3,13 @@
 Needs Python with Pillow and Microsoft Edge (headless screenshots). Run: python assets/src/build.py
 """
 import html
+import math
 import random
 import subprocess
 from collections import deque
 from pathlib import Path
 
-from PIL import Image
+from PIL import Image, ImageDraw
 
 SRC = Path(__file__).resolve().parent
 OUT = SRC.parent
@@ -76,13 +77,14 @@ def build_logos():
     l, t, r, b = light.getbbox()
     box = (max(0, l - 20), max(0, t - 20), min(w, r + 20), min(h, b + 20))
     light, dark = light.crop(box), dark.crop(box)
-    for im in (light, dark):
-        draw_codex(im, 832, 2, 15)
+    for im, ink in ((light, (17, 17, 17, 255)), (dark, ink_dark + (255,))):
+        draw_codex(im, ink)
     light.save(OUT / "logo.png", optimize=True)
     dark.save(OUT / "logo-dark.png", optimize=True)
 
 
-# The Codex pet (OpenAI's blue Codex character) drawn as pixel art, sitting on the amp's right handle.
+# The Codex pet (OpenAI's blue Codex character) drawn as pixel art. It sits on the amp's right corner and turns
+# the right-most knob while the Claude mascot turns the second one. Coordinates are in logo.png pixels.
 CODEX_SPRITE = """
 .....HHHHHH.....
 ...HHHHHHHHHH...
@@ -113,15 +115,35 @@ def is_codex_blue(r, g, b):
     return b - r > 60
 
 
-def draw_codex(im, ox, oy, unit):
-    px = im.load()
+CODEX_AT, CODEX_UNIT = (880, 20), 15
+KNOB = (890, 410)  # centre of the right-most knob
+
+
+def draw_codex(im, ink):
+    d = ImageDraw.Draw(im)
+    arm = CODEX_COLOURS["B"]
+    kx, ky = KNOB
+    # Arm from the body down to the knob, drawn first so the body covers its root.
+    d.line([(935, 215), (kx + 2, ky - 70)], fill=arm, width=28)
+    # Hand: a palm and two fingers pinching the knob's pointer.
+    d.rectangle([kx - 15, ky - 82, kx + 21, ky - 58], fill=arm)
+    d.rectangle([kx - 15, ky - 58, kx - 2, ky - 43], fill=arm)
+    d.rectangle([kx + 8, ky - 58, kx + 21, ky - 43], fill=arm)
+    # Clockwise turn arrow, like the one next to the Claude mascot's knob.
+    r, a0, a1 = 74, -70, -24
+    d.arc([kx - r, ky - r, kx + r, ky + r], a0, a1, fill=ink, width=7)
+    t = math.radians(a1)
+    ex, ey = kx + r * math.cos(t), ky + r * math.sin(t)
+    tx, ty = -math.sin(t), math.cos(t)
+    nx, ny = math.cos(t), math.sin(t)
+    d.polygon([(ex + 16 * tx, ey + 16 * ty), (ex + 11 * nx, ey + 11 * ny), (ex - 11 * nx, ey - 11 * ny)], fill=ink)
+
+    ox, oy = CODEX_AT
     for row, line in enumerate(CODEX_SPRITE.strip().splitlines()):
         for col, ch in enumerate(line):
-            if ch == ".":
-                continue
-            for y in range(oy + row * unit, oy + (row + 1) * unit):
-                for x in range(ox + col * unit, ox + (col + 1) * unit):
-                    px[x, y] = CODEX_COLOURS[ch]
+            if ch != ".":
+                x, y = ox + col * CODEX_UNIT, oy + row * CODEX_UNIT
+                d.rectangle([x, y, x + CODEX_UNIT - 1, y + CODEX_UNIT - 1], fill=CODEX_COLOURS[ch])
 
 
 # ---------------------------------------------------------------- hero text art
