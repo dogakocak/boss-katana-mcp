@@ -75,8 +75,53 @@ def build_logos():
 
     l, t, r, b = light.getbbox()
     box = (max(0, l - 20), max(0, t - 20), min(w, r + 20), min(h, b + 20))
-    light.crop(box).save(OUT / "logo.png", optimize=True)
-    dark.crop(box).save(OUT / "logo-dark.png", optimize=True)
+    light, dark = light.crop(box), dark.crop(box)
+    for im in (light, dark):
+        draw_codex(im, 832, 2, 15)
+    light.save(OUT / "logo.png", optimize=True)
+    dark.save(OUT / "logo-dark.png", optimize=True)
+
+
+# The Codex pet (OpenAI's blue Codex character) drawn as pixel art, sitting on the amp's right handle.
+CODEX_SPRITE = """
+.....HHHHHH.....
+...HHHHHHHHHH...
+..HHHHHHHHHHHH..
+.HHVVVVVVVVVVHH.
+.HVVVVVVVVVVVVH.
+.HVVWVVVVVVVVVH.
+HHVVVWVVVVVVVVHH
+HHVVWVVVWWWVVVHH
+.HVVVVVVVVVVVVH.
+.HHVVVVVVVVVVHH.
+..HHHHHHHHHHHH..
+...BBBWBBBBBB...
+..BBBBBWBWWBBB..
+...BBBWBBBBBB...
+...BBBBBBBBBB...
+...BB......BB...
+"""
+CODEX_COLOURS = {
+    "H": (143, 156, 245, 255),  # helmet
+    "B": (127, 176, 255, 255),  # body
+    "V": (34, 36, 52, 255),     # visor, dark on both backgrounds like the Claude mascot's eyes
+    "W": (214, 236, 255, 255),  # the >_ face and the >- on its chest
+}
+
+
+def is_codex_blue(r, g, b):
+    return b - r > 60
+
+
+def draw_codex(im, ox, oy, unit):
+    px = im.load()
+    for row, line in enumerate(CODEX_SPRITE.strip().splitlines()):
+        for col, ch in enumerate(line):
+            if ch == ".":
+                continue
+            for y in range(oy + row * unit, oy + (row + 1) * unit):
+                for x in range(ox + col * unit, ox + (col + 1) * unit):
+                    px[x, y] = CODEX_COLOURS[ch]
 
 
 # ---------------------------------------------------------------- hero text art
@@ -108,6 +153,8 @@ def text_art(cols, rows):
             r, g, b, a = sp[x, y]
             if a > 40 and r - b > 60:
                 style = f"color:{CORAL};font-weight:700"
+            elif a > 40 and is_codex_blue(r, g, b):
+                style = "color:#8f9cf5;font-weight:700"
             elif a > 150:
                 style = f"color:{TEXT};font-weight:700"
             elif a > 70:

@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.png">
-    <img src="assets/logo.png" width="260" alt="A pixel-art mascot sitting on a guitar amp, turning one of its knobs">
+    <img src="assets/logo.png" width="260" alt="Two pixel-art mascots on a guitar amp: the Claude Code character turning one of its knobs, the Codex pet sitting on the handle beside it">
   </picture>
 </p>
 
@@ -251,6 +251,7 @@ skill evals, setup notes for other agents. See [CONTRIBUTING.md](CONTRIBUTING.md
 
 [MIT](LICENSE) © 2026 Doğa Koçak. A hobby project, made for fun and without any commercial intent.
 
-<sub>Not affiliated with or endorsed by Roland / BOSS or Anthropic. "BOSS", "KATANA" and "BOSS TONE STUDIO" are
-trademarks of Roland Corporation; the mascot in the logo is Anthropic's Claude Code character. No Roland files are
+<sub>Not affiliated with or endorsed by Roland / BOSS, Anthropic or OpenAI. "BOSS", "KATANA" and "BOSS TONE STUDIO" are
+trademarks of Roland Corporation; the mascots in the logo are Anthropic's Claude Code character
+and OpenAI's Codex pet, redrawn as pixel art. No Roland files are
 included in this repository.</sub>
