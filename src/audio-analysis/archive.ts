@@ -61,7 +61,11 @@ export class AudioAnalysisArchive {
   private async safePath(path: string) {
     const root = await realpath(this.root), actual = await realpath(path);
     inside(root, actual);
-    if ((await lstat(path)).isSymbolicLink() || resolve(actual).toLowerCase() !== resolve(path).toLowerCase())
+    // A parent of the root may be an alias (e.g. macOS /var -> /private/var), so the path is compared
+    // below the resolved root; the root itself and everything under it may not be a link.
+    const expected = join(root, relative(this.root, path));
+    if ((await lstat(this.root)).isSymbolicLink() || (await lstat(path)).isSymbolicLink()
+      || actual.toLowerCase() !== expected.toLowerCase())
       throw new Error('Symlinks or redirected archive paths are not accepted.');
     return actual;
   }
