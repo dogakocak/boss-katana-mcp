@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it } from 'vitest';
-import { mkdtemp, writeFile, readFile, rm } from 'node:fs/promises';
+import { mkdir, mkdtemp, symlink, writeFile, readFile, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { AudioAnalysisArchive } from '../src/audio-analysis/archive.js';
@@ -104,6 +104,22 @@ describe('bounded WAV decoding and signal features', () => {
 });
 
 describe('private analysis archive', () => {
+  it('accepts a root reached through a linked parent directory', async () => {
+    const base = await mkdtemp(join(tmpdir(), 'katana-audio-test-')); roots.push(base);
+    await mkdir(join(base, 'real'));
+    await symlink(join(base, 'real'), join(base, 'alias'), 'junction');
+    const a = new AudioAnalysisArchive(join(base, 'alias', 'archive'));
+    expect((await a.request({ url })).status).toBe('awaiting_audio');
+  });
+  it('rejects a storage root that is itself a link, and a linked inbox', async () => {
+    const base = await mkdtemp(join(tmpdir(), 'katana-audio-test-')); roots.push(base);
+    await mkdir(join(base, 'elsewhere'));
+    await symlink(join(base, 'elsewhere'), join(base, 'linked-root'), 'junction');
+    await expect(new AudioAnalysisArchive(join(base, 'linked-root')).request({ url })).rejects.toThrow('Symlinks');
+    await mkdir(join(base, 'archive'));
+    await symlink(join(base, 'elsewhere'), join(base, 'archive', 'inbox'), 'junction');
+    await expect(new AudioAnalysisArchive(join(base, 'archive')).request({ url })).rejects.toThrow();
+  });
   it('keeps link-only requests pending; completed-only searches do not invent measurements', async () => {
     const a = await archive(), request = await a.request({ url, title: 'Dirty Rotten Bizkit' });
     expect(request.status).toBe('awaiting_audio');
