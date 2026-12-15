@@ -2,6 +2,16 @@ export interface CdpTarget { type: string; url: string; webSocketDebuggerUrl?: s
 
 export class BtsUnavailableError extends Error {}
 
+export function cdpPort(env: NodeJS.ProcessEnv = process.env): number {
+  const value = env.KATANA_CDP_PORT;
+  if (value === undefined) return 9222;
+  const port = Number(value);
+  if (!/^[0-9]+$/.test(value) || port < 1 || port > 65535) {
+    throw new Error('KATANA_CDP_PORT must be an integer from 1 to 65535.');
+  }
+  return port;
+}
+
 const NOT_RUNNING =
   'BOSS TONE STUDIO is not reachable on the debug port. Open it with katana_launch, ' +
   'or run scripts/Enable-BossKatanaMcp.ps1 once and reopen BOSS TONE STUDIO.';
@@ -24,12 +34,12 @@ async function listTargets(port: number): Promise<CdpTarget[]> {
   }
 }
 
-export async function btsReachable(port = 9222): Promise<boolean> {
+export async function btsReachable(port = cdpPort()): Promise<boolean> {
   try { return pickTarget(await listTargets(port)) !== undefined; } catch { return false; }
 }
 
 /** Opens a one-shot CDP session to the BTS page, evaluates, closes. */
-export async function evaluateInBts<T>(expression: string, port = 9222, timeoutMs = 10000): Promise<T> {
+export async function evaluateInBts<T>(expression: string, port = cdpPort(), timeoutMs = 10000): Promise<T> {
   const target = pickTarget(await listTargets(port));
   if (!target?.webSocketDebuggerUrl) throw new BtsUnavailableError(NOT_RUNNING);
   if (!isLocalDebuggerUrl(target.webSocketDebuggerUrl, port)) {

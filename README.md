@@ -163,7 +163,7 @@ itself.
 ## How it works
 
 <p align="center">
-  <img src="assets/how-it-works.png" width="880" alt="How it works. Your agent (Claude Code, Codex CLI, Gemini CLI) talks MCP over stdio to the katana MCP server, which uses the DevTools Protocol on port 9222 to drive BOSS TONE STUDIO, which sends SysEx DT1 over USB MIDI to the KATANA Gen 3.">
+  <img src="assets/how-it-works.png" width="880" alt="How it works. Your agent (Claude Code, Codex CLI, Gemini CLI) talks MCP over stdio to the katana MCP server, which uses the DevTools Protocol on port 9222 by default to drive BOSS TONE STUDIO, which sends SysEx DT1 over USB MIDI to the KATANA Gen 3.">
 </p>
 
 The MCP server attaches to BOSS TONE STUDIO's WebView2 page and calls the app's own code, so the app stays the only
@@ -206,7 +206,7 @@ program talking to the amp. The `katana-tone` skill tells the agent how to turn 
 | `… holds "…". Ask the user, then call again with overwrite: true.` | Saving would replace a stored patch, liveset patch or file; the agent asks you before it overwrites |
 | Values look like defaults (`amp.volume 50`, patch `KATANA`) | The patch hasn't loaded yet; wait for `ampConnected: true` |
 | `running without the debug port` | Close BOSS TONE STUDIO and let the agent start it |
-| Port 9222 already in use | Close the other tool using it (e.g. a browser with remote debugging) |
+| Port 9222 already in use | Set `KATANA_CDP_PORT=9333` in the MCP server environment (or choose another free port from 1 to 65535). If using the WebView2 policy, rerun `.\scripts\Enable-BossKatanaMcp.ps1 -Port 9333` with the same port. Restart the MCP server and BOSS TONE STUDIO. |
 
 </details>
 
@@ -224,7 +224,7 @@ python assets/src/build.py   # rebuild the README images (Pillow + Edge)
 ## Security
 
 > [!WARNING]
-> `Enable-BossKatanaMcp.ps1` makes BOSS TONE STUDIO **always** open a DevTools port on `127.0.0.1:9222`. While the
+> `Enable-BossKatanaMcp.ps1` makes BOSS TONE STUDIO **always** open a DevTools port on `127.0.0.1` (default port `9222`). While the
 > app is open, any local process can control it through that port. Run `scripts\Disable-BossKatanaMcp.ps1` when you
 > don't need it.
 

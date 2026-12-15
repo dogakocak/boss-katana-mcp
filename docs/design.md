@@ -148,6 +148,13 @@ nothing is written (all-or-nothing at validation level).
 The MCP works with the original, unmodified BTS install. The user keeps opening
 BTS the usual way (Start menu, desktop shortcut).
 
+The Gen 3 backend reads `KATANA_CDP_PORT` from the MCP server environment at
+startup. It accepts decimal integers from 1 to 65535 and defaults to 9222
+when unset. The launcher, readiness checks, tone client and library client
+all use that port on 127.0.0.1. The examples below use the default.
+For a custom port, set the policy to match (for example,
+`Enable-BossKatanaMcp.ps1 -Port 9333`) and restart both BTS and the MCP server.
+
 Primary: per-app WebView2 policy (the BTS loader reads
 `Software\Policies\Microsoft\Edge\WebView2\`, string seen in the exe):
 
@@ -161,7 +168,7 @@ removed by `scripts/Enable-BossKatanaMcp.ps1` / `scripts/Disable-BossKatanaMcp.p
 (no admin: HKCU). The first plan task verifies this works on the real app; if
 it does not, fall back to the launcher below.
 
-Fallback: `scripts/Start-Katana.ps1` sets
+Fallback: `src/launcher.ts` sets
 `WEBVIEW2_ADDITIONAL_BROWSER_ARGUMENTS=--remote-debugging-port=9222` for the
 child process only and starts the BTS exe.
 

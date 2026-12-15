@@ -1,7 +1,7 @@
 import { execFile, spawn } from 'node:child_process';
 import { existsSync } from 'node:fs';
 import { promisify } from 'node:util';
-import { btsReachable, evaluateInBts } from './cdp.js';
+import { btsReachable, cdpPort, evaluateInBts } from './cdp.js';
 
 export const BTS_EXE = 'C:\\Program Files (x86)\\BOSS\\BOSS TONE STUDIO for KATANA Gen 3\\BOSS TONE STUDIO for KATANA Gen 3.exe';
 const IMAGE = 'BOSS TONE STUDIO for KATANA Gen 3.exe';
@@ -35,7 +35,7 @@ export function isImageListed(csvStdout: string, image: string): boolean {
     });
 }
 
-const defaultDeps: LaunchDeps = {
+export const createLaunchDeps = (port: number): LaunchDeps => ({
   exists: () => existsSync(BTS_EXE),
   async isRunning() {
     const { stdout } = await promisify(execFile)('tasklist', ['/FI', `IMAGENAME eq ${IMAGE}`, '/FO', 'CSV', '/NH']);
@@ -43,7 +43,7 @@ const defaultDeps: LaunchDeps = {
   },
   start() {
     // The env var is a fallback for machines where the per-app policy is not installed.
-    const env = { ...process.env, WEBVIEW2_ADDITIONAL_BROWSER_ARGUMENTS: '--remote-debugging-port=9222' };
+    const env = { ...process.env, WEBVIEW2_ADDITIONAL_BROWSER_ARGUMENTS: `--remote-debugging-port=${port}` };
     const child = spawn(BTS_EXE, [], { detached: true, stdio: 'ignore', env });
     child.on('error', () => {}); // avoid an unhandled 'error' event crashing the MCP process
     child.unref();
@@ -51,16 +51,16 @@ const defaultDeps: LaunchDeps = {
   reachable: async () => {
     // Readiness means the page scripts are loaded, not just that the socket accepts a connection.
     try {
-      return await evaluateInBts<boolean>('typeof Parameter !== "undefined" && typeof AddressMap !== "undefined"');
+      return await evaluateInBts<boolean>('typeof Parameter !== "undefined" && typeof AddressMap !== "undefined"', port);
     } catch {
       return false;
     }
   },
-  portOpen: () => btsReachable(),
+  portOpen: () => btsReachable(port),
   sleep: ms => new Promise(r => setTimeout(r, ms)),
-};
+});
 
-export async function launch(deps: LaunchDeps = defaultDeps, timeoutMs = 20000): Promise<LaunchResult> {
+export async function launch(deps: LaunchDeps = createLaunchDeps(cdpPort()), timeoutMs = 20000): Promise<LaunchResult> {
   const now = deps.now ?? Date.now;
   const start = now();
   if (await deps.reachable()) return { ok: true, message: 'BOSS TONE STUDIO is already open and reachable.' };

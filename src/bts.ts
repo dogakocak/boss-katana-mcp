@@ -1,4 +1,4 @@
-import { evaluateInBts } from './cdp.js';
+import { cdpPort, evaluateInBts } from './cdp.js';
 import type { ControlDef, ControlReading } from './controls.js';
 import { agentCall, type AgentStatus, type ConnectStart, type Leaf, type WriteChange } from './page-agent.js';
 
@@ -13,7 +13,7 @@ export interface BtsClient {
   controls(defs: Pick<ControlDef, 'key' | 'pid' | 'elementId'>[]): Promise<{ gafc: boolean; readings: ControlReading[] }>;
 }
 
-export function createCdpBts(port = 9222): BtsClient {
+export function createCdpBts(port = cdpPort()): BtsClient {
   let leaves: Leaf[] | undefined; // the address map is static per BTS version
   return {
     status: () => evaluateInBts(agentCall('status'), port),

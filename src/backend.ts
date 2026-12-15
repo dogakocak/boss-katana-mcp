@@ -1,6 +1,7 @@
 import type { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { createCdpBts } from './bts.js';
-import { launch } from './launcher.js';
+import { cdpPort } from './cdp.js';
+import { createLaunchDeps, launch } from './launcher.js';
 import { createCdpLibrary } from './library.js';
 import { registerLibraryTools } from './library-tools.js';
 import { registerKatanaTools } from './tools.js';
@@ -21,8 +22,9 @@ export function registerBackend(server: McpServer, env: NodeJS.ProcessEnv = proc
   }
   const backend = env.KATANA_BACKEND ?? 'gen3';
   if (backend === 'gen3') {
-    registerKatanaTools(server, { bts: createCdpBts(), launch: () => launch() });
-    registerLibraryTools(server, { lib: createCdpLibrary() });
+    const port = cdpPort(env);
+    registerKatanaTools(server, { bts: createCdpBts(port), launch: () => launch(createLaunchDeps(port)) });
+    registerLibraryTools(server, { lib: createCdpLibrary(port) });
   } else if (backend === 'gen1') {
     registerGen1Tools(server, new Gen1MidiAdapter(midi, {
       hardwareEnabled: env.KATANA_GEN1_ENABLE_HARDWARE === '1',

@@ -1,5 +1,5 @@
 import type { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
-import { expect, it } from 'vitest';
+import { expect, it, vi } from 'vitest';
 import { registerBackend } from '../src/backend.js';
 import { createHandlers } from '../src/tools.js';
 import { McpServer as RealMcpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
@@ -26,6 +26,32 @@ it('registers the Gen 3 tone, controls, slot and liveset tools by default and ex
     'katana_liveset_load', 'katana_liveset_to_amp', 'katana_liveset_from_amp', 'katana_liveset_export', 'katana_liveset_import',
   ]);
 });
+it.each([
+  [{}, 9222],
+  [{ KATANA_CDP_PORT: '9333' }, 9333],
+  [{ KATANA_CDP_PORT: '1' }, 1],
+  [{ KATANA_CDP_PORT: '65535' }, 65535],
+] as const)('uses the same CDP port for tone and library tools with %j', async (env, port) => {
+  const r = registry();
+  const fetch = vi.fn().mockRejectedValue(new Error('offline'));
+  vi.stubGlobal('fetch', fetch);
+  try {
+    registerBackend(r.server, env, neverMidi);
+    for (const tool of ['katana_status', 'katana_liveset_list']) {
+      fetch.mockClear();
+      await r.tools.get(tool)!();
+      expect(fetch).toHaveBeenCalledWith(`http://127.0.0.1:${port}/json/list`, expect.anything());
+    }
+  } finally {
+    vi.unstubAllGlobals();
+  }
+});
+
+it.each(['', 'abc', '0', '-1', '65536', '1.5', '9e3', '9222abc'])('rejects invalid KATANA_CDP_PORT %j', value => {
+  expect(() => registerBackend(registry().server, { KATANA_CDP_PORT: value }, neverMidi))
+    .toThrow('KATANA_CDP_PORT must be an integer from 1 to 65535');
+});
+
 it('selects isolated Gen 1 tools with hardware disabled unless explicitly opted in', async () => {
   const r = registry(); registerBackend(r.server, { KATANA_BACKEND: 'gen1' }, neverMidi);
   expect(r.tools.size).toBe(9);
