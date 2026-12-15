@@ -1,4 +1,4 @@
-import { evaluateInBts } from './cdp.js';
+import { cdpPort, evaluateInBts } from './cdp.js';
 import { libraryCall, type LibraryMethod } from './page-agent.js';
 
 /** A librarian request that cannot be done as asked; the message is meant for the user. */
@@ -51,6 +51,6 @@ export function createLibrary(evaluate: (expression: string) => Promise<unknown>
   };
 }
 
-export function createCdpLibrary(port = 9222): LibraryClient {
+export function createCdpLibrary(port = cdpPort()): LibraryClient {
   return createLibrary(expression => evaluateInBts(expression, port, LIBRARY_TIMEOUT_MS));
 }
