@@ -4,8 +4,8 @@ Thanks for wanting to help! Issues and pull requests are welcome, big or small.
 
 ## Where help is welcome
 
-- **Other KATANA models.** Only the KATANA-50 EX Gen 3 has been tested. Reports from other Gen 3 amps are useful
-  even when everything works.
+- **Other KATANA models.** The Gen 3 backend has been tested on the KATANA-50 EX Gen 3 only, and the experimental
+  Gen 1 backend on one KATANA-50 Gen 1. Reports from other amps are useful even when everything works.
 - **Tone recipes.** The starting points in [`skill/katana-tone/SKILL.md`](skill/katana-tone/SKILL.md) can always
   get better: new styles, better values, clearer explanations.
 - **Skill evals.** [`skill/katana-tone/evals/`](skill/katana-tone/evals) holds test cases for the skill (a prompt
@@ -19,8 +19,8 @@ a good place to start.
 
 ## Setup
 
-You need Windows, Node.js 24+, and BOSS TONE STUDIO for KATANA Gen 3 installed and **started at least once**, so
-its UI bundle is extracted to `%LOCALAPPDATA%\Roland\BOSS TONE STUDIO for KATANA Gen 3\html\`.
+You need Windows and Node.js 24+. BOSS TONE STUDIO for KATANA Gen 3 is optional: without it you can still build
+and run most of the tests.
 
 ```powershell
 npm install
@@ -28,10 +28,20 @@ npm run build
 npm test
 ```
 
-- `npm test` runs the unit tests. They load BOSS TONE STUDIO's installed scripts into a sandbox, so no amp is
-  needed, but the app must be installed.
-- `npm run test:e2e` runs against a running BOSS TONE STUDIO with an amp connected. It moves `amp.volume` of the
-  current patch by one step and sets it back.
+| Command | What it covers | Needs |
+| --- | --- | --- |
+| `npm test` | All unit tests. | Nothing. The Gen 3 page agent, catalog, tools and librarian tests also need BOSS TONE STUDIO installed (see below); without it they are skipped. |
+| `npm run test:gen1` | Gen 1 protocol, safety gates and tone recipes over a mocked MIDI port, and backend selection. | Nothing |
+| `npm run test:audio-analysis` | Songsterr source checks, WAV decoding and the analysis archive. | Nothing |
+| `npm run test:e2e` | Live round trip: moves `amp.volume` of the current patch by one step and sets it back, then creates, exports, imports and deletes a temporary liveset. | BOSS TONE STUDIO running, amp connected |
+
+**Skipped tests are expected** when BOSS TONE STUDIO is not installed, and `npm test` always skips the e2e tests.
+For the full unit suite, install the app and **start it at least once**, so its UI bundle is extracted to
+`%LOCALAPPDATA%\Roland\BOSS TONE STUDIO for KATANA Gen 3\html\`; the tests load those scripts into a sandbox, so no
+amp is needed.
+
+`npm run test:e2e` has one more opt-in: setting `KATANA_E2E_WRITE_SLOT` (e.g. `A1`) **overwrites that stored patch
+on the amp**, then restores it from a temporary liveset backup. Leave it unset unless you mean it.
 
 Never copy Roland's files into the repository; tests always read them from the local installation.
 
