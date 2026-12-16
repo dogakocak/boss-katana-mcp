@@ -25,4 +25,9 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
-      - run: npm test
+      # verbose lists every test, so the ones skipped without BOSS TONE STUDIO show up by name;
+      # github-actions keeps failures annotated on the PR diff.
+      - run: npm test -- --reporter=verbose --reporter=github-actions
+      # Report-only: a new advisory in a runtime dependency should not turn unrelated PRs red.
+      - run: npm audit --omit=dev
+        continue-on-error: true
