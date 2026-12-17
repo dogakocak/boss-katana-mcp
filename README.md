@@ -25,7 +25,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/hero.png" width="880" alt="ampwright. Live in BOSS TONE STUDIO. Say the tone, the knobs turn themselves. 20 MCP tools, 13 sections, 3 agents, 0 clicks.">
+  <img src="assets/hero.png" width="880" alt="ampwright. Live on your amp. Say the tone, the knobs turn themselves. 20 MCP tools, 13 sections, 3 agents, 0 clicks.">
 </p>
 
 Talk to your **BOSS KATANA Gen 3** from [Claude Code](https://claude.com/claude-code),
