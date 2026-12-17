@@ -1,0 +1,16 @@
+# Who is asked to review a pull request, by the files it touches.
+# The last matching pattern wins, so @dogakocak is repeated on the narrower lines.
+# An owner must have write access to the repository, otherwise GitHub ignores the line.
+
+*                                   @dogakocak
+
+# KATANA Gen 1 direct MIDI backend: @ac0z wrote it and has the hardware to check changes on.
+/src/gen1/                          @dogakocak @ac0z
+/test/gen1*.test.ts                 @dogakocak @ac0z
+/docs/gen1*                         @dogakocak @ac0z
+/docs/evidence/gen1*/               @dogakocak @ac0z
+
+# Audio analysis ("Ses analizi") mode
+/src/audio-analysis/                @dogakocak @ac0z
+/test/audio-analysis*               @dogakocak @ac0z
+/docs/audio-analysis*               @dogakocak @ac0z
