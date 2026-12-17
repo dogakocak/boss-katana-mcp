@@ -4,6 +4,14 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Changed
+
+- Renamed the project from `boss-katana-mcp` to `ampwright`, since the roadmap covers amps beyond the BOSS KATANA
+  (#14). GitHub redirects the old repository URL. The npm package, the `bin` entry and the MCP server name are now
+  `ampwright`; tool names (`katana_*`), the `katana-tone` skill and the `katana` server registration stay the same.
+
 ## [0.1.0] - 2026-12-13
 
 First release.

@@ -1,11 +1,11 @@
 {
-  "name": "boss-katana-mcp",
+  "name": "ampwright",
   "version": "0.1.0",
   "private": true,
   "license": "MIT",
   "type": "module",
   "bin": {
-    "boss-katana-mcp": "dist/index.js"
+    "ampwright": "dist/index.js"
   },
   "scripts": {
     "build": "tsc -p tsconfig.json",
