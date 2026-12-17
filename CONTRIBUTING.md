@@ -53,4 +53,14 @@ Never copy Roland's files into the repository; tests always read them from the l
 - README images are generated: change `assets/src/build.py` and run `python assets/src/build.py` (Pillow +
   Microsoft Edge) rather than editing the PNGs.
 
+### Review and merge
+
+- `main` only changes through pull requests, and the **CI** check (build and tests on Windows) must pass before a
+  merge. Force pushes and deleting `main` are blocked.
+- Reviewers are requested automatically from [`.github/CODEOWNERS`](.github/CODEOWNERS): changes to the KATANA
+  Gen 1 backend or audio analysis also go to @ac0z, who has the Gen 1 hardware.
+- Open review threads must be resolved before merging.
+- PRs are **squash-merged**, so `main` gets one commit per PR. The PR title becomes that commit's message: keep it
+  short, English and imperative.
+
 By contributing you agree that your contribution is licensed under the [MIT License](LICENSE).
