@@ -213,14 +213,14 @@ def hero():
     return HEAD + f"""
 <div style="width:1760px;height:990px;display:flex;padding:44px;gap:40px;background:{BG};border-radius:28px">
   <div style="width:880px;flex:none">
-    <div class="muted" style="font-size:22px;margin-bottom:22px">~/boss-katana-mcp</div>
+    <div class="muted" style="font-size:22px;margin-bottom:22px">~/ampwright</div>
     <pre style="font-size:11px;line-height:11.6px;letter-spacing:-.05px;font-family:'JetBrains Mono',monospace">{art}</pre>
   </div>
   <div style="flex:1;display:flex;flex-direction:column;justify-content:center;padding-right:30px">
     <div style="display:flex;align-items:center;gap:16px;font-size:26px;letter-spacing:.3em;font-weight:700;color:{MUTED}">
       <span style="width:16px;height:16px;border-radius:50%;background:{GREEN};box-shadow:0 0 18px {GREEN}"></span>LIVE IN BOSS TONE STUDIO
     </div>
-    <div style="font-size:76px;font-weight:800;line-height:1.05;margin-top:34px;white-space:nowrap">boss-katana<span class="coral">-mcp</span></div>
+    <div style="font-size:76px;font-weight:800;line-height:1.05;margin-top:34px;white-space:nowrap">amp<span class="coral">wright</span></div>
     <div style="font-size:34px;margin-top:26px;line-height:1.4">Say the tone.<br>The knobs turn themselves.</div>
     <div style="display:flex;gap:56px;margin-top:64px">
       <div><div style="font-size:64px;font-weight:800">20</div><div class="muted" style="font-size:22px;margin-top:6px">MCP tools</div></div>
@@ -339,7 +339,7 @@ def social():
 <div style="width:1280px;height:640px;display:flex;align-items:center;gap:60px;padding:0 80px;background:{BG}">
   <img src="{logo}" style="width:470px;flex:none">
   <div>
-    <div style="font-size:64px;font-weight:800;line-height:1.05">boss-katana<span class="coral">-mcp</span></div>
+    <div style="font-size:64px;font-weight:800;line-height:1.05">amp<span class="coral">wright</span></div>
     <div style="font-size:30px;margin-top:26px;line-height:1.45">Say the tone.<br>The knobs turn themselves.</div>
     <div class="muted" style="font-size:20px;margin-top:44px;line-height:1.6">BOSS KATANA Gen 3 from<br>Claude Code · Codex CLI · Gemini CLI</div>
   </div>

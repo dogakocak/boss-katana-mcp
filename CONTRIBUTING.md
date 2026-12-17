@@ -14,7 +14,7 @@ Thanks for wanting to help! Issues and pull requests are welcome, big or small.
   short setup note for the README helps the next person.
 - **macOS.** BOSS TONE STUDIO also exists for macOS; the server is Windows-only today (launcher, debug-port policy).
 
-Issues labelled [`good first issue`](https://github.com/dogakocak/boss-katana-mcp/labels/good%20first%20issue) are
+Issues labelled [`good first issue`](https://github.com/dogakocak/ampwright/labels/good%20first%20issue) are
 a good place to start.
 
 ## Setup

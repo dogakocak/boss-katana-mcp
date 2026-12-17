@@ -5,14 +5,14 @@
   </picture>
 </p>
 
-<h1 align="center">boss-katana-mcp</h1>
+<h1 align="center">ampwright</h1>
 
 <p align="center">
   <em>Say the tone. The knobs turn themselves.</em>
 </p>
 
 <p align="center">
-  <a href="https://github.com/dogakocak/boss-katana-mcp/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/dogakocak/boss-katana-mcp/ci.yml?branch=main&style=flat-square&labelColor=111111&label=CI" alt="CI status"></a>
+  <a href="https://github.com/dogakocak/ampwright/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/dogakocak/ampwright/ci.yml?branch=main&style=flat-square&labelColor=111111&label=CI" alt="CI status"></a>
   <img src="https://img.shields.io/badge/license-MIT-2b2622?style=flat-square&labelColor=111111" alt="MIT license">
   <img src="https://img.shields.io/badge/Claude%20Code-2b2622?style=flat-square&labelColor=111111&logo=claude&logoColor=d97757" alt="Claude Code supported">
   <img src="https://img.shields.io/badge/Codex%20CLI-2b2622?style=flat-square&amp;labelColor=111111&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBmaWxsPSIjZmZmZmZmIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik04LjA4Ni40NTdhNi4xMDUgNi4xMDUgMCAwMTMuMDQ2LS40MTVjMS4zMzMuMTUzIDIuNTIxLjcyIDMuNTY0IDEuN2EuMTE3LjExNyAwIDAwLjEwNy4wMjljMS40MDgtLjM0NiAyLjc2Mi0uMjI0IDQuMDYxLjM2NmwuMDYzLjAzLjE1NC4wNzZjMS4zNTcuNzAzIDIuMzMgMS43NyAyLjkxOCAzLjE5OC4yNzguNjc5LjQxOCAxLjM4OC40MjEgMi4xMjZhNS42NTUgNS42NTUgMCAwMS0uMTggMS42MzEuMTY3LjE2NyAwIDAwLjA0LjE1NSA1Ljk4MiA1Ljk4MiAwIDAxMS41NzggMi44OTFjLjM4NSAxLjkwMS0uMDEgMy42MTUtMS4xODMgNS4xNGwtLjE4Mi4yMmE2LjA2MyA2LjA2MyAwIDAxLTIuOTM0IDEuODUxLjE2Mi4xNjIgMCAwMC0uMTA4LjEwMmMtLjI1NS43MzYtLjUxMSAxLjM2NC0uOTg3IDEuOTkyLTEuMTk5IDEuNTgyLTIuOTYyIDIuNDYyLTQuOTQ4IDIuNDUxLTEuNTgzLS4wMDgtMi45ODYtLjU4Ny00LjIxLTEuNzM2YS4xNDUuMTQ1IDAgMDAtLjE0LS4wMzJjLS41MTguMTY3LTEuMDQuMTkxLTEuNjA0LjE4NWE1LjkyNCA1LjkyNCAwIDAxLTIuNTk1LS42MjIgNi4wNTggNi4wNTggMCAwMS0yLjE0Ni0xLjc4MWMtLjIwMy0uMjY5LS40MDQtLjUyMi0uNTUxLS44MjFhNy43NCA3Ljc0IDAgMDEtLjQ5NS0xLjI4MyA2LjExIDYuMTEgMCAwMS0uMDE3LTMuMDY0LjE2Ni4xNjYgMCAwMC4wMDgtLjA3NC4xMTUuMTE1IDAgMDAtLjAzNy0uMDY0IDUuOTU4IDUuOTU4IDAgMDEtMS4zOC0yLjIwMiA1LjE5NiA1LjE5NiAwIDAxLS4zMzMtMS41ODkgNi45MTUgNi45MTUgMCAwMS4xODgtMi4xMzJjLjQ1LTEuNDg0IDEuMzA5LTIuNjQ4IDIuNTc3LTMuNDkzLjI4Mi0uMTg4LjU1LS4zMzQuODAyLS40MzguMjg2LS4xMi41NzMtLjIyLjg2MS0uMzA0YS4xMjkuMTI5IDAgMDAuMDg3LS4wODdBNi4wMTYgNi4wMTYgMCAwMTUuNjM1IDIuMzFDNi4zMTUgMS40NjQgNy4xMzIuODQ2IDguMDg2LjQ1N3ptLS44MDQgNy44NWEuODQ4Ljg0OCAwIDAwLTEuNDczLjg0MmwxLjY5NCAyLjk2NS0xLjY4OCAyLjg0OGEuODQ5Ljg0OSAwIDAwMS40Ni44NjRsMS45NC0zLjI3MmEuODQ5Ljg0OSAwIDAwLjAwNy0uODU0bC0xLjk0LTMuMzkzem01LjQ0NiA2LjI0YS44NDkuODQ5IDAgMDAwIDEuNjk1aDQuODQ4YS44NDkuODQ5IDAgMDAwLTEuNjk2aC00Ljg0OHoiPjwvcGF0aD48L3N2Zz4%3D" alt="Codex CLI supported">
@@ -25,7 +25,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/hero.png" width="880" alt="boss-katana-mcp. Live in BOSS TONE STUDIO. Say the tone, the knobs turn themselves. 20 MCP tools, 13 sections, 3 agents, 0 clicks.">
+  <img src="assets/hero.png" width="880" alt="ampwright. Live in BOSS TONE STUDIO. Say the tone, the knobs turn themselves. 20 MCP tools, 13 sections, 3 agents, 0 clicks.">
 </p>
 
 Talk to your **BOSS KATANA Gen 3** from [Claude Code](https://claude.com/claude-code),
@@ -114,8 +114,8 @@ Node.js 24+ · Claude Code, Codex CLI or Gemini CLI.
 **1. Build**
 
 ```powershell
-git clone https://github.com/dogakocak/boss-katana-mcp.git
-cd boss-katana-mcp
+git clone https://github.com/dogakocak/ampwright.git
+cd ampwright
 npm install
 npm run build
 ```
@@ -129,9 +129,9 @@ powershell -ExecutionPolicy Bypass -File scripts\Enable-BossKatanaMcp.ps1
 **3. Register the MCP server** as `katana`
 
 ```powershell
-claude mcp add katana -- node C:/path/to/boss-katana-mcp/dist/index.js   # Claude Code
-codex mcp add katana -- node C:/path/to/boss-katana-mcp/dist/index.js    # Codex CLI
-gemini mcp add katana node C:/path/to/boss-katana-mcp/dist/index.js      # Gemini CLI
+claude mcp add katana -- node C:/path/to/ampwright/dist/index.js   # Claude Code
+codex mcp add katana -- node C:/path/to/ampwright/dist/index.js    # Codex CLI
+gemini mcp add katana node C:/path/to/ampwright/dist/index.js      # Gemini CLI
 ```
 
 <sub>Codex asks before every tool call; add `default_tools_approval_mode = "approve"` under `[mcp_servers.katana]`
@@ -141,9 +141,9 @@ in `config.toml` to skip that.</sub>
 
 ```powershell
 # Claude Code
-New-Item -ItemType Junction -Path "$env:USERPROFILE\.claude\skills\katana-tone" -Target "C:\path\to\boss-katana-mcp\skill\katana-tone"
+New-Item -ItemType Junction -Path "$env:USERPROFILE\.claude\skills\katana-tone" -Target "C:\path\to\ampwright\skill\katana-tone"
 # Codex CLI and Gemini CLI share .agents\skills
-New-Item -ItemType Junction -Path "$env:USERPROFILE\.agents\skills\katana-tone" -Target "C:\path\to\boss-katana-mcp\skill\katana-tone"
+New-Item -ItemType Junction -Path "$env:USERPROFILE\.agents\skills\katana-tone" -Target "C:\path\to\ampwright\skill\katana-tone"
 ```
 
 Restart your CLI, switch on the amp and ask for a tone. The agent opens BOSS TONE STUDIO and connects the amp
