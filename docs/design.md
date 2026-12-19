@@ -67,7 +67,10 @@ src/
   page-agent.ts   JS source injected into the page (resolve, read, write, sync UI)
   catalog.ts      friendly name ⇄ PRMID mapping, enum label tables, variation logic
   tools.ts        MCP tool definitions and handlers
-  index.ts        MCP stdio server entry
+  core/adapter.ts AmpAdapter contract (id, displayName, register, optional setup) and startServer
+  adapters/       one AmpAdapter per backend: katana-gen3, katana-gen1, audio-analysis
+  backend.ts      picks adapters from KATANA_MODE / KATANA_BACKEND / KATANA_ENABLE_AUDIO_ANALYSIS
+  index.ts        MCP stdio server entry: startServer(selectAdapters())
 skill/katana-tone/SKILL.md   tone knowledge + workflow for Claude
 scripts/                     Enable/Disable-BossKatanaMcp.ps1 (WebView2 policy), Start-Katana.ps1 (fallback)
 test/                        vitest unit + opt-in e2e smoke
