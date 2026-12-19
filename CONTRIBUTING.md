@@ -6,6 +6,10 @@ Thanks for wanting to help! Issues and pull requests are welcome, big or small.
 
 - **Other KATANA models.** The Gen 3 backend has been tested on the KATANA-50 EX Gen 3 only, and the experimental
   Gen 1 backend on one KATANA-50 Gen 1. Reports from other amps are useful even when everything works.
+- **Other amps.** Each amp plugs in as an `AmpAdapter` ([`src/core/adapter.ts`](src/core/adapter.ts)): an id, a
+  display name and a `register(server, env)` that adds the amp's own tools. Existing adapters are in
+  [`src/adapters/`](src/adapters); the plan for more amps is in
+  [#14](https://github.com/dogakocak/ampwright/issues/14).
 - **Tone recipes.** The starting points in [`skill/katana-tone/SKILL.md`](skill/katana-tone/SKILL.md) can always
   get better: new styles, better values, clearer explanations.
 - **Skill evals.** [`skill/katana-tone/evals/`](skill/katana-tone/evals) holds test cases for the skill (a prompt

@@ -272,7 +272,8 @@ Adapters that talk to the hardware directly (KATANA Gen 1) keep writes off by de
 
 The goal is to set tones on any modelling amp that a computer can control, installing only the amps you have.
 Next steps: a shared core with one plugin per amp, an automatic setup that finds your amps and agents, and
-Blackstar ID:Core as the first non-BOSS amp. Plan and discussion in
+Blackstar ID:Core as the first non-BOSS amp. Each amp already plugs into the server as an adapter
+([`src/core/adapter.ts`](src/core/adapter.ts)). Plan and discussion in
 [#14](https://github.com/dogakocak/ampwright/issues/14).
 
 <details>

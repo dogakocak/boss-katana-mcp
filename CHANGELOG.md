@@ -11,6 +11,10 @@ All notable changes to this project are documented here. The format follows
 - Renamed the project from `boss-katana-mcp` to `ampwright`, since the roadmap covers amps beyond the BOSS KATANA
   (#14). GitHub redirects the old repository URL. The npm package, the `bin` entry and the MCP server name are now
   `ampwright`; tool names (`katana_*`), the `katana-tone` skill and the `katana` server registration stay the same.
+- The server now loads amps through a small `AmpAdapter` interface (`src/core/adapter.ts`): KATANA Gen 3, KATANA
+  Gen 1 and audio analysis are adapters chosen from the same environment variables as before (#14). Tool names,
+  tool order and environment variables are unchanged. An unknown `KATANA_BACKEND` is now rejected before any tool is
+  registered, also when `KATANA_ENABLE_AUDIO_ANALYSIS=1`.
 
 ## [0.1.0] - 2026-12-13
 
